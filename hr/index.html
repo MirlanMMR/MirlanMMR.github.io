@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MMR Lab — Android aplikacije: Slowread, Ticker 24/7, Happy Pouch, Calculator, Matematika za djecu: 2+2</title>
+<link rel="canonical" href="https://mirlanmmr.github.io/hr/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/">
+<link rel="alternate" hreflang="hr" href="https://mirlanmmr.github.io/hr/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/"><!--/i18n:alternates-->
+<meta name="description" content="MMR Lab: male, pažljivo izrađene Android aplikacije. Čitač e-knjiga Slowread, vijesti Ticker 24/7, praćenje troškova Happy Pouch, Calculator, Matematika za djecu: 2+2.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+  header{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+  .lang button{border:0;background:transparent;color:var(--muted);font:600 13px Inter,sans-serif;padding:6px 12px;cursor:pointer}
+  .lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+
+  .hero{padding:40px 0 28px}
+  .hero h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,52px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;max-width:20ch}
+  .hero h1{max-width:24ch}
+  .why{list-style:none;margin:22px 0 0;padding:0;max-width:60ch}
+  .why li{padding:16px 0;border-top:1px solid var(--line)}
+  .why li:last-child{border-bottom:1px solid var(--line)}
+  .why .q{display:block;font-family:Fraunces,Georgia,serif;font-size:21px;line-height:1.3;letter-spacing:-.01em}
+  .why b{display:block;color:var(--accent);font-weight:600;margin-top:4px}
+  .why .final{margin-top:16px}
+  .why .gem{display:block;font-size:17px;line-height:1.45;margin-top:8px}
+  .why .more{display:block;color:var(--muted);font-size:15px;margin-top:4px}
+  .hero p{color:var(--muted);font-size:18px;max-width:52ch;margin:0}
+
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:28px;letter-spacing:-.01em;margin:48px 0 18px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+  .app{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px}
+  .app-top{display:flex;gap:14px;align-items:center}
+  .app img.icon{width:56px;height:56px;border-radius:14px;flex:none;background:var(--soft)}
+  .app h3{margin:0;font-size:17px;font-weight:600;line-height:1.3}
+  .app .tag{color:var(--muted);font-size:13px}
+  .app p{margin:0;color:var(--muted);font-size:15px;flex:1}
+  .app-links{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:4px}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:14px;padding:9px 14px;border-radius:10px}
+  .small{font-size:13px;color:var(--muted)}
+  .small a{color:var(--muted)}
+
+  /* reserved slots */
+  .soon{position:relative;overflow:hidden}
+  .soon .inner{filter:blur(6px);opacity:.45;pointer-events:none;user-select:none;display:flex;flex-direction:column;gap:12px}
+  .soon .badge{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+  .soon .badge span{background:var(--ink);color:var(--bg);font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px}
+
+  .support{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;grid-template-columns:1fr 220px;gap:28px;align-items:center}
+  .support p{margin:0 0 12px;color:var(--muted)}
+  .support p.lead{color:var(--ink);font-size:17px}
+  .support.single{grid-template-columns:1fr;gap:22px;padding:14px 14px 28px}
+  .support.single>div{padding:0 14px}
+  .support-photo{display:block;width:100%;height:auto;border-radius:14px}
+  .card-meta{font-size:13px;color:var(--muted);margin:10px 0 0}
+  .copy-btn{border:0;font-family:inherit;cursor:pointer;padding:11px 18px;font-size:15px}
+  .qr{background:#fff;border-radius:16px;padding:12px}
+  .qr img{width:100%;height:auto;display:block}
+  .qr-cap{text-align:center;font-size:13px;color:var(--muted);margin-top:8px}
+  @media (max-width:640px){ .support{grid-template-columns:1fr} .qr-box{max-width:240px;margin:0 auto} }
+
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <a class="brand" href="/hr/">MMR Lab</a>
+  <!--i18n:switcher--><details class="langs"><summary lang="hr">Hrvatski</summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/hr/" hreflang="hr" lang="hr" data-lang="hr" aria-current="true">Hrvatski</a></li></ul></details><!--/i18n:switcher-->
+</header>
+
+<section class="hero">
+  <h1>Tražiš nešto posebno? Došao si na pravo mjesto!</h1>
+  <p>Na prvi pogled obične aplikacije. Ali one mogu ono što druge ni ne zamišljaju.</p>
+  <ul class="why">
+    <li>
+      <span class="q">Što misliš o kalkulatoru s pet zaslona?</span>
+      <b>Zašto ne?</b>
+      <span class="more">I to nije sve! Raspored, pozadina, boja, font, efekti — za svačiji ukus!</span>
+    </li>
+    <li>
+      <span class="q">Što misliš o čitaču koji otvara PDF kao običnu knjigu: tekst se prilagođava tvom zaslonu umjesto da ostane nepomična A4 stranica?</span>
+      <b>Zašto ne?</b>
+      <span class="more">Geste izravno na zaslonu umjesto preturanja po postavkama! Svjetska klasika već je na polici. I to nije sve!</span>
+      <span class="gem">Pravi dragulj je galerija svjetskih remek-djela koja se stalno dopunjuje novim slikama!</span>
+    </li>
+    <li>
+      <span class="q">A što misliš o osobnim financijama s uvozom podataka iz drugih aplikacija?</span>
+      <b>Zašto ne?</b>
+      <span class="more">Lijepo sučelje, radi izvan mreže, statistika i usporedna analiza.</span>
+      <div class="final">
+        <span class="q">I sve to besplatno?</span>
+        <b>Zašto ne?</b>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<h2>Aplikacije</h2>
+<div class="grid">
+
+  <article class="app">
+    <div class="app-top">
+      <img class="icon" src="https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480" alt="">
+      <div><h3>Matematika za djecu: 2+2</h3><div class="tag">Obrazovanje · dob 4–7 godina</div></div>
+    </div>
+    <p>Veseli vlakić na brojevnom pravcu pokazuje kako zapravo funkcioniraju zbrajanje i oduzimanje. Dobra priprema za školu.</p>
+    <div class="app-links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Google Play</a>
+      
+      <a class="small" href="/hr/apps/easycounting/">Saznaj više</a>
+      <a class="small" href="/hr/easycounting/privacy-policy.html">Privatnost</a>
+      <a class="small" href="/hr/easycounting/terms-of-use.html">Uvjeti</a>
+    </div>
+  </article>
+
+  <article class="app">
+    <div class="app-top">
+      <img class="icon" src="https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480" alt="">
+      <div><h3>Ticker 24/7</h3><div class="tag">Vijesti i časopisi</div></div>
+    </div>
+    <p>Lokalne, regionalne i svjetske vijesti na pet jezika, uz televiziju i radio vijesti uživo te karticu s vremenom.</p>
+    <div class="app-links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Google Play</a>
+      
+      <a class="small" href="/hr/apps/ticker247/">Saznaj više</a>
+      <a class="small" href="/hr/ticker247/privacy-policy.html">Privatnost</a>
+      <a class="small" href="/hr/ticker247/terms-of-use.html">Uvjeti</a>
+    </div>
+  </article>
+
+  <article class="app">
+    <div class="app-top">
+      <img class="icon" src="https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480" alt="">
+      <div><h3>Slowread</h3><div class="tag">Knjige i priručnici</div></div>
+    </div>
+    <p>Čitač bez žurbe: svjetska klasika već na polici, EPUB, FB2, MOBI, PDF i DjVu, geste umjesto izbornika.</p>
+    <div class="app-links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Google Play</a>
+      
+      <a class="small" href="/hr/apps/slowread/">Saznaj više</a>
+      <a class="small" href="/slowread-legal/">Privatnost</a>
+      <a class="small" href="/hr/slowread/terms-of-use.html">Uvjeti</a>
+    </div>
+  </article>
+
+  <article class="app">
+    <div class="app-top">
+      <img class="icon" src="https://play-lh.googleusercontent.com/CdaqEK2I632r1zOPmSmjW4f7lwKDQ1aLOBpe-H4RoH-k16wWRCJpOjNF9W8vlWR_ltbxz6vkt0CZiO_oe7Hnc78=w240-h480" alt="">
+      <div><h3>Happy Pouch</h3><div class="tag">Financije</div></div>
+    </div>
+    <p>Privatno praćenje proračuna izvan mreže s preglednom statistikom.</p>
+    <div class="app-links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Google Play</a>
+      
+      <a class="small" href="/hr/apps/happypouch/">Saznaj više</a>
+      <a class="small" href="/hr/happypouch/privacy-policy.html">Privatnost</a>
+      <a class="small" href="/hr/happypouch/terms-of-use.html">Uvjeti</a>
+      <a class="small" href="/happypouch/help/en/">Pomoć</a>
+    </div>
+  </article>
+
+  <article class="app">
+    <div class="app-top">
+      <img class="icon" src="/img/calculator.png" alt="">
+      <div><h3>Calculator: Themes &amp; Widget</h3><div class="tag">Alati</div></div>
+    </div>
+    <p>Kalkulator koji sam složiš: teme, widget, alati i povijest.</p>
+    <div class="app-links">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.calculator">Google Play</a>
+      
+      <a class="small" href="/hr/apps/calculator/">Saznaj više</a>
+      <a class="small" href="/hr/calculator/privacy-policy.html">Privatnost</a>
+      <a class="small" href="/hr/calculator/terms.html">Uvjeti</a>
+    </div>
+  </article>
+
+</div>
+
+<h2>Podrži razvojnog programera</h2>
+<section class="support single">
+  <img class="support-photo" src="/img/support.jpg" width="1024" height="572" loading="lazy" alt="Nasmijana djevojčica koja rukama oblikuje srce">
+  <div>
+    <p class="lead">Sviđaju ti se aplikacije? Možeš podržati razvojnog programera i motivirati ga da napravi još korisnih i, prije svega, besplatnih aplikacija.</p>
+    <button type="button" class="btn copy-btn" id="copy-card" data-copied="Kopirano ✓">Kopiraj broj kartice Visa</button>
+    <p class="card-meta">Visa (USD)</p>
+  </div>
+</section>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a> · <a href="/hr/apps/">Više o aplikacijama</a></div>
+</footer>
+
+</div>
+<script>
+(function(){
+  var cp=document.getElementById('copy-card');
+  if(cp){cp.addEventListener('click',function(){
+    var t=['4714','7000','3895','9700'].join('');
+    var done=function(){
+      var o=cp.innerHTML;
+      cp.textContent=cp.dataset.copied;
+      setTimeout(function(){cp.innerHTML=o},1800);
+    };
+    var fallback=function(){
+      var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';
+      document.body.appendChild(a);a.select();
+      try{document.execCommand('copy');done()}catch(e){}
+      document.body.removeChild(a);
+    };
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fallback)}else{fallback()}
+  })}
+})();
+</script>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="hr" data-map='{"en":["/","English","View this page in English"],"hr":["/hr/","Hrvatski","Pogledaj ovu stranicu na hrvatskom"]}'></script><!--/i18n:script-->
+</body>
+</html>

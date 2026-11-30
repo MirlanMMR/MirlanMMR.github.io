@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Praćenje troškova za Android bez pretplate — Happy Pouch</title>
+<meta name="description" content="Happy Pouch: aplikacija za osobne financije za Android. Statistika, proračuni po kategorijama, pretvarač valuta, prijenos tvojih podataka iz druge aplikacije. Sve su funkcije besplatne, bez pretplate, radi izvan mreže.">
+<link rel="canonical" href="https://mirlanmmr.github.io/hr/apps/happypouch/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/happypouch/">
+<link rel="alternate" hreflang="hr" href="https://mirlanmmr.github.io/hr/apps/happypouch/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/happypouch/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Expense Tracker: Happy Pouch",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "Aplikacija za osobne financije za Android: prihodi i rashodi, proračuni po kategorijama, statistika, pretvarač valuta, prijenos podataka iz druge aplikacije. Sve su funkcije besplatne.",
+  "url": "https://mirlanmmr.github.io/hr/apps/happypouch/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "image": "https://mirlanmmr.github.io/img/happypouch.png",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/hr/"
+  },
+  "alternateName": [
+    "Happy Pouch"
+  ],
+  "inLanguage": "hr"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/hr/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="hr">Hrvatski</summary><ul><li><a href="/apps/happypouch/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/hr/apps/happypouch/" hreflang="hr" lang="hr" data-lang="hr" aria-current="true">Hrvatski</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="/img/happypouch.png" width="64" height="64" alt="Ikona aplikacije Happy Pouch">
+    <span>Happy Pouch · Android · besplatno</span>
+  </div>
+
+  <h1>Praćenje novca za koje ne plaćaš dodatno</h1>
+
+  <h2>Kako je sve počelo</h2>
+  <p>Nekoliko godina sam i sam koristio aplikaciju za praćenje troškova. Neću reći koju, a neću je ni ružno govoriti. Ali imala je minus, i to ne jedini, nego najočitiji: bila je skupa. Ne znam što misle razvojni programeri takvih aplikacija, ali stekao sam dojam da je napravljena za ljude koji imaju novca. Odnosno za one koji ga imaju puno.</p>
+  <p>Budući da to mogu napraviti sam, odlučio sam prvo napraviti aplikaciju za sebe. I, bez lažne skromnosti, ne bih bio ja da nisam smislio nekoliko načina da je učinim još boljom. Bolja je ne samo zato što je besplatna.</p>
+  <p>Osim ugodnog sučelja, ima mnogo korisnih stvari: ugrađeni pretvarač valuta, statistiku i usporednu analizu, podsjetnike za plaćanja i još puno toga. U mnogim sličnim aplikacijama takve funkcije dolaze samo uz pretplatu ili jednokratnu kupnju. Ovdje su dostupne svima.</p>
+
+  <div class="short">
+    <p><b>Ukratko.</b> Android aplikacija u koju bilježiš svoje prihode i rashode. Ima kategorije i proračune, više valuta i novčanika, pretvarač, statistiku i podsjetnike za plaćanja. Radi bez interneta i bez registracije. Tvoji se podaci pohranjuju na tvom telefonu. Sigurnosne kopije na tvoj vlastiti Google disk neobavezne su i šifrirane. Podatke iz druge aplikacije možeš prenijeti datotekom. Sve su funkcije besplatne, bez pretplata i kupnji. Pri dnu se prikazuje jedan mali oglasni baner.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Preuzmi na Google Playu</a></p>
+  </div>
+
+  <h2>Što sadrži</h2>
+  <ul class="feat">
+    <li><b>Unos u nekoliko sekundi.</b> Odaberi kategoriju jednim dodirom. Za redovite troškove aplikacija pamti tvoj uobičajeni iznos. Polje iznosa ima ugrađeni kalkulator: možeš upisati 120+45 ili 15 % bez napuštanja kartice.</li>
+    <li><b>Kotač kategorija.</b> Prikazuje udio svake kategorije za dan, tjedan, mjesec, tromjesečje ili godinu. Povuci prstom za prelazak među razdobljima; dodirni ikonu kategorije da vidiš njezin zbroj i udio.</li>
+    <li><b>Valute i novčanici.</b> Više valuta i novčanika, s prijenosima među njima. Pretvarač izračunava iznos u bilo kojoj valuti: kupovne i prodajne tečajeve upisuješ sam.</li>
+    <li><b>Statistika o tebi.</b> Kamo ide novac: nužno, hobiji i sport, male radosti, neočekivano. Tempo potrošnje: ovaj mjesec u odnosu na prošli. Što još slijedi ovaj mjesec, s prognozom. Donja granica stanja o čijem te približavanju aplikacija upozorava.</li>
+    <li><b>Usporedba i proračuni.</b> Za svaku kategoriju vidiš što je poraslo, a što palo u odnosu na prethodno razdoblje. Za svaku kategoriju možeš postaviti mjesečni proračun, a aplikacija te upozorava na 80 % i 100 % ograničenja.</li>
+    <li><b>Plaćanja.</b> Krediti, obročna otplata, najam, režije: što je plaćeno, što je preostalo i kada je sljedeće plaćanje. Redoviti prihodi poput plaće ili akontacije također se prate.</li>
+    <li><b>Vlastite kategorije.</b> Bilo koje boje, bilo koji emoji kao ikona, potkategorije i podsjetnici. Izbrisani unos ili potkategorija čeka u košu 90 dana i može se vratiti.</li>
+    <li><b>Privatnost.</b> Način „Samo ikone” jedan je prekidač i nitko ti ne može čitati troškove preko ramena. Otključavanje PIN-om, otiskom prsta ili licem.</li>
+    <li><b>Prelazak iz druge aplikacije.</b> Pronađi „Izvezi” u staroj aplikaciji, spremi datoteku i otvori je u Happy Pouchu („Prijenos podataka / uvoz izvoda”). Rade datoteke CSV, Excel (XLS i XLSX), QIF, OFX, QFX, QBO i SQLite. Prije uvoza vidiš koji stupac ide kamo, pa to možeš provjeriti.</li>
+  </ul>
+
+  <h2>Gdje su tvoji podaci</h2>
+  <p>Unosi i iznosi nalaze se na tvom telefonu i nikamo ne idu, osim ako sam ne uključiš sigurnosne kopije. Sigurnosne se kopije spremaju u mapu Documents/HappyPouch na telefonu i ostaju čak i ako deinstaliraš aplikaciju. Po želji možeš uključiti automatsko sigurnosno kopiranje na svoj vlastiti Google disk: aplikacija vidi samo datoteke koje je sama stvorila. Ako se prijaviš Googleom, kopije se šifriraju ključem tvog računa i ne mogu se otvoriti bez njega. Tako se podaci prenose i na novi telefon: datoteka kopije otvara se iz upravitelja datoteka ili s Google diska.</p>
+
+  <h2>Što nema</h2>
+  <ul class="feat">
+    <li>Ne povezuje se s bankama. Transakcije upisuješ sam ili ih učitavaš iz datoteke izvoda.</li>
+    <li>Postoji jedan mali oglasni baner (Google AdMob). Nema pretplata, plaćenih funkcija ni kupnji u aplikaciji.</li>
+    <li>Sučelje je na engleskom i ruskom.</li>
+    <li>Zahtijeva Android 8.0 ili noviji.</li>
+  </ul>
+  <p>Ako ti nešto nije jasno, pogledaj <a href="/happypouch/help/en/">pomoć</a>.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Preuzmi na Google Playu</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/hr/">Sve aplikacije</a></li>
+    <li><a href="/hr/apps/slowread/">Slowread</a></li>
+    <li><a href="/hr/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/hr/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/hr/apps/easycounting/">Matematika za djecu: 2+2</a></li>
+    <li><a href="/apps/happypouch/languages/">Happy Pouch na 26 jezika</a></li>
+    <li><a href="/hr/happypouch/privacy-policy.html">Privatnost</a></li>
+    <li><a href="/hr/happypouch/terms-of-use.html">Uvjeti</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="hr" data-map='{"en":["/apps/happypouch/","English","View this page in English"],"hr":["/hr/apps/happypouch/","Hrvatski","Pogledaj ovu stranicu na hrvatskom"]}'></script><!--/i18n:script-->
+</body>
+</html>

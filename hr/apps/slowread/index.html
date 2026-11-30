@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Čitač e-knjiga za Android: geste umjesto postavki — Slowread</title>
+<meta name="description" content="Slowread: Android čitač koji podešavaš izravno na stranici knjige, bez izbornika. EPUB, FB2, MOBI, PDF, DjVu. Besplatna klasika na policama i galerija remek-djela slikarstva s pričama.">
+<link rel="canonical" href="https://mirlanmmr.github.io/hr/apps/slowread/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/slowread/">
+<link rel="alternate" hreflang="hr" href="https://mirlanmmr.github.io/hr/apps/slowread/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/slowread/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Slowread",
+  "applicationCategory": "ReferenceApplication",
+  "operatingSystem": "Android 7.0+",
+  "description": "Čitač e-knjiga za Android u kojem se font, veličina i boja mijenjaju gestama izravno na stranici. Otvara EPUB, FB2, MOBI, DOCX, PDF, DjVu, TXT. Besplatne knjige iz javne domene i galerija remek-djela slikarstva s pričama.",
+  "url": "https://mirlanmmr.github.io/hr/apps/slowread/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread",
+  "image": "https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/hr/"
+  },
+  "alternateName": [
+    "Slowread: Ebook Reader"
+  ],
+  "inLanguage": "hr"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/hr/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="hr">Hrvatski</summary><ul><li><a href="/apps/slowread/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/hr/apps/slowread/" hreflang="hr" lang="hr" data-lang="hr" aria-current="true">Hrvatski</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480" width="64" height="64" alt="Ikona aplikacije Slowread">
+    <span>Slowread · čitač e-knjiga · Android · besplatno</span>
+  </div>
+
+  <h1>Čitač koji podešavaš izravno na stranici knjige</h1>
+
+  <h2>Kako je sve počelo</h2>
+  <p>Volim čitati, iako ne nalazim uvijek vremena. I nikad nisam bio protiv gadgeta za čitanje. Nekad sam na računalu slagao e-knjige, učitavao ih u čitač i pokretao na Nokiji s tipkama. Kad su stigli moderni pametni telefoni, odmah sam preuzeo i platio pretplate na nekoliko aplikacija za čitanje.</p>
+  <p>Što mi se kod njih nije sviđalo? Imale su jako puno postavki, a mnoge nisam razumio. Prekapao sam po postavkama, nešto promijenio, izašao vidjeti što je ispalo i opet ušao. Sada kad mogu napraviti bilo koju aplikaciju koju želim, napokon sam se dohvatio i toga.</p>
+  <p>Prvo na što sam se usredotočio bilo je da čitač bude što jednostavniji za podešavanje. Da bi nešto promijenio, ne trebaš ulaziti u postavke. Promijeniš to izravno na zaslonu otvorene knjige i odmah vidiš rezultat. Treba ti drugi font? Povuci prstom u stranu preko zaslona i font se mijenja pred tvojim očima. Treba ti veći tekst? Razmakni dva prsta da povećaš, a stezanje u suprotnom smjeru ga smanjuje. Dodir na gornju zonu mijenja tvoje omiljene teme, odnosno boju pozadine i boju teksta.</p>
+  <p>Ali to je bio tek početak. Zanio sam se i pobrinuo da pri prvom otvaranju čitača na polici već budu knjige, i to besplatne, a ne prazan čitač ili čitač s knjižarom. Dočekuje te ekran dobrodošlice s citatima velikih pisaca i remek-djelima svjetske književnosti, prozom i poezijom iz javne domene.</p>
+  <p>Rekao sam da čitam s telefona s tipkama i s računala. Knjigu koju sam htio nisam uvijek mogao naći na internetu. Neke rijetke knjige postoje samo kao PDF, a često su skenirane. Uvijek sam htio čitati PDF kao običnu e-knjigu, a ne mučiti se s A4 listom na malom zaslonu. Uspio sam, kao i u mnogo čemu drugom. Neću pisati o svemu.</p>
+  <p>Dodat ću samo još jedno. Kao djeca skupljali smo poštanske marke i sovjetske razglednice i voljeli smo ih razgledavati. Ja sam, primjerice, do detalja proučavao svaku marku, razglednicu ili fotografiju. Čak i uzorke tepiha na zidu. To je ugrađeno u nas i zato nikad ne ispuštamo pametne telefone. Ne krivim za to mlađu generaciju: to je čudo tehnike. U svakom slučaju, pala mi je na pamet ideja da ponovim nešto poput albuma s markama, gdje su često bile minijature poznatih slika. Zato Slowread ima knjižnicu i galeriju s remek-djelima iz javne domene, skupljenima po umjetničkim školama.</p>
+  <p><b>Zašto Slowread i zašto „Čitaj bez žurbe”?</b> Jer beletristiku treba uživati, a ne gutati u hodu. Nismo od onih koji stalno požuruju korisnika: aplikacija nema brojače brzine čitanja i nikakvog pritiska. Čitaj vlastitim tempom.</p>
+
+  <div class="short">
+    <p><b>Ukratko.</b> Slowread je čitač e-knjiga za Android. Font, veličina i boja mijenjaju se gestama izravno na stranici knjige, bez ulaska u postavke. Otvara EPUB, FB2, MOBI, DOCX, PDF, DjVu i TXT. Na policama su već besplatne knjige iz javne domene, a tu su pretraživanje Project Gutenberga, citat dana i galerija remek-djela slikarstva s pričama o slikama. Aplikacija je besplatna, s oglasima pri dnu. Registracija nije potrebna.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Preuzmi na Google Playu</a></p>
+  </div>
+
+  <h2>Što sadrži</h2>
+  <p><b>Ugodno čitanje.</b></p>
+  <ul class="feat">
+    <li>Povuci u stranu da promijeniš font. Stisni ili razmakni prste da promijeniš veličinu teksta. Dodir na gornju zonu mijenja tvoje omiljene teme, odnosno boju pozadine i teksta. Dodirni sredinu i povuci da dobiješ vlastitu boju, a ne samo gotove predloške.</li>
+    <li>Lokot pri vrhu zaključava izgled, tako da slučajan dodir ne može ništa promijeniti.</li>
+    <li>Dodirni rub odlomka da dodaš knjižnu oznaku. Knjižne oznake i bilješke uz odlomak skupljene su na jednoj ploči.</li>
+    <li>Možeš upotrijebiti vlastiti font: odaberi ga na Google Fontsu, preuzmi ga, otvori datoteku u Slowreadu i tvoja će knjiga biti slovoslagana njime.</li>
+    <li>Tipfeler u knjizi? Dugo pritisni kraj odlomka i ispravi tekst. Tvoj ispravak ostaje povrh knjige, a izvorna datoteka ostaje netaknuta. Ispravljenu kopiju možeš spremiti kao EPUB ili FB2.</li>
+  </ul>
+  <p><b>Knjige.</b></p>
+  <ul class="feat">
+    <li>Na policama su već priznata remek-djela svjetske književnosti iz javne domene, proza i poezija. Na engleskoj polici su The Odyssey, Treasure Island, The Time Machine, The War of the Worlds, Shakespeareovi Sonnets i Leaves of Grass. Dodirni knjigu i ona je u tvojoj knjižnici.</li>
+    <li>Ispod polica možeš pretraživati cijeli Project Gutenberg na engleskom, preko 33 000 djela. Kartica ti govori o knjizi prije nego što je preuzmeš.</li>
+    <li>Vlastite knjige dodaješ sam: aplikacija otvara EPUB, FB2, MOBI, DOCX, PDF, DjVu (skenove s tekstualnim slojem), TXT, MD i ZIP arhive s njima. Knjiga iz preuzimanja, aplikacije za poruke ili preglednika završava izravno u tvojoj knjižnici.</li>
+    <li>Knjižnica prikazuje stvarne naslove, autore i naslovnice preuzete iz datoteke, a ne popis naziva datoteka. Sadržaj dolazi iz strukture same knjige.</li>
+    <li>Koji format preuzeti: EPUB (preporučeno) ili FB2. Sadrže živi tekst koji se prilagođava tvom fontu, veličini i boji, a sadržaj, naslovnica, slike i bilješke ispod crte rade kako treba.</li>
+    <li>Citat dana: svaki dan nova misao velikog pisca, doslovno iz izdanja, s navedenim autorom i prevoditeljem.</li>
+  </ul>
+  <p><b>Galerija remek-djela.</b> Od staroegipatskog slikarstva i pejzaža dinastije Song, preko renesanse i nizozemskog zlatnog doba, do Rembrandta, Hokusaija, Van Gogha i Roericha. Djela su skupljena po epohama i umjetničkim školama. Svako ima priču: kamo gledati, iz kojeg svijeta dolazi i zašto je važno. Sliku možeš otvoriti preko cijelog zaslona i povećati potez kista, gestu ili jedva vidljiv znak. Slike galerije učitavaju se s interneta.</p>
+
+  <h2>Što nema</h2>
+  <ul class="feat">
+    <li>To je čitač, a ne trgovina. Nova izdanja i bestselere dodaješ sam, a aplikacija ne prodaje knjige. Besplatne police sastoje se od knjiga iz javne domene.</li>
+    <li>To nije praćenje pročitanih knjiga ni brojač brzine čitanja. Druga aplikacija ima isto ime, pa na Google Playu traži „Slowread” i provjeri ikonu i opis.</li>
+    <li>PDF-ovi i skenovi ne čitaju se tako glatko kao EPUB i FB2. Kod skeniranih knjiga mnogo ovisi o kvaliteti prepoznavanja teksta, a ono može sadržavati pogreške.</li>
+    <li>Postoje oglasi iz Google AdMoba. Nema plaćenih funkcija ni kupnji u aplikaciji.</li>
+    <li>Zahtijeva Android 7.0 ili noviji.</li>
+  </ul>
+
+  <h2>A što je s tvojim podacima</h2>
+  <p>Tvoje knjige ostaju na tvom telefonu i nikad se nigdje ne šalju. Tvoj položaj čitanja i knjižne oznake mogu se spremati u skrivenu mapu aplikacije na tvom vlastitom Google disku, ali samo ako to sam uključiš. Pojedinosti su u <a href="/slowread-legal/">politici privatnosti</a>. Nakon što dodaš svoje knjige, čitanje radi izvan mreže.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Preuzmi na Google Playu</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/hr/">Sve aplikacije</a></li>
+    <li><a href="/hr/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/hr/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/hr/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/hr/apps/easycounting/">Matematika za djecu: 2+2</a></li>
+    <li><a href="/slowread-legal/">Privatnost</a></li>
+    <li><a href="/hr/slowread/terms-of-use.html">Uvjeti</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="hr" data-map='{"en":["/apps/slowread/","English","View this page in English"],"hr":["/hr/apps/slowread/","Hrvatski","Pogledaj ovu stranicu na hrvatskom"]}'></script><!--/i18n:script-->
+</body>
+</html>
