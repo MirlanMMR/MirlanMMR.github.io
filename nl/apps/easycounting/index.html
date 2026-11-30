@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rekenen voor kinderen van 4–7 jaar: tellen met een treintje — Rekenen voor kinderen: 2+2</title>
+<meta name="description" content="Een Android-app die kinderen van 4–7 jaar leert optellen en aftrekken op een getallenlijn: een treintje stapt over de getallen en goede antwoorden ontgrendelen nieuwe voertuigen en confetti. Zonder aanmelden.">
+<link rel="canonical" href="https://mirlanmmr.github.io/nl/apps/easycounting/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/easycounting/">
+<link rel="alternate" hreflang="nl" href="https://mirlanmmr.github.io/nl/apps/easycounting/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/easycounting/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Math for Kids: 2+2",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "Een Android-app die kinderen van 4–7 jaar leert optellen en aftrekken op een getallenlijn: een treintje stapt over de getallen en goede antwoorden ontgrendelen nieuwe voertuigen.",
+  "url": "https://mirlanmmr.github.io/nl/apps/easycounting/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "image": "https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/nl/"
+  },
+  "audience": {
+    "@type": "PeopleAudience",
+    "suggestedMinAge": 4,
+    "suggestedMaxAge": 7
+  },
+  "inLanguage": "nl"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/nl/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="nl">Nederlands</summary><ul><li><a href="/apps/easycounting/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/nl/apps/easycounting/" hreflang="nl" lang="nl" data-lang="nl" aria-current="true">Nederlands</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480" width="64" height="64" alt="Rekenen voor kinderen: 2+2-appicoon">
+    <span>Rekenen voor kinderen: 2+2 · Android · voor 4–7 jaar · gratis</span>
+  </div>
+
+  <h1>Rekenen voor kinderen: tellen met een treintje</h1>
+
+  <h2>Hoe het allemaal begon</h2>
+  <p>Het begon met een eenvoudige waarneming. Kinderen leren vanaf nul, en in het begin tellen ze allemaal op hun vingers. Ik wilde ze iets geven wat ze kunnen zien. Een getallenlijn bijvoorbeeld: de getallen staan op een rij en elke bewerking is een aantal stappen erlangs.</p>
+  <p>Hoe werkt het? Er is een liniaal van 0 tot 10. We zetten het schuifje op 2. Om er nog 2 bij te doen, zetten we samen met het kind twee stappen en het schuifje komt uit op 4. Er is bijna niets uit te leggen, want alles is te zien.</p>
+  <p>Ik denk dat dit een sprong is voor een kind: van de vingers direct naar de logica van het rekenen. Daar ben ik van overtuigd, al is het mijn mening en geen wetenschappelijk onderzoek.</p>
+  <p>Zo'n oefenprogramma bedenken is makkelijk, maar het bouwen is veel moeilijker. Het was mijn eerste app, en mijn eerste stappen in vibe coding begonnen ermee: ik maakte hem samen met AI.</p>
+  <p>Na verloop van tijd hebben we er veel aan toegevoegd. Naast getallen tot 10 zijn er nu tientallen en honderdtallen (tot 1000), negatieve getallen en decimale breuken. En we hebben de liniaal veranderd in een spoorlijn. Daarom staat er een treintje op het omslag, en nu stapt het treintje, en niet een schuifje, over de getallen. We hebben verschillende achtergronden en muziek toegevoegd om kinderen geïnteresseerd te houden. En voor goed opgeloste sommen is er een beloning: een nieuw voertuig wordt ontgrendeld en er regent confetti.</p>
+  <p>Ik wilde ook dat de app aanvoelt als een dagboek en niet als een schoolboek. Daarom heeft hij een welkomstscherm waar het kind een bijnaam en een toekomstig beroep kiest. Vanaf dat moment is het zijn of haar eigen persoonlijke app, onder een eigen naam.</p>
+  <p>We zijn blij als zelfs maar één kind leert tellen met behulp van onze app!</p>
+
+  <div class="short">
+    <p><b>Kort samengevat.</b> Een Android-app die kinderen van 4–7 jaar leert optellen en aftrekken. Een treintje stapt over een getallenlijn terwijl het kind de stappen telt. Je kunt beginnen met getallen tot 10 en doorgaan naar tientallen en honderdtallen (tot 1000), en daarna negatieve getallen en decimale breuken proberen. Opgeloste sommen ontgrendelen nieuwe voertuigen. Er is geen aanmelding en er zijn geen aankopen in de app. De app is gratis maar bevat advertenties die als kindgericht worden opgevraagd. De interface is beschikbaar in 42 talen en volgt de taal van je telefoon.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Downloaden via Google Play</a></p>
+  </div>
+
+  <h2>Wat erin zit</h2>
+  <ul class="feat">
+    <li><b>Een persoonlijke app.</b> Op het welkomstscherm kiest het kind een bijnaam en een toekomstig beroep. Dit alles wordt alleen op het apparaat opgeslagen.</li>
+    <li><b>Leren dat je kunt zien.</b> Verplaats het treintje en tel de stappen. Als je ziet hoe het gaat, valt de logica van het rekenen veel sneller op zijn plaats.</li>
+    <li><b>Van eenvoudig naar moeilijker.</b> Getallen tot 10, daarna tientallen (tot 100) en honderdtallen (tot 1000). Voor wie verder wil: negatieve getallen en decimale breuken, geïntroduceerd via eenvoudig spel.</li>
+    <li><b>Beloningen.</b> Los een paar sommen op en een nieuw voertuig gaat open: een auto, een tractor, een schip, een vliegtuig, een vliegende schotel, een gele onderzeeër, een luchtballon. Elk heeft zijn eigen geluid en laat rook of belletjes achter. Een goed antwoord laat confetti los.</li>
+    <li><b>Voertuigen worden een voor een ontgrendeld.</b> Eerst na 5 opgeloste sommen, dan 3, dan 1. Daarna is elk voertuig 18 uur lang open.</li>
+    <li><b>Achtergronden.</b> Getekend als een kindertekening met potlood: lucht, huis, schrift, ruimte, zee, winter en een bloemenweide. Veeg om ze te wisselen.</li>
+    <li><b>Geluid.</b> Rustige achtergrondmuziek die je met één tik uitzet, en vijf stapgeluiden om uit te kiezen.</li>
+    <li><b>Comfortabel.</b> Een donker thema om op elk moment van de dag te leren. Werkt op telefoons en tablets, staand en liggend.</li>
+  </ul>
+
+  <h2>Wat erin niet zit</h2>
+  <ul class="feat">
+    <li>De app leert optellen en aftrekken. Vermenigvuldigen en delen zitten er niet in.</li>
+    <li>Er zijn advertenties van Google AdMob. Ze worden als kindgericht opgevraagd, met een "G"-classificatie, en gepersonaliseerde advertenties worden niet gebruikt. Er zijn geen betaalde functies of aankopen in de app.</li>
+    <li>De app verzamelt anonieme technische statistieken (Firebase Analytics): app-opens, appversie, apparaatmodel. Hij verzamelt geen namen, e-mailadressen of andere persoonlijke gegevens. Details staan in het <a href="/nl/easycounting/privacy-policy.html">privacybeleid</a>.</li>
+    <li>Android 8.0 of nieuwer is vereist.</li>
+  </ul>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Downloaden via Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/nl/">Alle apps</a></li>
+    <li><a href="/nl/apps/slowread/">Slowread</a></li>
+    <li><a href="/nl/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/nl/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/nl/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/nl/easycounting/privacy-policy.html">Privacy</a></li>
+    <li><a href="/nl/easycounting/terms-of-use.html">Voorwaarden</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="nl" data-map='{"en":["/apps/easycounting/","English","View this page in English"],"nl":["/nl/apps/easycounting/","Nederlands","Bekijk deze pagina in het Nederlands"]}'></script><!--/i18n:script-->
+</body>
+</html>

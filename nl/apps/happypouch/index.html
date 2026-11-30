@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uitgaventracker voor Android zonder abonnement — Happy Pouch</title>
+<meta name="description" content="Happy Pouch: een app voor persoonlijke financiën voor Android. Statistieken, budgetten per categorie, een valutaomrekenaar, je gegevens overzetten uit een andere app. Alle functies zijn gratis, geen abonnement, werkt offline.">
+<link rel="canonical" href="https://mirlanmmr.github.io/nl/apps/happypouch/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/happypouch/">
+<link rel="alternate" hreflang="nl" href="https://mirlanmmr.github.io/nl/apps/happypouch/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/happypouch/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Expense Tracker: Happy Pouch",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "Een app voor persoonlijke financiën voor Android: inkomsten en uitgaven, budgetten per categorie, statistieken, een valutaomrekenaar, gegevens overzetten uit een andere app. Alle functies zijn gratis.",
+  "url": "https://mirlanmmr.github.io/nl/apps/happypouch/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "image": "https://mirlanmmr.github.io/img/happypouch.png",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/nl/"
+  },
+  "alternateName": [
+    "Happy Pouch"
+  ],
+  "inLanguage": "nl"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/nl/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="nl">Nederlands</summary><ul><li><a href="/apps/happypouch/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/nl/apps/happypouch/" hreflang="nl" lang="nl" data-lang="nl" aria-current="true">Nederlands</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="/img/happypouch.png" width="64" height="64" alt="Happy Pouch-appicoon">
+    <span>Happy Pouch · Android · gratis</span>
+  </div>
+
+  <h1>Geld bijhouden zonder extra te betalen</h1>
+
+  <h2>Hoe het allemaal begon</h2>
+  <p>Een aantal jaren gebruikte ik zelf een app om uitgaven bij te houden. Ik zeg niet welke en ik ga er ook niet slecht over praten. Maar er zat een min aan, en niet de enige, maar wel de meest in het oog springende: hij was duur. Ik weet niet wat de makers van zulke apps denken, maar ik kreeg het gevoel dat hij gemaakt was voor mensen die geld hebben. Dat wil zeggen voor mensen die er veel van hebben.</p>
+  <p>Omdat ik het zelf kan, besloot ik eerst een app voor mezelf te maken. En, zonder valse bescheidenheid, ik zou mezelf niet zijn als ik niet een paar manieren had bedacht om hem nog beter te maken. Hij is niet alleen beter omdat hij gratis is.</p>
+  <p>Behalve een fijne interface zitten er veel nuttige dingen in: een ingebouwde valutaomrekenaar, statistieken en vergelijkende analyse, betalingsherinneringen en nog veel meer. In veel vergelijkbare apps zijn zulke functies er alleen met een abonnement of een eenmalige aankoop. Hier zijn ze voor iedereen beschikbaar.</p>
+
+  <div class="short">
+    <p><b>Kort samengevat.</b> Een Android-app waarin je je inkomsten en uitgaven registreert. Hij heeft categorieën en budgetten, meerdere valuta en portemonnees, een omrekenaar, statistieken en betalingsherinneringen. Hij werkt zonder internet en zonder aanmelden. Je gegevens staan op je telefoon. Back-ups naar je eigen Google Drive zijn optioneel en versleuteld. Je kunt je gegevens met een bestand overzetten uit een andere app. Alle functies zijn gratis, zonder abonnementen of aankopen. Onderaan wordt één kleine bannerreclame getoond.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Downloaden via Google Play</a></p>
+  </div>
+
+  <h2>Wat erin zit</h2>
+  <ul class="feat">
+    <li><b>Een invoer in een paar seconden.</b> Kies een categorie met één tik. Voor terugkerende uitgaven onthoudt de app je gebruikelijke bedrag. Het bedragveld heeft een ingebouwde rekenmachine: je kunt 120+45 of 15% typen zonder de kaart te verlaten.</li>
+    <li><b>Een wiel van categorieën.</b> Het toont het aandeel van elke categorie voor een dag, week, maand, kwartaal of jaar. Veeg om tussen periodes te wisselen; tik op een categoriepictogram om het bedrag en het aandeel te zien.</li>
+    <li><b>Valuta en portemonnees.</b> Meerdere valuta en portemonnees, met overboekingen ertussen. De omrekenaar berekent het bedrag in elke valuta: je voert zelf de koop- en verkoopkoersen in.</li>
+    <li><b>Statistieken over jou.</b> Waar het geld naartoe gaat: noodzakelijke dingen, hobby's en sport, kleine geneugten, het onverwachte. Uitgavetempo: deze maand tegenover vorige maand. Wat er deze maand nog aankomt, met een prognose. Een ondergrens voor je saldo waarover de app je waarschuwt als je erbij in de buurt komt.</li>
+    <li><b>Vergelijking en budgetten.</b> Voor elke categorie zie je wat er is gestegen en gedaald ten opzichte van de vorige periode. Je kunt per categorie een maandbudget instellen en de app waarschuwt je bij 80% en 100% van de limiet.</li>
+    <li><b>Betalingen.</b> Leningen, termijnbetalingen, huur, nutsvoorzieningen: wat is betaald, wat nog openstaat en wanneer de volgende betaling is. Terugkerende inkomsten zoals een salaris of voorschot worden ook bijgehouden.</li>
+    <li><b>Je eigen categorieën.</b> Alle kleuren, elke emoji als pictogram, subcategorieën en herinneringen. Een verwijderde invoer of subcategorie wacht 90 dagen in de prullenbak en kan worden hersteld.</li>
+    <li><b>Privacy.</b> De modus "Alleen pictogrammen" is één schakelaar, en niemand kan je uitgaven over je schouder meelezen. Ontgrendel met een pincode, vingerafdruk of gezichtsherkenning.</li>
+    <li><b>Overstappen van een andere app.</b> Zoek "Exporteren" in je oude app, sla het bestand op en open het in Happy Pouch ("Gegevens overzetten / afschrift importeren"). CSV-, Excel- (XLS en XLSX), QIF-, OFX-, QFX-, QBO- en SQLite-bestanden werken. Voor het importeren zie je welke kolom waar terechtkomt, zodat je het kunt controleren.</li>
+  </ul>
+
+  <h2>Waar je gegevens staan</h2>
+  <p>Registraties en bedragen staan op je telefoon en gaan nergens naartoe, tenzij je zelf back-ups inschakelt. Back-ups worden opgeslagen in de map Documents/HappyPouch op de telefoon en blijven staan, ook als je de app verwijdert. Je kunt optioneel automatische back-ups naar je eigen Google Drive inschakelen: de app ziet alleen de bestanden die hij zelf heeft gemaakt. Als je inlogt met Google, worden back-ups versleuteld met de sleutel van je account en gaan ze zonder die sleutel niet open. Zo verhuizen je gegevens ook naar een nieuwe telefoon: een back-upbestand opent vanuit een bestandsbeheerder of vanuit Google Drive.</p>
+
+  <h2>Wat erin niet zit</h2>
+  <ul class="feat">
+    <li>Hij maakt geen verbinding met banken. Je voert transacties zelf in of laadt ze uit een afschriftbestand.</li>
+    <li>Er is één kleine bannerreclame (Google AdMob). Er zijn geen abonnementen, betaalde functies of aankopen in de app.</li>
+    <li>De interface is beschikbaar in het Engels en Russisch.</li>
+    <li>Android 8.0 of nieuwer is vereist.</li>
+  </ul>
+  <p>Als iets onduidelijk is, kijk dan in de <a href="/happypouch/help/en/">help</a>.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Downloaden via Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/nl/">Alle apps</a></li>
+    <li><a href="/nl/apps/slowread/">Slowread</a></li>
+    <li><a href="/nl/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/nl/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/nl/apps/easycounting/">Rekenen voor kinderen: 2+2</a></li>
+    <li><a href="/apps/happypouch/languages/">Happy Pouch in 26 talen</a></li>
+    <li><a href="/nl/happypouch/privacy-policy.html">Privacy</a></li>
+    <li><a href="/nl/happypouch/terms-of-use.html">Voorwaarden</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="nl" data-map='{"en":["/apps/happypouch/","English","View this page in English"],"nl":["/nl/apps/happypouch/","Nederlands","Bekijk deze pagina in het Nederlands"]}'></script><!--/i18n:script-->
+</body>
+</html>
