@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flytning af dine data til Happy Pouch fra en anden app</title>
+<meta name="description" content="Hvordan du henter poster fra en anden budgetapp eller et kontoudtog ind i Happy Pouch: eksport, matchning af kolonner, understøttede formater, almindelige fejl.">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/happypouch/help/en/transfer.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://mirlanmmr.github.io/happypouch/help/zh/transfer.html">
+<link rel="alternate" hreflang="es" href="https://mirlanmmr.github.io/happypouch/help/es/transfer.html">
+<link rel="alternate" hreflang="es-419" href="https://mirlanmmr.github.io/happypouch/help/es-419/transfer.html">
+<link rel="alternate" hreflang="id" href="https://mirlanmmr.github.io/happypouch/help/id/transfer.html">
+<link rel="alternate" hreflang="pt" href="https://mirlanmmr.github.io/happypouch/help/pt/transfer.html">
+<link rel="alternate" hreflang="pt-PT" href="https://mirlanmmr.github.io/happypouch/help/pt-PT/transfer.html">
+<link rel="alternate" hreflang="ru" href="https://mirlanmmr.github.io/happypouch/help/ru/transfer.html">
+<link rel="alternate" hreflang="ja" href="https://mirlanmmr.github.io/happypouch/help/ja/transfer.html">
+<link rel="alternate" hreflang="de" href="https://mirlanmmr.github.io/happypouch/help/de/transfer.html">
+<link rel="alternate" hreflang="fr" href="https://mirlanmmr.github.io/happypouch/help/fr/transfer.html">
+<link rel="alternate" hreflang="tr" href="https://mirlanmmr.github.io/happypouch/help/tr/transfer.html">
+<link rel="alternate" hreflang="vi" href="https://mirlanmmr.github.io/happypouch/help/vi/transfer.html">
+<link rel="alternate" hreflang="ko" href="https://mirlanmmr.github.io/happypouch/help/ko/transfer.html">
+<link rel="alternate" hreflang="it" href="https://mirlanmmr.github.io/happypouch/help/it/transfer.html">
+<link rel="alternate" hreflang="th" href="https://mirlanmmr.github.io/happypouch/help/th/transfer.html">
+<link rel="alternate" hreflang="pl" href="https://mirlanmmr.github.io/happypouch/help/pl/transfer.html">
+<link rel="alternate" hreflang="uk" href="https://mirlanmmr.github.io/happypouch/help/uk/transfer.html">
+<link rel="alternate" hreflang="nl" href="https://mirlanmmr.github.io/happypouch/help/nl/transfer.html">
+<link rel="alternate" hreflang="ro" href="https://mirlanmmr.github.io/happypouch/help/ro/transfer.html">
+<link rel="alternate" hreflang="el" href="https://mirlanmmr.github.io/happypouch/help/el/transfer.html">
+<link rel="alternate" hreflang="cs" href="https://mirlanmmr.github.io/happypouch/help/cs/transfer.html">
+<link rel="alternate" hreflang="sv" href="https://mirlanmmr.github.io/happypouch/help/sv/transfer.html">
+<link rel="alternate" hreflang="hu" href="https://mirlanmmr.github.io/happypouch/help/hu/transfer.html">
+<link rel="alternate" hreflang="bg" href="https://mirlanmmr.github.io/happypouch/help/bg/transfer.html">
+<link rel="alternate" hreflang="da" href="https://mirlanmmr.github.io/happypouch/help/da/transfer.html">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/happypouch/help/en/transfer.html"><!--/i18n:alternates-->
+<link rel="stylesheet" href="/happypouch/help/help.css">
+</head>
+<body>
+<div class="lang"><!--i18n:switcher--><details class="langs"><summary lang="da">Dansk</summary><ul><li><a href="/happypouch/help/en/transfer.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/happypouch/help/zh/transfer.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/happypouch/help/es/transfer.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/happypouch/help/es-419/transfer.html" hreflang="es-419" lang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="/happypouch/help/id/transfer.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/happypouch/help/pt/transfer.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/happypouch/help/pt-PT/transfer.html" hreflang="pt-PT" lang="pt-PT" data-lang="pt-PT">Português (Portugal)</a></li><li><a href="/happypouch/help/ru/transfer.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/happypouch/help/ja/transfer.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/happypouch/help/de/transfer.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/happypouch/help/fr/transfer.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/happypouch/help/tr/transfer.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/happypouch/help/vi/transfer.html" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/happypouch/help/ko/transfer.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/happypouch/help/it/transfer.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/happypouch/help/th/transfer.html" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="/happypouch/help/pl/transfer.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/happypouch/help/uk/transfer.html" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/happypouch/help/nl/transfer.html" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/happypouch/help/ro/transfer.html" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/happypouch/help/el/transfer.html" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/happypouch/help/cs/transfer.html" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/happypouch/help/sv/transfer.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/happypouch/help/hu/transfer.html" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/happypouch/help/bg/transfer.html" hreflang="bg" lang="bg" data-lang="bg">Български</a></li><li><a href="/happypouch/help/da/transfer.html" hreflang="da" lang="da" data-lang="da" aria-current="true">Dansk</a></li></ul></details><!--/i18n:switcher--></div>
+<div class="crumbs"><a href="/happypouch/help/da/">Happy Pouch-hjælp</a> · Skift fra en anden app</div>
+<h1>Skift fra en anden app</h1>
+<p class="lead">Poster fra en anden budgetapp flyttes over som én enkelt fil. Kategorier og valutaer oprettes for dig, så du behøver ikke starte fra nul.</p>
+
+<h2>Hvad der overføres</h2>
+<ul>
+  <li>Udgifts- og indtægtsposter: dato, beløb, kategori, underkategori, valuta, note.</li>
+  <li>Kategorier og valutaer, du endnu ikke har. Appen opretter dem og viser dig listen før importen.</li>
+</ul>
+<p>Overførsler mellem punge importeres ikke: de springes over, og appen fortæller dig, hvor mange der var. Poster, der allerede findes i Happy Pouch, tilføjes ikke en anden gang.</p>
+
+<h2>Trin 1. Eksportér en fil fra din gamle app</h2>
+<p>Se efter ”Eksportér” i den gamle app, normalt i indstillingerne eller i et dataafsnit. Excel (XLSX) og CSV virker bedst. Gem filen på din telefon.</p>
+<p class="note">Du skal bruge en eksport til en tabel (et regneark), ikke en ”sikkerhedskopi”. Happy Pouch kan ikke læse en anden apps sikkerhedskopi.</p>
+
+<h2>Trin 2. Åbn filen i Happy Pouch</h2>
+<p>”Indstillinger” → ”Dataoverførsel” → ”Vælg fil”. I en tom app sidder den samme knap på ”Start”: ”Overfør data / importér kontoudtog”.</p>
+<p class="note"><b>Kan du ikke se filen på listen?</b> Filvælgeren åbner, hvor du var sidst, ofte i ”Fotos”. Tryk på ☰ øverst til venstre, og åbn ”Seneste”: en netop modtaget fil er der. For en fil sendt via WhatsApp eller Telegram, kig også i ”Downloads” eller ”Dokumenter”. Hvis den ikke er i ”Seneste”, åbn filen i beskedtjenesten, og gem den på telefonen, og prøv igen.</p>
+
+<h2>Trin 3. Tjek kolonnerne</h2>
+<p>Skærmen ”Importér transaktioner” åbnes. Øverst står, hvad slags fil den ligner, og hvor mange rækker den har. Nedenfor er listen over appens felter: ”Dato”, ”Beløb”, ”Kategori”, ”Underkategori”, ”Valuta”, ”Note”. Appen har allerede matchet en kolonne i din fil til hvert felt ud fra dens overskrift.</p>
+<p><b>Sådan ser du, hvilken kolonne der er valgt.</b> Til højre for hvert felt er der en afrundet knap med kontur. Den viser navnet på kolonnen fra din fil, for eksempel ”Dato” eller ”Transaktionsdato”. Viser den en tankestreg ”—”, er der ikke valgt nogen kolonne til det felt.</p>
+<p><b>Sådan vælger du en anden kolonne.</b> Tryk på den knap til højre for feltet. En liste åbnes: første linje er ”— brug ikke”, derefter alle kolonner i din fil. Tryk på den, du skal bruge. For eksempel viser feltet ”Dato” ”Oprettelsesdato”, og du har brug for ”Transaktionsdato”: tryk på knappen, og vælg ”Transaktionsdato”.</p>
+<p><b>Sådan tjekker du resultatet.</b> Under feltlisten står: ”Filens første række: dato …, beløb …”. Det er, hvad appen læste fra første række i din fil med de valgte kolonner. Hvis datoen eller beløbet der ser forkert ud, så skift kolonnen for det tilsvarende felt.</p>
+<ul>
+  <li>Hvis udgifter og indtægter ligger i to forskellige kolonner i filen, så skift ”Én beløbskolonne” til ”Indtægt og udgift hver for sig”. Så vises der to felter i stedet for det enkelte ”Beløb”: ”Udgiftskolonne” og ”Indtægtskolonne”.</li>
+  <li>Hvis filen ikke har en kolonne med typen, tæller negative beløb som udgifter og positive som indtægter.</li>
+  <li>Hvis et felt ikke er nødvendigt (for eksempel ”Underkategori”), vælg ”— brug ikke” i dets liste.</li>
+</ul>
+<p>For datoer som 05/10/2026 skal du under listen indstille datorækkefølgen: ”Automatisk”, ”Dag/måned” eller ”Måned/dag”. ”Automatisk” er normalt nok.</p>
+<p>Hvis filen ikke har en valutakolonne, vælg én valuta til alle poster nedenfor ved at trykke på knappen med dens kode.</p>
+
+<h2>Trin 4. Gennemgå oversigten, og importér</h2>
+<p>Før importen viser appen, hvad der vil ske: hvor mange poster der tilføjes og for hvilken periode, hvor mange der springes over og hvorfor, og hvilke kategorier og valutaer der oprettes. Nedenfor er tre eksempelposter. Hvis alt ser rigtigt ud, tryk på ”Importér”.</p>
+
+<h2>Hvilke filer der virker</h2>
+<table>
+  <tr><th>Format</th><th>Hvor det normalt kommer fra</th></tr>
+  <tr><td>Excel XLSX og XLS</td><td>eksport fra de fleste budgetapps; den mest pålidelige mulighed</td></tr>
+  <tr><td>CSV</td><td>appeksporter, udtog; skilletegn og tegnkodning registreres automatisk</td></tr>
+  <tr><td>OFX, QFX, QBO</td><td>bankkontoudtog</td></tr>
+  <tr><td>QIF</td><td>ældre økonomiprogrammer</td></tr>
+  <tr><td>SQLite</td><td>GnuCash- og Money Manager-databaser</td></tr>
+</table>
+<p>Filen må være op til 30 MB.</p>
+
+<h2>Hvis det ikke virker</h2>
+<ul>
+  <li><b>”Det her er ikke en tabel, men en proprietær fil”.</b> Du valgte en anden apps sikkerhedskopi. Gå tilbage til den app, og se efter en eksport til CSV eller Excel.</li>
+  <li><b>”Det her er en JSON-fil”.</b> Det er en sikkerhedskopi af selve Happy Pouch. Gendan den i stedet fra ”Indstillinger”: ”Kopier på denne telefon” → ”Gendan”.</li>
+  <li><b>Datoer eller beløb genkendes ikke.</b> Appen viser eksempler på sådanne rækker. Tjek, at de rigtige kolonner er valgt til datoen og beløbet, og at rækkefølgen dag/måned er rigtig.</li>
+  <li><b>Kolonnerne er blandet sammen, eller der er for mange.</b> Åbn filen i Excel eller Google Regneark, og behold kun kolonnerne ”Dato”, ”Beløb”, ”Kategori” og ”Note”.</li>
+</ul>
+<p>Hvis filens format er ukendt eller rodet, kan du give den til en AI-assistent og bede den om at omforme den til en CSV-tabel med kolonnerne ”Dato”, ”Beløb”, ”Kategori” og ”Note”. Husk, at den tjeneste, du sender den til, vil kunne se dine udgifter.</p>
+
+<footer><a href="/happypouch/help/da/">← Alle emner</a></footer>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="da" data-map='{"en":["/happypouch/help/en/transfer.html","English","View this page in English"],"zh":["/happypouch/help/zh/transfer.html","简体中文","查看简体中文版本"],"es":["/happypouch/help/es/transfer.html","Español","Ver esta página en español"],"es-419":["/happypouch/help/es-419/transfer.html","Español (Latinoamérica)","Ver esta página en español (Latinoamérica)"],"id":["/happypouch/help/id/transfer.html","Bahasa Indonesia","Lihat halaman ini dalam Bahasa Indonesia"],"pt":["/happypouch/help/pt/transfer.html","Português","Ver esta página em português"],"pt-PT":["/happypouch/help/pt-PT/transfer.html","Português (Portugal)","Ver esta página em português (Portugal)"],"ru":["/happypouch/help/ru/transfer.html","Русский","Открыть эту страницу на русском"],"ja":["/happypouch/help/ja/transfer.html","日本語","このページを日本語で見る"],"de":["/happypouch/help/de/transfer.html","Deutsch","Diese Seite auf Deutsch ansehen"],"fr":["/happypouch/help/fr/transfer.html","Français","Voir cette page en français"],"tr":["/happypouch/help/tr/transfer.html","Türkçe","Bu sayfayı Türkçe görüntüle"],"vi":["/happypouch/help/vi/transfer.html","Tiếng Việt","Xem trang này bằng tiếng Việt"],"ko":["/happypouch/help/ko/transfer.html","한국어","이 페이지를 한국어로 보기"],"it":["/happypouch/help/it/transfer.html","Italiano","Visualizza questa pagina in italiano"],"th":["/happypouch/help/th/transfer.html","ไทย","ดูหน้านี้เป็นภาษาไทย"],"pl":["/happypouch/help/pl/transfer.html","Polski","Zobacz tę stronę po polsku"],"uk":["/happypouch/help/uk/transfer.html","Українська","Переглянути цю сторінку українською"],"nl":["/happypouch/help/nl/transfer.html","Nederlands","Bekijk deze pagina in het Nederlands"],"ro":["/happypouch/help/ro/transfer.html","Română","Vezi această pagină în limba română"],"el":["/happypouch/help/el/transfer.html","Ελληνικά","Δείτε αυτή τη σελίδα στα ελληνικά"],"cs":["/happypouch/help/cs/transfer.html","Čeština","Zobrazit tuto stránku v češtině"],"sv":["/happypouch/help/sv/transfer.html","Svenska","Visa den här sidan på svenska"],"hu":["/happypouch/help/hu/transfer.html","Magyar","A lap megtekintése magyarul"],"bg":["/happypouch/help/bg/transfer.html","Български","Вижте тази страница на български"],"da":["/happypouch/help/da/transfer.html","Dansk","Se denne side på dansk"]}'></script><!--/i18n:script-->
+</body>
+</html>

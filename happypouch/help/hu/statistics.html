@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hogyan olvasd a statisztikákat a Happy Pouchban</title>
+<meta name="description" content="Mit mutat a Statisztikák képernyő a Happy Pouchban: összehasonlítás az előző időszakkal, költési tempó, kiadástípusok, kis örömök, mi vár még erre a hónapra.">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/happypouch/help/en/statistics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://mirlanmmr.github.io/happypouch/help/zh/statistics.html">
+<link rel="alternate" hreflang="es" href="https://mirlanmmr.github.io/happypouch/help/es/statistics.html">
+<link rel="alternate" hreflang="es-419" href="https://mirlanmmr.github.io/happypouch/help/es-419/statistics.html">
+<link rel="alternate" hreflang="id" href="https://mirlanmmr.github.io/happypouch/help/id/statistics.html">
+<link rel="alternate" hreflang="pt" href="https://mirlanmmr.github.io/happypouch/help/pt/statistics.html">
+<link rel="alternate" hreflang="pt-PT" href="https://mirlanmmr.github.io/happypouch/help/pt-PT/statistics.html">
+<link rel="alternate" hreflang="ru" href="https://mirlanmmr.github.io/happypouch/help/ru/statistics.html">
+<link rel="alternate" hreflang="ja" href="https://mirlanmmr.github.io/happypouch/help/ja/statistics.html">
+<link rel="alternate" hreflang="de" href="https://mirlanmmr.github.io/happypouch/help/de/statistics.html">
+<link rel="alternate" hreflang="fr" href="https://mirlanmmr.github.io/happypouch/help/fr/statistics.html">
+<link rel="alternate" hreflang="tr" href="https://mirlanmmr.github.io/happypouch/help/tr/statistics.html">
+<link rel="alternate" hreflang="vi" href="https://mirlanmmr.github.io/happypouch/help/vi/statistics.html">
+<link rel="alternate" hreflang="ko" href="https://mirlanmmr.github.io/happypouch/help/ko/statistics.html">
+<link rel="alternate" hreflang="it" href="https://mirlanmmr.github.io/happypouch/help/it/statistics.html">
+<link rel="alternate" hreflang="th" href="https://mirlanmmr.github.io/happypouch/help/th/statistics.html">
+<link rel="alternate" hreflang="pl" href="https://mirlanmmr.github.io/happypouch/help/pl/statistics.html">
+<link rel="alternate" hreflang="uk" href="https://mirlanmmr.github.io/happypouch/help/uk/statistics.html">
+<link rel="alternate" hreflang="nl" href="https://mirlanmmr.github.io/happypouch/help/nl/statistics.html">
+<link rel="alternate" hreflang="ro" href="https://mirlanmmr.github.io/happypouch/help/ro/statistics.html">
+<link rel="alternate" hreflang="el" href="https://mirlanmmr.github.io/happypouch/help/el/statistics.html">
+<link rel="alternate" hreflang="cs" href="https://mirlanmmr.github.io/happypouch/help/cs/statistics.html">
+<link rel="alternate" hreflang="sv" href="https://mirlanmmr.github.io/happypouch/help/sv/statistics.html">
+<link rel="alternate" hreflang="hu" href="https://mirlanmmr.github.io/happypouch/help/hu/statistics.html">
+<link rel="alternate" hreflang="bg" href="https://mirlanmmr.github.io/happypouch/help/bg/statistics.html">
+<link rel="alternate" hreflang="da" href="https://mirlanmmr.github.io/happypouch/help/da/statistics.html">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/happypouch/help/en/statistics.html"><!--/i18n:alternates-->
+<link rel="stylesheet" href="/happypouch/help/help.css">
+</head>
+<body>
+<div class="lang"><!--i18n:switcher--><details class="langs"><summary lang="hu">Magyar</summary><ul><li><a href="/happypouch/help/en/statistics.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/happypouch/help/zh/statistics.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/happypouch/help/es/statistics.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/happypouch/help/es-419/statistics.html" hreflang="es-419" lang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="/happypouch/help/id/statistics.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/happypouch/help/pt/statistics.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/happypouch/help/pt-PT/statistics.html" hreflang="pt-PT" lang="pt-PT" data-lang="pt-PT">Português (Portugal)</a></li><li><a href="/happypouch/help/ru/statistics.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/happypouch/help/ja/statistics.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/happypouch/help/de/statistics.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/happypouch/help/fr/statistics.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/happypouch/help/tr/statistics.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/happypouch/help/vi/statistics.html" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/happypouch/help/ko/statistics.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/happypouch/help/it/statistics.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/happypouch/help/th/statistics.html" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="/happypouch/help/pl/statistics.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/happypouch/help/uk/statistics.html" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/happypouch/help/nl/statistics.html" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/happypouch/help/ro/statistics.html" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/happypouch/help/el/statistics.html" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/happypouch/help/cs/statistics.html" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/happypouch/help/sv/statistics.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/happypouch/help/hu/statistics.html" hreflang="hu" lang="hu" data-lang="hu" aria-current="true">Magyar</a></li><li><a href="/happypouch/help/bg/statistics.html" hreflang="bg" lang="bg" data-lang="bg">Български</a></li><li><a href="/happypouch/help/da/statistics.html" hreflang="da" lang="da" data-lang="da">Dansk</a></li></ul></details><!--/i18n:switcher--></div>
+<div class="crumbs"><a href="/happypouch/help/hu/">Happy Pouch súgó</a> · Statisztikák</div>
+<h1>Hogyan olvasd a statisztikákat</h1>
+<p class="lead">A „Statisztikák” képernyő négy kérdésre válaszol: mennyi ment ki és jött be, ez több vagy kevesebb a szokásosnál, mire lett költve, és mi vár még. Minden a telefonodon számolódik, és soha nem hagyja el.</p>
+
+<h2>Időszak</h2>
+<p>Az egész képernyőre egy időszak vonatkozik, fent kiírva: „2026. november”. A mellette lévő nyilak lépkednek vele vissza és előre. Az időszak hosszát (nap, hét, hónap, negyedév, év) az oldalmenüben választod ki. A jövőbe nem léphetsz.</p>
+
+<h2>Három szám: kiadások, bevételek, egyenleg</h2>
+<p>Az egyenleg a bevétel mínusz a kiadás. Mindegyik szám alatt az előző időszakhoz képesti változás látható.</p>
+<ul>
+  <li><b>Az előjel</b> az irányt mutatja: a „+10%” több, a „−4%” kevesebb.</li>
+  <li><b>A hüvelykujj és a szín</b> megmutatja, hogy ez jó-e vagy rossz. Hüvelykujj fel, zöld: jobb, mert a kiadások csökkentek vagy a bevételek nőttek. Hüvelykujj le, piros: rosszabb.</li>
+</ul>
+<p>Amíg az időszak nem ér véget, az előző azonos számú napjával hasonlítja össze: november 12 napját október első 12 napjával. A felirat is ezt mondja: „az előző hónaphoz képest, ugyanaz a 12 nap”.</p>
+
+<h2>Költési tempó</h2>
+<p>Két vonal: a fényes ennek az időszaknak a kiadása a kezdettől, nap mint nap; a halvány ugyanez az előző időszakra. A fényes a halvány felett azt jelenti, hogy gyorsabban költesz, mint legutóbb; alatta lassabban.</p>
+
+<h2>Dinamika</h2>
+<p>Az oszlopok azonos hosszúságú szomszédos időszakok; a kiválasztott ki van emelve. Az oszlopok felett kapcsoló van: kiadások, bevételek, egyenleg, Örömök (a kis örömök aránya a kiadásokban). Koppints bármelyik oszlopra, és az egész képernyő arra az időszakra ugrik.</p>
+
+<h2>Mi változott</h2>
+<p>Néhány sor egyszerű nyelven: hol spóroltál a legtöbbet vagy költöttél a legtöbbet az előző időszakhoz képest, hogyan jött ki az egyenleg, mekkora rész ment kis örömökre, hogyan viszonyulnak a kiadások az egy évvel korábbi azonos időszakhoz, és hány napon nem volt kiadás.</p>
+<p>A blokk akkor jelenik meg, ha elég bejegyzés van az összehasonlításhoz: nagyjából egy hónapnyi követés.</p>
+
+<h2>E hónapban még hátravan</h2>
+<p>Ami általában még jön a hónap vége előtt:</p>
+<ul>
+  <li><b>A beállított fizetések</b>, a „Fizetések” lap dátumával és összegével.</li>
+  <li><b>Számlák, amelyeket az alkalmazás maga talált</b>: havonta fizetett kategóriák, például rezsi, telefon, előfizetések, lakbér, tandíj. Mindegyik mellett az a nap áll, amikor általában fizetsz, és az összeg. Ha egy rész már ki van fizetve, a maradék látható.</li>
+  <li><b>Mindennapi szükségletek</b>: mennyi megy általában még élelmiszerre, üzemanyagra és más szükségletekre a hónap végéig.</li>
+  <li><b>Összesen hátravan</b>: az összes felsorolt tétel összege.</li>
+</ul>
+<p>Alul a hónap végi egyenleg előrejelzése látható. Ez nem egyenlő a „rendelkezésre álló mínusz összesen hátravan” értékkel: tartalmazza a szokásos bevételeidet is arra az időre.</p>
+<p>Az összegek az elmúlt hat hónapból származnak. Három hónapnál rövidebb követésnél a számlák összeg nélkül szerepelnek: „az összeg még nem ismert”.</p>
+
+<h2>Hová megy a pénz</h2>
+<p>Egy sáv, kiadástípusokra osztva, mindegyik arányával:</p>
+<table>
+  <tr><th>Típus</th><th>Mi tartozik bele</th></tr>
+  <tr><td>Szükségletek</td><td>élelmiszer, lakhatás, rezsi, telefon, közlekedés, előfizetések, hitelek, tandíj</td></tr>
+  <tr><td>Hobbik és sport</td><td>hobbik, edzőterem, klubok, tanfolyamok, könyvek</td></tr>
+  <tr><td>Kis örömök</td><td>kávézók, finomságok, taxik, ajándékok</td></tr>
+  <tr><td>Váratlan</td><td>javítások, orvosi ellátás, bírságok</td></tr>
+  <tr><td>Minden más</td><td>kategóriák hozzárendelt típus nélkül</td></tr>
+</table>
+<p>Az alkalmazás a kategória neve alapján maga rendeli hozzá a típust. A kategória kártyáján megváltoztathatod: „Beállítások” → a kategória → „Milyen kiadás ez”.</p>
+
+<h2>Kis örömök</h2>
+<p>A kis örömök az életminőségedet tükrözik: apró, olcsó élvezetek, például egy finomság magadnak, ajándékok, kávézók, taxik. Durva eligazítás a kiadásokban való arányukhoz:</p>
+<ul>
+  <li>5% alatt: alacsony: szinte minden a szükségletekre megy;</li>
+  <li>5–20%: normális;</li>
+  <li>20% felett: magas.</li>
+</ul>
+<p>Ha az időszak kis örömei meghaladják a bevételt, az alkalmazás ezt külön sorban jelzi.</p>
+
+<h2>Kategóriák</h2>
+<p>Az időszak kategóriáinak listája: összeg, a kiadásokban való arány és az előző időszakhoz képesti változás. A „Kiadások / Bevételek” kapcsoló a lista tetején van. Koppints egy kategóriára, hogy megnyisd a havi előzményeit, alkategóriáit és a változás okát: több vásárlás, vagy minden alkalommal nagyobb összeg.</p>
+
+<h2>Bármikor</h2>
+<p>Ezek a sorok nem függnek a kiválasztott időszaktól:</p>
+<ul>
+  <li><b>Személyes infláció</b>: mennyivel emelkedtek egy év alatt azoknak a dolgoknak az árai, amelyeket rendszeresen vásárolsz.</li>
+  <li><b>A hét legdrágább és legolcsóbb napjai.</b></li>
+  <li><b>Rekordok</b>: a legnagyobb kiadású hónap és nap.</li>
+  <li><b>Nagy kiadás</b>: egyszeri vásárlás, amely messze a szokásos felett van. Külön szerepel, és kimarad a rekordokból és a szokásokból, hogy ne torzítsa őket.</li>
+</ul>
+
+<h2>A helyzeted a régióhoz képest</h2>
+<p>A 30 napos bevételed és kiadásod összehasonlítva az átlagbérrel és a létminimummal. A számokat te adod meg a „Beállítások” „Az én régióm” szakaszában: a nemzeti statisztikai hivatal teszi közzé őket. Ha nem adsz meg semmit, a blokk nem jelenik meg.</p>
+
+<footer><a href="/happypouch/help/hu/">← Minden téma</a></footer>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="hu" data-map='{"en":["/happypouch/help/en/statistics.html","English","View this page in English"],"zh":["/happypouch/help/zh/statistics.html","简体中文","查看简体中文版本"],"es":["/happypouch/help/es/statistics.html","Español","Ver esta página en español"],"es-419":["/happypouch/help/es-419/statistics.html","Español (Latinoamérica)","Ver esta página en español (Latinoamérica)"],"id":["/happypouch/help/id/statistics.html","Bahasa Indonesia","Lihat halaman ini dalam Bahasa Indonesia"],"pt":["/happypouch/help/pt/statistics.html","Português","Ver esta página em português"],"pt-PT":["/happypouch/help/pt-PT/statistics.html","Português (Portugal)","Ver esta página em português (Portugal)"],"ru":["/happypouch/help/ru/statistics.html","Русский","Открыть эту страницу на русском"],"ja":["/happypouch/help/ja/statistics.html","日本語","このページを日本語で見る"],"de":["/happypouch/help/de/statistics.html","Deutsch","Diese Seite auf Deutsch ansehen"],"fr":["/happypouch/help/fr/statistics.html","Français","Voir cette page en français"],"tr":["/happypouch/help/tr/statistics.html","Türkçe","Bu sayfayı Türkçe görüntüle"],"vi":["/happypouch/help/vi/statistics.html","Tiếng Việt","Xem trang này bằng tiếng Việt"],"ko":["/happypouch/help/ko/statistics.html","한국어","이 페이지를 한국어로 보기"],"it":["/happypouch/help/it/statistics.html","Italiano","Visualizza questa pagina in italiano"],"th":["/happypouch/help/th/statistics.html","ไทย","ดูหน้านี้เป็นภาษาไทย"],"pl":["/happypouch/help/pl/statistics.html","Polski","Zobacz tę stronę po polsku"],"uk":["/happypouch/help/uk/statistics.html","Українська","Переглянути цю сторінку українською"],"nl":["/happypouch/help/nl/statistics.html","Nederlands","Bekijk deze pagina in het Nederlands"],"ro":["/happypouch/help/ro/statistics.html","Română","Vezi această pagină în limba română"],"el":["/happypouch/help/el/statistics.html","Ελληνικά","Δείτε αυτή τη σελίδα στα ελληνικά"],"cs":["/happypouch/help/cs/statistics.html","Čeština","Zobrazit tuto stránku v češtině"],"sv":["/happypouch/help/sv/statistics.html","Svenska","Visa den här sidan på svenska"],"hu":["/happypouch/help/hu/statistics.html","Magyar","A lap megtekintése magyarul"],"bg":["/happypouch/help/bg/statistics.html","Български","Вижте тази страница на български"],"da":["/happypouch/help/da/statistics.html","Dansk","Se denne side på dansk"]}'></script><!--/i18n:script-->
+</body>
+</html>
