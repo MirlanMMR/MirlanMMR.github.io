@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A ready-made news app — MMR Lab</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A complete Android news app with its own news engine, officially published on Google Play. Make it your own: name, languages, countries. MMR Lab.">
+<!--
+  OWNER SETTINGS (edit the two constants in the <script> at the bottom before publishing):
+    SHOW_NAME  — false: the page says "the app" and never names it (name stays hidden until NDA).
+                 true : the page uses the name "Ticker 24/7".
+    CONTACT    — your e-mail or contact link. Empty = the contact block is hidden.
+  The two screenshots are embedded (no external files). They contain no brand name and no people.
+  The page carries noindex: search engines are asked to skip it. Delete that <meta name="robots"> line if you want it found by search.
+  Suggested address on the owner's site: /sale/  (NOT the root: the root index.html is the "all our apps" page the app opens).
+  Page language: English by default; the RU button switches; ?lang=ru opens Russian.
+-->
+<style>
+  :root { --bg:#0B0D14; --panel:#141826; --line:#2A3250; --cy:#19C8FF; --cy2:#7DE3FF; --mut:#A9B3CC; --tx:#E8ECF4; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; background: var(--bg); color: var(--tx); line-height: 1.55; -webkit-text-size-adjust: 100%; }
+  html[data-l="en"] .ru, html[data-l="ru"] .en { display: none !important; }
+  a { color: var(--cy2); }
+  [hidden] { display: none !important; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  header.top { position: sticky; top: 0; z-index: 5; background: rgba(11,13,20,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 54px; gap: 12px; }
+  .brand { font-weight: 800; letter-spacing: .02em; }
+  .brand small { color: var(--mut); font-weight: 500; margin-left: 8px; }
+  .lang button { background: transparent; color: var(--mut); border: 1px solid var(--line); padding: 6px 12px; font-size: 13px; cursor: pointer; }
+  .lang button:first-child { border-radius: 8px 0 0 8px; } .lang button:last-child { border-radius: 0 8px 8px 0; border-left: 0; }
+  html[data-l="en"] .lang [data-set="en"], html[data-l="ru"] .lang [data-set="ru"] { background: var(--cy); color: #04121a; border-color: var(--cy); font-weight: 700; }
+  .hero { padding: 64px 0 40px; background: radial-gradient(800px 420px at 85% 0%, #16213f 0%, transparent 62%); }
+  .kick { font-size: 12.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--cy); font-weight: 700; margin-bottom: 12px; }
+  h1 { font-size: clamp(32px, 6vw, 56px); line-height: 1.08; font-weight: 800; letter-spacing: -.01em; }
+  h1 em, h2 em { font-style: normal; color: var(--cy); }
+  h2 { font-size: clamp(24px, 4vw, 34px); line-height: 1.15; font-weight: 800; margin-bottom: 10px; }
+  h3 { font-size: 19px; margin-bottom: 6px; }
+  .lead { font-size: clamp(17px, 2.4vw, 20px); color: var(--mut); max-width: 760px; margin-top: 14px; }
+  section { padding: 38px 0; border-top: 1px solid var(--line); }
+  .grid { display: grid; gap: 14px; margin-top: 18px; }
+  .g2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .g3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .g4 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; }
+  .card p, .card li { color: var(--mut); font-size: 16px; }
+  .card ul { padding-left: 18px; } .card li { margin: 4px 0; }
+  .hi { background: #0E2A38; border-color: #17475E; } .hi p, .hi li { color: #CFEFFF; }
+  .num { font-size: 34px; font-weight: 800; color: var(--cy); line-height: 1.1; }
+  .numl { font-size: 14px; color: var(--mut); margin-top: 4px; }
+  .btn { display: inline-block; background: var(--cy); color: #04121a; font-weight: 700; text-decoration: none; padding: 11px 20px; border-radius: 10px; margin: 18px 10px 0 0; }
+  .btn.alt { background: transparent; color: var(--cy2); border: 1px solid #17475E; }
+  .tablewrap { overflow-x: auto; margin-top: 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15.5px; min-width: 440px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--cy2); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+  td { color: #C9D2E8; } td b { color: #fff; }
+  code { font-family: "SF Mono", Menlo, monospace; color: var(--cy2); font-size: 14.5px; }
+  .shots { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; margin-top: 18px; }
+  .shots img { max-width: 100%; border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 12px 34px rgba(0,0,0,.45); }
+  .phone { margin: 0; }
+  .phone img { width: 100%; display: block; border-radius: 20px; border: 1px solid var(--line); box-shadow: 0 16px 44px rgba(0,0,0,.55); }
+  .phones { display: flex; gap: 18px; align-items: flex-start; justify-content: center; }
+  .phones .phone { width: 210px; flex: none; }
+  .phones .phone + .phone { margin-top: 38px; }
+  .phones.single .phone { width: 230px; }
+  .phones.wide .phone { width: 420px; max-width: 100%; margin-top: 0; }
+  .split { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 44px; align-items: center; margin-top: 34px; padding: 26px 28px; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; }
+  .split.rev { grid-template-columns: auto minmax(0, 1fr); }
+  .split.rev .phones { order: -1; }
+  .split h3 { font-size: 22px; line-height: 1.25; margin-bottom: 8px; }
+  .split p { color: var(--mut); font-size: 17px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 44px; align-items: center; }
+  .hero-grid .phones .phone { width: 200px; }
+  @media (max-width: 820px) {
+    .split, .split.rev, .hero-grid { grid-template-columns: 1fr; gap: 20px; }
+    .split.rev .phones { order: 0; }
+    .phones .phone, .hero-grid .phones .phone { width: 44%; }
+    .phones.single .phone { width: 60%; }
+    .phones.wide .phone { width: 100%; }
+  }
+  .cap { font-size: 13px; color: #7F8BAA; margin-top: 8px; }
+  .flow { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-top: 16px; }
+  .step { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: 14.5px; color: var(--mut); }
+  .step b { display: block; color: var(--cy2); font-size: 16px; margin-bottom: 3px; }
+  footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: #6B7799; font-size: 13.5px; }
+  .warn { border-color: #5a4a1a; background: #1c1808; } .warn h3 { color: #ffd45e; } .warn p, .warn li { color: #e6d9a8; }
+  @media (max-width: 560px) { .hero { padding-top: 40px; } .brand small { display: none; } }
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <div class="brand">MMR Lab<small>· <span class="en">a news app, ready to become yours</span><span class="ru">новостное приложение, готовое стать вашим</span></small></div>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-set="en">EN</button><button type="button" data-set="ru">RU</button></div>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div class="hero-grid">
+  <div>
+  <div class="kick"><span class="en">A ready-made news app · for qualified buyers</span><span class="ru">Готовое новостное приложение · для профильных покупателей</span></div>
+  <h1><span class="en">Have something to tell the world? <em>Now you have a place to say it.</em></span><span class="ru">Вам есть что сказать миру? <em>Теперь у вас есть, где это сказать.</em></span></h1>
+  <p class="lead"><span class="en"><span data-name-cap>A</span> complete Android news app, officially published on Google Play, with the engine that fills it with fresh news every day. Give it your own name, pick your languages and countries, and show your news to readers around the world.</span><span class="ru">Готовое Android-приложение для новостей (рабочее название — Ticker 24/7), официально опубликованное в Google Play, и движок, который каждый день сам наполняет его свежими новостями. Дайте приложению своё название, выберите языки и страны и покажите свои новости читателям всего мира.</span></p>
+  <p><a class="btn" href="#contact" id="cta-contact" hidden><span class="en">Write to us</span><span class="ru">Написать нам</span></a><a class="btn alt" href="#limits"><span class="en">Limitations</span><span class="ru">Ограничения</span></a></p>
+  </div>
+  <div class="phones"><figure class="phone"><img src="img/01_local_feed.jpg" alt="Local news feed" loading="lazy"></figure><figure class="phone"><img src="img/03_world_tab.jpg" alt="World news tab" loading="lazy"></figure></div>
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <div class="kick"><span class="en">In short</span><span class="ru">Коротко</span></div>
+  <h2><span class="en">Six things to remember</span><span class="ru">Шесть главных преимуществ</span></h2>
+  <div class="grid g3">
+    <div class="card"><h3><span class="en">1 · Ready today</span><span class="ru">1 · Готово сегодня</span></h3><p><span class="en">A finished news app, officially published on Google Play.</span><span class="ru">Законченное новостное приложение, официально опубликованное в Google Play.</span></p></div>
+    <div class="card"><h3><span class="en">2 · Fills itself</span><span class="ru">2 · Наполняется само</span></h3><p><span class="en">Fresh news every day, in five languages spoken in about 100 countries by around 3 billion people. You don't have to do anything.</span><span class="ru">Свежие новости каждый день на пяти языках, на которых говорят примерно в 100 странах мира и около 3 млрд человек. Вам ничего не нужно делать.</span></p></div>
+    <div class="card"><h3><span class="en">3 · Your content</span><span class="ru">3 · Ваш контент</span></h3><p><span class="en">The feed fills itself 100% from world sources; if you wish, you can fill it entirely with your own content.</span><span class="ru">Лента на 100 процентов наполняется сама из мировых источников, а при желании вы можете наполнить её полностью своим контентом.</span></p></div>
+    <div class="card"><h3><span class="en">4 · Make it yours</span><span class="ru">4 · Сделайте своим</span></h3><p><span class="en">Your app name, your look, your languages, your countries.</span><span class="ru">Ваше название, вид, языки и страны.</span></p></div>
+    <div class="card"><h3><span class="en">5 · Ads are built in</span><span class="ru">5 · В приложении есть реклама</span></h3><p><span class="en">You can remove the ads completely.</span><span class="ru">Вы можете убрать рекламу совсем.</span></p></div>
+    <div class="card"><h3><span class="en">6 · Reach the whole world</span><span class="ru">6 · Выход на весь мир</span></h3><p><span class="en">You decide what users around the world see.</span><span class="ru">Вы решаете, что увидят пользователи во всём мире.</span></p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kick"><span class="en">What this is — honestly</span><span class="ru">Что это — честно</span></div>
+  <h2><span class="en">A news aggregator, not a news outlet. <em>We pick the news and link to the original.</em></span><span class="ru">Новостной агрегатор, а не СМИ. <em>Мы выбираем новости и даём ссылку на оригинал.</em></span></h2>
+  <p class="lead"><span class="en">Today the feed fills itself 100% from world sources: we pick the news, and every card shows who published it and links to the original article. You can fill the feed with your own content, up to 100%.</span><span class="ru">Сейчас лента на 100 процентов наполняется сама из мировых источников: мы выбираем новости, а каждая карточка показывает, кто опубликовал материал, и ведёт на оригинальную статью. Вы можете наполнить ленту собственным контентом — вплоть до 100 процентов.</span></p>
+  <div class="grid g2">
+    <div class="card"><h3><span class="en">Already built</span><span class="ru">Уже построено</span></h3><ul>
+      <li><span class="en">The app, officially published on Google Play</span><span class="ru">Приложение, официально опубликованное в Google Play</span></li>
+      <li><span class="en">The engine that fills it every day</span><span class="ru">Движок, который наполняет его каждый день</span></li>
+      <li><span class="en">Publishing your own content</span><span class="ru">Публикация собственного контента</span></li>
+      <li><span class="en">Alerts, widget, live TV and radio, weather</span><span class="ru">Оповещения, виджет, прямое ТВ и радио, погода</span></li>
+      <li><span class="en">Calm, clearly marked ads</span><span class="ru">Ненавязчивая, чётко помеченная реклама</span></li></ul></div>
+    <div class="card hi"><h3><span class="en">Yours to decide</span><span class="ru">Решаете вы</span></h3><ul>
+      <li><span class="en">Your markets and languages</span><span class="ru">Рынки и языки</span></li>
+      <li><span class="en">Your app name and look</span><span class="ru">Название и вид</span></li>
+      <li><span class="en">Your editorial line</span><span class="ru">Редакционная линия</span></li>
+      <li><span class="en">How you reach readers</span><span class="ru">Как вы доходите до читателей</span></li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kick"><span class="en">What makes it stand out</span><span class="ru">Чем приложение выделяется</span></div>
+  <h2><span class="en">Features readers actually use</span><span class="ru">То, чем читатели действительно пользуются</span></h2>
+  <div class="grid g2">
+    <div class="card"><h3><span class="en">Vital news</span><span class="ru">Жизненно важное</span></h3><p><span class="en">What touches your day: water, power, roads, storms, health, prices.</span><span class="ru">То, что касается вашего дня: вода, свет, дороги, штормы, здоровье, цены.</span></p></div>
+    <div class="card"><h3><span class="en">Breaking alerts</span><span class="ru">Срочные оповещения</span></h3><p><span class="en">When several independent newsrooms report the same major event, readers get an alert.</span><span class="ru">Когда несколько независимых редакций сообщают об одном крупном событии, читатель получает оповещение.</span></p></div>
+  </div>
+  <div class="split">
+    <div><h3><span class="en">Local, your language, the world</span><span class="ru">Местные, на вашем языке, весь мир</span></h3><p><span class="en">Three shelves, kept apart, so the reader chooses what to see. Tap a card for the full text with a link to the original.</span><span class="ru">Три полки раздельно: читатель сам выбирает, что смотреть. Нажмите на карточку — полный текст со ссылкой на оригинал.</span></p></div>
+    <div class="phones"><figure class="phone"><img src="img/04_news_from_countries.jpg" alt="News from other countries" loading="lazy"></figure><figure class="phone"><img src="img/07_article_full_text.jpg" alt="Article with full text" loading="lazy"></figure></div>
+  </div>
+  <div class="split rev">
+    <div><h3><span class="en">One event through several newsrooms</span><span class="ru">Одно событие глазами нескольких изданий</span></h3><p><span class="en">The press review puts several publications side by side; every paragraph is labelled. Rates and crypto sit right next to it.</span><span class="ru">Обзор прессы ставит рядом несколько изданий, каждый абзац подписан. Курсы валют и криптовалют — тут же.</span></p></div>
+    <div class="phones"><figure class="phone"><img src="img/05_press_review_rates.jpg" alt="Press review and rates" loading="lazy"></figure><figure class="phone"><img src="img/06_press_review_story.jpg" alt="One story in several outlets" loading="lazy"></figure></div>
+  </div>
+  <div class="split">
+    <div><h3><span class="en">Live TV, radio and weather</span><span class="ru">Прямое ТВ, радио и погода</span></h3><p><span class="en">Channels and stations play inside the app; the weather and warnings for the reader's city are counted on the phone.</span><span class="ru">Каналы и станции играют внутри приложения; погода и предупреждения для города читателя считаются на телефоне.</span></p></div>
+    <div class="phones"><figure class="phone"><img src="img/02_live_tv_and_radio.jpg" alt="Live TV and radio" loading="lazy"></figure><figure class="phone"><img src="img/12_weather_yesterday_now_tomorrow.jpg" alt="Weather: yesterday, now, tomorrow" loading="lazy"></figure></div>
+  </div>
+  <div class="split rev">
+    <div><h3><span class="en">News in one line</span><span class="ru">Новости одной строкой</span></h3><p><span class="en">A widget on the home screen. One glance and you are up to date.</span><span class="ru">Виджет на главном экране. Один взгляд — и вы в курсе.</span></p></div>
+    <div class="phones wide"><figure class="phone"><img src="img/11_widget_one_line_news.jpg" alt="Widget with news in one line" loading="lazy"></figure></div>
+  </div>
+  <p class="cap"><span class="en">Android 7 to 16 · no sign-up · dark theme.</span><span class="ru">Android 7–16 · без регистрации · тёмная тема.</span></p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kick"><span class="en">Your content</span><span class="ru">Ваш контент</span></div>
+  <h2><span class="en">Publish your own content — <em>in minutes</em></span><span class="ru">Публикуйте собственный контент — <em>за минуты</em></span></h2>
+  <p class="lead"><span class="en">Your own posts appear in the app next to the news, or instead of it. You can send a breaking alert to readers' phones, highlight a post, pin it at the top of the home screen, set it to disappear by itself, give it your own coloured tag, steer the whole feed by topic, or take any story out for everyone.</span><span class="ru">Ваши собственные посты появляются в приложении рядом с новостями или вместо них. Можно отправить срочное оповещение на телефоны читателей, выделить пост, закрепить его вверху главного экрана, задать ему срок жизни, дать собственный цветной значок, управлять лентой по темам или убрать любую новость у всех.</span></p>
+  <p class="cap"><span class="en">No admin panel and no website to run.</span><span class="ru">Нет админ-панели и сайта, который надо держать.</span></p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kick"><span class="en">Your choice</span><span class="ru">Ваш выбор</span></div>
+  <h2><span class="en">Five languages, 65 sets of sources — <em>you choose yours</em></span><span class="ru">Пять языков, 65 наборов источников — <em>вы выбираете свои</em></span></h2>
+  <div class="tablewrap"><table>
+    <tr><th></th><th><span class="en">Today</span><span class="ru">Сейчас</span></th><th><span class="en">Want more?</span><span class="ru">Хотите больше?</span></th><th><span class="en">Want less?</span><span class="ru">Хотите меньше?</span></th></tr>
+    <tr><td><b><span class="en">Languages</span><span class="ru">Языки</span></b></td><td><span class="en">5: Russian, English, Spanish, Portuguese, French</span><span class="ru">5: русский, английский, испанский, португальский, французский</span></td><td><span class="en">Add a language — a developer sets up its sources and rules (we document how)</span><span class="ru">Добавить язык — разработчик настраивает его источники и правила (мы описываем как)</span></td><td><span class="en">Run just one, or any few</span><span class="ru">Оставить один или несколько</span></td></tr>
+    <tr><td><b><span class="en">Countries</span><span class="ru">Страны</span></b></td><td><span class="en">65 countries' news sources</span><span class="ru">65 стран с источниками новостей</span></td><td><span class="en">Add a country — a short entry in a settings file</span><span class="ru">Добавить страну — короткая запись в файле настроек</span></td><td><span class="en">Keep only your own</span><span class="ru">Оставить только свои</span></td></tr>
+    <tr><td><b><span class="en">Shelves</span><span class="ru">Полки</span></b></td><td><span class="en">Local · News from… · World, by the reader's country</span><span class="ru">Местные · Новости из… · Мир — по стране читателя</span></td><td><span class="en">Adjust for your market</span><span class="ru">Подстроить под ваш рынок</span></td><td><span class="en">Show fewer</span><span class="ru">Показывать меньше</span></td></tr>
+  </table></div>
+  <div class="split rev">
+    <div><h3><span class="en">In the reader's language</span><span class="ru">На языке читателя</span></h3><p><span class="en">The same app reads in the reader's own language: a local story in Russian, another in Portuguese.</span><span class="ru">То же приложение читается на родном языке читателя: местная новость на русском, другая — на португальском.</span></p></div>
+    <div class="phones"><figure class="phone"><img src="img/09_local_article_russian.jpg" alt="Local article in Russian" loading="lazy"></figure><figure class="phone"><img src="img/10_local_article_portuguese.jpg" alt="Article in Portuguese" loading="lazy"></figure></div>
+  </div>
+  <div class="grid g2">
+    <div class="card"><h3><span class="en">The rules are yours to change</span><span class="ru">Правила можно менять</span></h3><p><span class="en">Today the app puts first what touches a person's day. An environmental organisation, for example, could tune it to put environmental news first. You receive the complete source code, so nothing is locked; the guides explain where each change is made.</span><span class="ru">Сейчас приложение ставит выше всего то, что касается дня человека. Организация по защите природы, например, может настроить его так, чтобы на первом месте стояли новости об экологии. Вы получаете полный исходный код, поэтому ничего не заперто; в инструкциях объяснено, где вносится каждое изменение.</span></p></div>
+    <div class="card"><h3><span class="en">Ads</span><span class="ru">Реклама</span></h3><p><span class="en">Calm ad cards clearly marked as ads, a small "PARTNER" tag, and an advertiser bot with four ready packages.</span><span class="ru">Ненавязчивые рекламные карточки, чётко помеченные как реклама, метка «ПАРТНЁР» и бот для рекламодателей с четырьмя готовыми пакетами.</span></p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kick"><span class="en">The engine</span><span class="ru">Движок</span></div>
+  <h2><span class="en">It fills the feed by itself</span><span class="ru">Он сам наполняет ленту</span></h2>
+  <div class="flow">
+    <div class="step"><b>1 · <span class="en">Collect</span><span class="ru">Сбор</span></b><span class="en">Publishers' public feeds, country by country.</span><span class="ru">Открытые ленты изданий, страна за страной.</span></div>
+    <div class="step"><b>2 · <span class="en">Clean</span><span class="ru">Очистка</span></b><span class="en">Article text and photos, without clutter.</span><span class="ru">Текст статей и фото без мусора.</span></div>
+    <div class="step"><b>3 · <span class="en">Pick</span><span class="ru">Отбор</span></b><span class="en">AI keeps real news; drops ads and horoscopes.</span><span class="ru">ИИ оставляет настоящие новости, убирает рекламу и гороскопы.</span></div>
+    <div class="step"><b>4 · <span class="en">Translate</span><span class="ru">Перевод</span></b><span class="en">Into the reader's language.</span><span class="ru">На язык читателя.</span></div>
+    <div class="step"><b>5 · <span class="en">Check</span><span class="ru">Проверка</span></b><span class="en">A final gate fixes or drops broken cards.</span><span class="ru">Итоговый рубеж чинит или отбрасывает сломанные карточки.</span></div>
+    <div class="step"><b>6 · <span class="en">Publish</span><span class="ru">Публикация</span></b><span class="en">On a timetable, in readers' waking hours.</span><span class="ru">По расписанию, в часы бодрствования читателей.</span></div>
+  </div>
+  <div class="grid g4">
+    <div class="card"><div class="num">~29k</div><div class="numl"><span class="en">lines of app code (Kotlin)</span><span class="ru">строк кода приложения (Kotlin)</span></div></div>
+    <div class="card"><div class="num">~20k</div><div class="numl"><span class="en">lines of engine code (Python), plus ~5k lines of tests</span><span class="ru">строк кода движка (Python) и ~5k строк тестов</span></div></div>
+    <div class="card"><div class="num">46/46</div><div class="numl"><span class="en">automatic test suites passing on 19 Nov 2026</span><span class="ru">наборов автотестов проходят на 19.11.2026</span></div></div>
+  </div>
+  <p class="cap"><span class="en">Facts as of 19 November 2026: the engine has run on a schedule since 3 June 2026 (2,902 runs, 2,500 finished successfully — the count includes quick "feed already fresh" checks), about 13 scheduled updates a day, 2,200+ changes over five months.</span><span class="ru">Факты на 19 ноября 2026: движок работает по расписанию с 3 июня 2026 (2 902 запуска, 2 500 завершились успешно — в число входят быстрые проверки «лента уже свежая»), около 13 плановых обновлений в сутки, 2 200+ изменений за пять месяцев.</span></p>
+  <div class="card hi" style="margin-top:18px"><h3><span class="en">Why the time matters</span><span class="ru">Почему важно время</span></h3><p><span class="en">Bringing a system to the point where it runs reliably takes time, and it is the most expensive resource: five months of daily runs, 75+ problems found and fixed, a quality check, a schedule that holds. That is what you receive, already done.</span><span class="ru">Довести систему до надёжной работы требует времени, и это самый дорогой ресурс: пять месяцев ежедневных запусков, 75+ найденных и исправленных проблем, проверка качества, расписание, которое держится. Всё это вы получаете уже готовым.</span></p></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kick"><span class="en">What you get — and how the move works</span><span class="ru">Что вы получаете и как проходит переезд</span></div>
+  <h2><span class="en">Everything moves to your accounts</span><span class="ru">Всё переезжает на ваши аккаунты</span></h2>
+  <div class="grid g3">
+    <div class="card"><h3><span class="en">The code</span><span class="ru">Код</span></h3><ul><li><span class="en">The app (Kotlin)</span><span class="ru">Приложение (Kotlin)</span></li><li><span class="en">The engine (Python) with its test suites</span><span class="ru">Движок (Python) с наборами тестов</span></li><li><span class="en">The ad bot and the update scheduler</span><span class="ru">Бот рекламодателей и планировщик обновлений</span></li></ul></div>
+    <div class="card"><h3><span class="en">The Google Play page</span><span class="ru">Страница в Google Play</span></h3><ul><li><span class="en">Title, description, pictures and graphics in 7 languages — ready to reuse</span><span class="ru">Название, описание, картинки и графика на 7 языках — готовы к повторному использованию</span></li><li><span class="en">The app moves to your developer account</span><span class="ru">Приложение переезжает на ваш аккаунт разработчика</span></li></ul></div>
+    <div class="card"><h3><span class="en">Guides and records</span><span class="ru">Инструкции и записи</span></h3><ul><li><span class="en">Step-by-step guides (we prepare them for the handover)</span><span class="ru">Пошаговые инструкции (мы подготовим их к передаче)</span></li><li><span class="en">Editorial rules, quality standard, a log of 75+ solved problems</span><span class="ru">Редакционные правила, стандарт качества, журнал из 75+ решённых проблем</span></li></ul></div>
+  </div>
+  <div class="flow">
+    <div class="step"><b>1</b><span class="en">We talk and show you the app running</span><span class="ru">Разговариваем и показываем работающее приложение</span></div>
+    <div class="step"><b>2</b><span class="en">Google Play, Firebase and code move to your accounts</span><span class="ru">Google Play, Firebase и код переезжают на ваши аккаунты</span></div>
+    <div class="step"><b>3</b><span class="en">You set your own keys and accounts</span><span class="ru">Вы ставите свои ключи и свои аккаунты</span></div>
+    <div class="step"><b>4</b><span class="en">First run for your markets</span><span class="ru">Первый запуск под ваши рынки</span></div>
+    <div class="step"><b>5</b><span class="en">Support during the handover period</span><span class="ru">Поддержка в период передачи</span></div>
+  </div>
+  <div class="tablewrap"><table>
+    <tr><th><span class="en">Running cost</span><span class="ru">Статья расходов</span></th><th><span class="en">Roughly</span><span class="ru">Примерно</span></th></tr>
+    <tr><td><b><span class="en">Scheduler</span><span class="ru">Планировщик</span></b></td><td><span class="en">Free tier</span><span class="ru">Бесплатный тариф</span></td></tr>
+    <tr><td><b><span class="en">Computing</span><span class="ru">Вычисления</span></b></td><td><span class="en">GitHub Actions: free for public repositories, metered for private ones</span><span class="ru">GitHub Actions: бесплатно для публичных репозиториев, по счётчику для частных</span></td></tr>
+    <tr><td><b><span class="en">Database and hosting</span><span class="ru">База и хостинг</span></b></td><td><span class="en">Firebase, pay for what you use</span><span class="ru">Firebase, платите за использованное</span></td></tr>
+  </table></div>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="kick"><span class="en">Limitations</span><span class="ru">Ограничения</span></div>
+  <h2><span class="en">What is good to know</span><span class="ru">Что важно знать</span></h2>
+  <div class="grid g2">
+    <div class="card"><h3><span class="en">Not an audience business</span><span class="ru">Это не бизнес с аудиторией</span></h3><p><span class="en">Almost no readers yet; no revenue, audience or download numbers are included or promised. The machinery is finished; the readers are yours to build. The app is currently available in Google Play in Kyrgyzstan; you choose the countries in Play Console. Android only today.</span><span class="ru">Читателей пока почти нет; ни выручка, ни аудитория, ни число скачиваний не включены и не обещаны. Механизм готов, читателей строите вы. Сейчас приложение доступно в Google Play в Киргизии; страны вы выбираете в Play Console. Пока только Android.</span></p></div>
+    <div class="card"><h3><span class="en">Publishers</span><span class="ru">Издания</span></h3><p><span class="en">Article content comes from publishers' public feeds; the app shows an excerpt with attribution and a link to the original. No agreements with publishers have been signed; plan for that before scaling in a market.</span><span class="ru">Содержимое статей берётся из открытых лент изданий; приложение показывает фрагмент с указанием источника и ссылкой на оригинал. Договоров с изданиями не подписано; подумайте о них до роста на рынке.</span></p></div>
+    <div class="card"><h3><span class="en">Languages: built in, not all switched on</span><span class="ru">Языки: заложены, но включены не все</span></h3><p><span class="en">Five language editions are built in. To keep running costs low, the schedule currently updates the Russian edition only; the other four are switched on with a small configuration change (we document it). Quality figures above were measured while all five were running.</span><span class="ru">Заложено пять языковых выпусков. Чтобы держать расходы низкими, по расписанию сейчас обновляется только русский выпуск; остальные четыре включаются небольшим изменением настроек (мы его описываем). Цифры качества выше измерены, когда работали все пять.</span></p></div>
+    <div class="card"><h3><span class="en">Keys and accounts</span><span class="ru">Ключи и аккаунты</span></h3><p><span class="en">AI, Firebase and YouTube keys are replaced by you at the transfer. Deeper changes to the feed rules take developer time.</span><span class="ru">Ключи ИИ, Firebase и YouTube вы ставите свои при передаче. Более глубокие изменения правил ленты требуют времени разработчика.</span></p></div>
+    <div class="card"><h3><span class="en">What is not yet confirmed</span><span class="ru">Что ещё не подтверждено</span></h3><p><span class="en">Running costs are our own measurement, not a quote. Some guides are prepared for the handover rather than finished today.</span><span class="ru">Расходы — наш собственный замер, а не предложение. Часть инструкций готовится к передаче, а не готова уже сегодня.</span></p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="kick"><span class="en">FAQ</span><span class="ru">Вопросы и ответы</span></div>
+  <h2><span class="en">How the sale and the move work</span><span class="ru">Как проходит продажа и переезд</span></h2>
+  <div class="grid g2">
+    <div class="card"><h3><span class="en">How does the sale go?</span><span class="ru">Как проходит продажа?</span></h3><p><span class="en">Everything happens online. First you write to us; then a closer look at the code and the tests under NDA; then we agree the terms by e-mail; then the move, step by step.</span><span class="ru">Всё происходит онлайн. Сначала вы пишете нам; затем подробный осмотр кода и тестов под NDA; затем мы согласуем условия по электронной почте; затем переезд шаг за шагом.</span></p></div>
+    <div class="card"><h3><span class="en">How does the app move between Google Play accounts?</span><span class="ru">Как приложение переезжает между аккаунтами разработчика Google Play?</span></h3><p><span class="en">Google Play has a built-in app transfer. You open your own Google Play developer account (Google charges a one-time US$25 registration fee). We submit the transfer request in Play Console, you approve it, and Google's support reviews it. The store listing moves with the app.</span><span class="ru">В Google Play есть встроенная передача приложения. Вы открываете свой аккаунт разработчика Google Play (Google берёт разовый регистрационный взнос 25 долларов США). Мы подаём запрос на передачу в Play Console, вы его подтверждаете, и его проверяет поддержка Google. Страница в магазине переходит вместе с приложением.</span></p></div>
+    <div class="card"><h3><span class="en">How long does it take?</span><span class="ru">Сколько времени это занимает?</span></h3><p><span class="en">Google states that its support reviews a transfer request within two working days after you approve it. Google gives no total time: the rest depends on how quickly your developer account is ready and on the steps on both sides. We do not promise a date.</span><span class="ru">Google пишет, что его поддержка рассматривает запрос на передачу в течение двух рабочих дней после вашего подтверждения. Общий срок Google не называет: остальное зависит от того, как быстро готов ваш аккаунт разработчика и от шагов с обеих сторон. Дату мы не обещаем.</span></p></div>
+    <div class="card"><h3><span class="en">Is there any paperwork?</span><span class="ru">Нужны ли бумаги?</span></h3><p><span class="en">No paper. The e-mails and Play Console are all online, and the transfer needs no notary or paper documents. The terms are fixed in a short electronic agreement signed by e-mail or an e-signature service; see the <a href="Sale_Agreement_Template_EN.pdf">template (PDF)</a>. An NDA comes before the closer look.</span><span class="ru">Бумаги не нужны. Письма и Play Console — всё онлайн, для передачи не нужны нотариус и бумажные документы. Условия фиксируются коротким электронным договором, подписанным по e-mail или через сервис электронной подписи; см. <a href="Sale_Agreement_Template_RU.pdf">шаблон (PDF)</a>. Перед подробным осмотром — NDA.</span></p></div>
+    <div class="card"><h3><span class="en">What do I need to have?</span><span class="ru">Что нужно иметь мне?</span></h3><p><span class="en">A Google Play developer account, plus accounts for the parts the engine runs on (code hosting, scheduler, database and an AI-service key). We guide you through each one. The app's name and look you set yourself.</span><span class="ru">Аккаунт разработчика Google Play и аккаунты для частей, на которых работает движок (хранение кода, планировщик, база данных и ключ ИИ-сервиса). Мы проведём вас через каждый. Название и вид приложения вы задаёте сами.</span></p></div>
+    <div class="card"><h3><span class="en">What does not move by itself?</span><span class="ru">Что не переезжает само?</span></h3><p><span class="en">Per Google: test groups, earlier sales and earnings reports, and orders placed before the transfer stay behind, and the links to services such as Firebase and ads have to be reconnected. We do the reconnecting with you.</span><span class="ru">По данным Google: тестовые группы, прежние отчёты о продажах и доходах и заказы до передачи остаются у прежнего владельца, а связи с сервисами вроде Firebase и рекламы нужно подключить заново. Подключение мы делаем вместе с вами.</span></p></div>
+    <div class="card"><h3><span class="en">Can I try the app first?</span><span class="ru">Можно ли сначала попробовать приложение?</span></h3><p><span class="en">Yes. We send you a link to install it. Tell us your country, and we switch on the news in your language.</span><span class="ru">Да. Мы пришлём ссылку для установки. Назовите свою страну — мы включим новости на вашем языке.</span></p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="kick"><span class="en">Next steps</span><span class="ru">Следующие шаги</span></div>
+  <h2><span class="en">See it work, <em>then make it yours</em></span><span class="ru">Увидите в работе — <em>потом сделаете своим</em></span></h2>
+  <div class="grid g3">
+    <div class="card"><h3><span class="en">1 · A written exchange</span><span class="ru">1 · Переписка по почте</span></h3><p><span class="en">You tell us your goal and your country. We reply with details and a link to install the app.</span><span class="ru">Вы описываете задачу и называете страну. Мы отвечаем подробностями и ссылкой для установки приложения.</span></p></div>
+    <div class="card"><h3><span class="en">2 · A closer look</span><span class="ru">2 · Подробный осмотр</span></h3><p><span class="en">Under NDA: the code, the tests, the quality check results, the cost history.</span><span class="ru">Под NDA: код, тесты, результаты проверки качества, история расходов.</span></p></div>
+    <div class="card"><h3><span class="en">3 · The move</span><span class="ru">3 · Переезд</span></h3><p><span class="en">Everything moves to your accounts, with our step-by-step help.</span><span class="ru">Всё переезжает на ваши аккаунты с нашей пошаговой помощью.</span></p></div>
+  </div>
+  <p id="contact-line" style="margin-top:20px" hidden><span class="en">Contact: </span><span class="ru">Контакт: </span><a id="contact-link" href="#"></a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span class="en">MMR Lab · <span data-name>this app</span> · Facts as of 19 November 2026 (quality figures: 27 November 2026). This page describes an offer to discuss a transfer; it is not a promise of audience or income.</span>
+  <span class="ru">MMR Lab · <span data-name>это приложение</span> · Факты на 19 ноября 2026 (цифры качества — на 27 ноября 2026). Страница описывает предложение обсудить передачу; она не обещает ни аудитории, ни дохода.</span>
+</div></footer>
+
+<script>
+(function () {
+  // ---- OWNER SETTINGS ----
+  var SHOW_NAME = true;           // true -> the page uses the name below
+  var APP_NAME  = "Ticker 24/7";
+  var CONTACT   = "mmr.lab.help@gmail.com";           // e-mail address or https:// link; empty = contact block hidden
+  // ------------------------
+  var root = document.documentElement, l = "en";
+  try { var q = new URLSearchParams(location.search).get("lang"); if (q === "ru" || q === "en") l = q; else l = localStorage.getItem("l") || "en"; } catch (e) {}
+  function set(x) { l = x === "ru" ? "ru" : "en"; root.setAttribute("data-l", l); root.lang = l; try { localStorage.setItem("l", l); } catch (e) {} }
+  set(l);
+  [].forEach.call(document.querySelectorAll(".lang button"), function (b) { b.addEventListener("click", function () { set(b.getAttribute("data-set")); }); });
+  if (SHOW_NAME) {
+    document.title = APP_NAME + " — MMR Lab";
+    [].forEach.call(document.querySelectorAll("[data-name]"), function (n) { n.textContent = APP_NAME + (n.closest(".ru") ? " (рабочее название)" : " (working name)"); });
+    [].forEach.call(document.querySelectorAll("[data-name-cap]"), function (n) { n.textContent = APP_NAME + " (working name) is a"; });
+  }
+  if (CONTACT) {
+    var a = document.getElementById("contact-link");
+    a.href = /^https?:/.test(CONTACT) ? CONTACT : "mailto:" + CONTACT;
+    a.textContent = CONTACT.replace(/^https?:\/\//, "");
+    document.getElementById("contact-line").hidden = false;
+    document.getElementById("cta-contact").hidden = false;
+  }
+})();
+</script>
+</body>
+</html>
