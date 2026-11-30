@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-boksläsare för Android: gester i stället för inställningar — Slowread</title>
+<meta name="description" content="Slowread: en Android-läsare som du ställer in direkt på bokens sida, utan menyer. EPUB, FB2, MOBI, PDF, DjVu. Gratis klassiker på hyllorna och ett galleri med målarkonstens mästerverk och berättelser.">
+<link rel="canonical" href="https://mirlanmmr.github.io/sv/apps/slowread/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/slowread/">
+<link rel="alternate" hreflang="sv" href="https://mirlanmmr.github.io/sv/apps/slowread/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/slowread/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Slowread",
+  "applicationCategory": "ReferenceApplication",
+  "operatingSystem": "Android 7.0+",
+  "description": "En e-boksläsare för Android där typsnitt, storlek och färg ändras med gester direkt på sidan. Öppnar EPUB, FB2, MOBI, DOCX, PDF, DjVu, TXT. Gratis böcker i det fria och ett galleri med målarkonstens mästerverk och berättelser.",
+  "url": "https://mirlanmmr.github.io/sv/apps/slowread/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread",
+  "image": "https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/sv/"
+  },
+  "alternateName": [
+    "Slowread: Ebook Reader"
+  ],
+  "inLanguage": "sv"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/sv/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="sv">Svenska</summary><ul><li><a href="/apps/slowread/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/sv/apps/slowread/" hreflang="sv" lang="sv" data-lang="sv" aria-current="true">Svenska</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480" width="64" height="64" alt="Slowread-appikon">
+    <span>Slowread · e-boksläsare · Android · gratis</span>
+  </div>
+
+  <h1>En läsare som du ställer in direkt på bokens sida</h1>
+
+  <h2>Så började det</h2>
+  <p>Jag älskar att läsa, även om jag inte alltid hittar tid. Och jag har aldrig varit emot läsgadgetar. Förr satte jag ihop e-böcker på datorn, laddade in dem i en läsare och körde dem på en Nokia med knappar. När de moderna smartphonesen kom laddade jag ner och tecknade prenumerationer på ett par läsappar på en gång.</p>
+  <p>Vad gillade jag inte med dem? De hade massor av inställningar, och många av dem förstod jag inte. Jag grävde i inställningarna, ändrade något, gick ut för att se vad det blev och gick in igen. Nu när jag kan göra vilken app jag vill har jag äntligen tagit mig an det här.</p>
+  <p>Det första jag koncentrerade mig på var att göra läsaren så enkel att ställa in som möjligt. För att ändra något ska du inte behöva gå in i inställningar. Du ändrar direkt på skärmen med den öppna boken och ser resultatet på en gång. Behöver du ett annat typsnitt? Svep åt sidan över skärmen så byter typsnittet inför dina ögon. Behöver du större text? Dra isär två fingrar för att förstora, och att nypa åt andra hållet gör den mindre. Ett tryck på den övre zonen växlar mellan dina favoritteman, det vill säga bakgrundsfärg och textfärg.</p>
+  <p>Men det var bara början. Jag blev engagerad och såg till att det vid första öppningen av läsaren redan står böcker på hyllan, och dessutom gratis, i stället för en tom läsare eller en med bokhandel. Ett välkomstflöde hälsar dig med citat av stora författare och mästerverk ur världslitteraturen, prosa och poesi i det fria.</p>
+  <p>Jag sa att jag läser från en telefon med knappar och från en dator. Den bok jag ville ha hittade jag inte alltid på nätet. Vissa sällsynta böcker finns bara som PDF, och ofta är det skanningar. Jag har alltid velat läsa en PDF som en vanlig e-bok, inte kämpa med ett A4-ark på en liten skärm. Det lyckades jag med, liksom mycket annat. Jag tänker inte skriva om allt.</p>
+  <p>Jag lägger bara till en sak till. Som barn samlade vi på frimärken och sovjetiska vykort, och vi älskade att titta på dem. Jag, till exempel, studerade varje frimärke, vykort eller fotografi i detalj. Till och med mönstren på mattan på väggen. Det är något som sitter inbyggt i oss, och det är därför vi aldrig släpper smartphonesen. Jag lägger det inte den yngre generationen till last: det är ett tekniskt underverk. Hur som helst fick jag idén att upprepa något som ett frimärksalbum, där det ofta fanns miniatyrer av berömda målningar. Därför har Slowread ett bibliotek och ett galleri, med mästerverk i det fria samlade efter konstskolor.</p>
+  <p><b>Varför Slowread, och varför ”Läs i lugn och ro”?</b> För att skönlitteratur ska avnjutas, inte sväljas på språng. Vi är inte sådana som hela tiden jagar användaren: appen har inga läshastighetsräknare och inget tryck. Läs i din egen takt.</p>
+
+  <div class="short">
+    <p><b>Kort sagt.</b> Slowread är en e-boksläsare för Android. Typsnitt, storlek och färg ändras med gester direkt på bokens sida, utan att du behöver gå in i inställningarna. Den öppnar EPUB, FB2, MOBI, DOCX, PDF, DjVu och TXT. På hyllorna finns redan gratis böcker i det fria, och det finns sökning i Project Gutenberg, ett dagens citat och ett galleri med målarkonstens mästerverk med berättelser om målningarna. Appen är gratis, med reklam längst ned. Ingen registrering behövs.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Hämta på Google Play</a></p>
+  </div>
+
+  <h2>Vad den innehåller</h2>
+  <p><b>Bekväm läsning.</b></p>
+  <ul class="feat">
+    <li>Svep åt sidan för att byta typsnitt. Nyp eller dra isär fingrarna för att ändra textstorleken. Ett tryck på den övre zonen växlar mellan dina favoritteman, det vill säga bakgrunds- och textfärg. Rör vid mitten och dra för att få din egen färg, inte bara färdiga förinställningar.</li>
+    <li>Hänglåset högst upp låser utseendet, så att en oavsiktlig beröring inte kan ändra något.</li>
+    <li>Tryck vid kanten av ett stycke för att lägga till ett bokmärke. Bokmärken och anteckningar till ett stycke samlas på en enda panel.</li>
+    <li>Du kan använda ett eget typsnitt: välj ett på Google Fonts, ladda ner det, öppna filen i Slowread så sätts din bok i det.</li>
+    <li>Ett tryckfel i boken? Tryck länge vid ett stycke och rätta texten. Din ändring ligger kvar ovanpå boken och originalfilen berörs inte. Du kan spara en rättad kopia som EPUB eller FB2.</li>
+  </ul>
+  <p><b>Böcker.</b></p>
+  <ul class="feat">
+    <li>På hyllorna står redan erkända mästerverk ur världslitteraturen i det fria, prosa och poesi. På den engelska hyllan finns The Odyssey, Treasure Island, The Time Machine, The War of the Worlds, Shakespeares Sonnets och Leaves of Grass. Tryck på en bok så ligger den i ditt bibliotek.</li>
+    <li>Under hyllorna kan du söka i hela Project Gutenberg på engelska, över 33 000 verk. Ett kort berättar om boken innan du laddar ner den.</li>
+    <li>Du lägger till dina egna böcker själv: appen öppnar EPUB, FB2, MOBI, DOCX, PDF, DjVu (skanningar med textlager), TXT, MD och ZIP-arkiv med dem. En bok från dina nedladdningar, ett meddelandeprogram eller en webbläsare hamnar direkt i ditt bibliotek.</li>
+    <li>Biblioteket visar riktiga titlar, författare och omslag som hämtas från filen, inte en lista med filnamn. Innehållsförteckningen kommer från bokens egen struktur.</li>
+    <li>Vilket format du ska ladda ner: EPUB (rekommenderas) eller FB2. De innehåller levande text som anpassar sig efter ditt typsnitt, din storlek och din färg, och innehållsförteckning, omslag, bilder och fotnoter fungerar som avsett.</li>
+    <li>Dagens citat: varje dag en ny tanke från en stor författare, ord för ord ur utgåvan, med författare och översättare angivna.</li>
+  </ul>
+  <p><b>Ett galleri med mästerverk.</b> Från forntida egyptisk målning och Song-landskap via renässansen och Nederländernas gyllene tidsålder till Rembrandt, Hokusai, Van Gogh och Roerich. Verken är samlade efter epok och konstskola. Varje verk har en berättelse: vart man ska titta, den värld det kommer ur och varför det spelar roll. Du kan öppna en målning i helskärm och zooma in på ett penseldrag, en gest eller ett knappt synligt tecken. Galleribilderna laddas från internet.</p>
+
+  <h2>Vad den inte har</h2>
+  <ul class="feat">
+    <li>Det är en läsare, inte en butik. Nyutgivet och bästsäljare lägger du till själv, och appen säljer inga böcker. De gratis hyllorna består av böcker i det fria.</li>
+    <li>Det är inte en spårare för lästa böcker och ingen läshastighetsräknare. En annan app har samma namn, så sök efter ”Slowread” på Google Play och kontrollera ikonen och beskrivningen.</li>
+    <li>PDF-filer och skanningar läses inte lika smidigt som EPUB och FB2. För skannade böcker beror mycket på kvaliteten på textigenkänningen, och den kan innehålla fel.</li>
+    <li>Det finns reklam från Google AdMob. Det finns inga betalfunktioner eller köp i appen.</li>
+    <li>Den kräver Android 7.0 eller senare.</li>
+  </ul>
+
+  <h2>Hur är det med dina data</h2>
+  <p>Dina böcker stannar på din telefon och skickas aldrig någonstans. Din läsposition och dina bokmärken kan sparas i en dold appmapp på din egen Google Drive, men bara om du själv slår på det. Detaljer finns i <a href="/slowread-legal/">integritetspolicyn</a>. När du har lagt till dina böcker fungerar läsningen offline.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Hämta på Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/sv/">Alla appar</a></li>
+    <li><a href="/sv/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/sv/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/sv/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/sv/apps/easycounting/">Matte för barn: 2+2</a></li>
+    <li><a href="/slowread-legal/">Integritet</a></li>
+    <li><a href="/sv/slowread/terms-of-use.html">Villkor</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="sv" data-map='{"en":["/apps/slowread/","English","View this page in English"],"sv":["/sv/apps/slowread/","Svenska","Visa den här sidan på svenska"]}'></script><!--/i18n:script-->
+</body>
+</html>

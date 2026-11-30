@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matte för barn i åldern 4–7 år: räkna med ett litet tåg — Matte för barn: 2+2</title>
+<meta name="description" content="En Android-app som lär barn i åldern 4–7 år att addera och subtrahera på en tallinje: ett litet tåg stegar fram längs talen, och rätta svar låser upp nya fordon och konfetti. Ingen registrering.">
+<link rel="canonical" href="https://mirlanmmr.github.io/sv/apps/easycounting/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/easycounting/">
+<link rel="alternate" hreflang="sv" href="https://mirlanmmr.github.io/sv/apps/easycounting/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/easycounting/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Math for Kids: 2+2",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "En Android-app som lär barn i åldern 4–7 år att addera och subtrahera på en tallinje: ett litet tåg stegar fram längs talen, och rätta svar låser upp nya fordon.",
+  "url": "https://mirlanmmr.github.io/sv/apps/easycounting/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "image": "https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/sv/"
+  },
+  "audience": {
+    "@type": "PeopleAudience",
+    "suggestedMinAge": 4,
+    "suggestedMaxAge": 7
+  },
+  "inLanguage": "sv"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/sv/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="sv">Svenska</summary><ul><li><a href="/apps/easycounting/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/sv/apps/easycounting/" hreflang="sv" lang="sv" data-lang="sv" aria-current="true">Svenska</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480" width="64" height="64" alt="Matte för barn: 2+2-appikon">
+    <span>Matte för barn: 2+2 · Android · för 4–7 år · gratis</span>
+  </div>
+
+  <h1>Matte för barn: räkna med ett litet tåg</h1>
+
+  <h2>Så började det</h2>
+  <p>Det började med en enkel iakttagelse. Barn lär sig från noll, och först räknar alla på fingrarna. Jag ville ge dem något de kan se. En tallinje, till exempel: talen står på rad, och varje räkneoperation är steg längs den.</p>
+  <p>Hur fungerar det? Det finns en linjal från 0 till 10. Vi sätter skjutaren på 2. För att lägga till 2 till tar vi två steg tillsammans med barnet, och skjutaren landar på 4. Det finns nästan inget att förklara, eftersom allt syns.</p>
+  <p>Jag tror att det här är ett språng för ett barn: från fingrarna direkt till räknelogiken. Jag är övertygad om det, även om det är min åsikt och inte en vetenskaplig studie.</p>
+  <p>Att komma på en sådan tränare är lätt, men att bygga den är mycket svårare. Det var min första app, och mina första steg i vibe coding började med den: jag gjorde den tillsammans med AI.</p>
+  <p>Med tiden lade vi till mycket. Förutom tal upp till 10 finns nu tiotal och hundratal (upp till 1000), negativa tal och decimaltal. Och vi förvandlade linjalen till en järnväg. Därför är det ett litet tåg på omslaget, och nu är det tåget, inte en skjutare, som stegar fram längs talen. Vi lade till olika bakgrunder och musik för att hålla barnen intresserade. Och för rätt lösta exempel finns en belöning: ett nytt fordon låses upp och konfetti regnar.</p>
+  <p>Jag ville också att appen skulle kännas som en dagbok, inte en lärobok. Därför har den en välkomstskärm där barnet väljer ett smeknamn och ett framtida yrke. Därefter är det barnets egen personliga app, under barnets eget namn.</p>
+  <p>Vi blir glada om ens ett enda barn lär sig räkna med hjälp av vår app!</p>
+
+  <div class="short">
+    <p><b>Kort sagt.</b> En Android-app som lär barn i åldern 4–7 år att addera och subtrahera. Ett litet tåg stegar fram längs en tallinje medan barnet räknar stegen. Du kan börja med tal upp till 10 och gå vidare till tiotal och hundratal (upp till 1000), och sedan prova negativa tal och decimaltal. Lösta exempel låser upp nya fordon. Det finns ingen registrering och inga köp i appen. Appen är gratis men har reklam som begärs som barnriktad. Gränssnittet finns på 42 språk och följer telefonens språk.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Hämta på Google Play</a></p>
+  </div>
+
+  <h2>Vad den innehåller</h2>
+  <ul class="feat">
+    <li><b>En personlig app.</b> På välkomstskärmen väljer barnet ett smeknamn och ett framtida yrke. Allt detta lagras bara på enheten.</li>
+    <li><b>Lärande som syns.</b> Flytta tåget och räkna stegen. När du ser hur det går till faller räknelogiken på plats mycket snabbare.</li>
+    <li><b>Från enkelt till svårare.</b> Tal upp till 10, sedan tiotal (upp till 100) och hundratal (upp till 1000). För dem som går vidare: negativa tal och decimaltal, som introduceras genom enkel lek.</li>
+    <li><b>Belöningar.</b> Lös några exempel så öppnas ett nytt fordon: en bil, en traktor, ett skepp, ett flygplan, ett flygande tefat, en gul ubåt, en luftballong. Varje har sitt eget ljud och lämnar rök eller bubblor efter sig. Ett rätt svar utlöser konfetti.</li>
+    <li><b>Fordon låses upp ett i taget.</b> Först efter 5 lösta exempel, sedan 3, sedan 1. Därefter är varje fordon öppet i 18 timmar.</li>
+    <li><b>Bakgrunder.</b> Ritade som en barnteckning med blyerts: himmel, hus, anteckningsbok, rymden, hav, vinter och en blommande äng. Svep för att byta.</li>
+    <li><b>Ljud.</b> Mild bakgrundsmusik som ett tryck stänger av, och fem stegljud att välja bland.</li>
+    <li><b>Bekvämt.</b> Ett mörkt tema för studier när som helst på dygnet. Fungerar på telefoner och surfplattor, stående och liggande.</li>
+  </ul>
+
+  <h2>Vad den inte har</h2>
+  <ul class="feat">
+    <li>Appen lär ut addition och subtraktion. Det finns ingen multiplikation eller division.</li>
+    <li>Det finns reklam från Google AdMob. Den begärs som barnriktad, med betyget ”G”, och personanpassad reklam används inte. Det finns inga betalfunktioner eller köp i appen.</li>
+    <li>Appen samlar in anonym teknisk statistik (Firebase Analytics): appöppningar, appversion, enhetsmodell. Den samlar inte in namn, e-post eller andra personuppgifter. Detaljer finns i <a href="/sv/easycounting/privacy-policy.html">integritetspolicyn</a>.</li>
+    <li>Den kräver Android 8.0 eller senare.</li>
+  </ul>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Hämta på Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/sv/">Alla appar</a></li>
+    <li><a href="/sv/apps/slowread/">Slowread</a></li>
+    <li><a href="/sv/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/sv/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/sv/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/sv/easycounting/privacy-policy.html">Integritet</a></li>
+    <li><a href="/sv/easycounting/terms-of-use.html">Villkor</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="sv" data-map='{"en":["/apps/easycounting/","English","View this page in English"],"sv":["/sv/apps/easycounting/","Svenska","Visa den här sidan på svenska"]}'></script><!--/i18n:script-->
+</body>
+</html>
