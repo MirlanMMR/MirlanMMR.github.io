@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Математика за деца на 4–7 години: броене с влакче — Математика за деца: 2+2</title>
+<meta name="description" content="Android приложение, което учи деца на 4–7 години да събират и изваждат върху числова ос: малко влакче крачи по числата, а верните отговори отключват нови превозни средства и конфети. Без регистрация.">
+<link rel="canonical" href="https://mirlanmmr.github.io/bg/apps/easycounting/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/easycounting/">
+<link rel="alternate" hreflang="bg" href="https://mirlanmmr.github.io/bg/apps/easycounting/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/easycounting/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Math for Kids: 2+2",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "Android приложение, което учи деца на 4–7 години да събират и изваждат върху числова ос: малко влакче крачи по числата, а верните отговори отключват нови превозни средства.",
+  "url": "https://mirlanmmr.github.io/bg/apps/easycounting/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "image": "https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/bg/"
+  },
+  "audience": {
+    "@type": "PeopleAudience",
+    "suggestedMinAge": 4,
+    "suggestedMaxAge": 7
+  },
+  "inLanguage": "bg"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/bg/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="bg">Български</summary><ul><li><a href="/apps/easycounting/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/bg/apps/easycounting/" hreflang="bg" lang="bg" data-lang="bg" aria-current="true">Български</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480" width="64" height="64" alt="Икона на приложението Математика за деца: 2+2">
+    <span>Математика за деца: 2+2 · Android · за 4–7 години · безплатно</span>
+  </div>
+
+  <h1>Математика за деца: броене с влакче</h1>
+
+  <h2>Как започна всичко</h2>
+  <p>Започна с просто наблюдение. Децата се учат от нулата и отначало всички броят на пръсти. Исках да им дам нещо, което могат да видят. Например числова ос: числата стоят в редица, а всяка операция са стъпки по нея.</p>
+  <p>Как работи? Има линия от 0 до 10. Поставяме плъзгача на 2. За да добавим още 2, правим с детето две стъпки и плъзгачът стига до 4. Почти няма какво да се обяснява, защото всичко се вижда.</p>
+  <p>Мисля, че за детето това е скок: от пръстите направо към логиката на изчисленията. Убеден съм в това, макар да е мое мнение, а не научно изследване.</p>
+  <p>Да измислиш такъв тренажор е лесно, но да го направиш е много по-трудно. Беше първото ми приложение и първите ми стъпки във вайб кодинг започнаха с него: направих го заедно с ИИ.</p>
+  <p>С времето добавихме много неща. Освен числа до 10 вече има десетици и стотици (до 1000), отрицателни числа и десетични дроби. А линията превърнахме в железопътна линия. Затова на корицата има влакче и вече влакчето, а не плъзгачът, крачи по числата. Добавихме различни фонове и музика, за да не губят децата интерес. А за правилно решените примери има награда: отключва се ново превозно средство и вали конфети.</p>
+  <p>Исках още приложението да прилича на дневник, а не на учебник. Затова има екран за добре дошъл, където детето избира прякор и бъдеща професия. Оттам нататък това е негово лично приложение, под негово собствено име.</p>
+  <p>Ще се радваме, ако дори едно дете се научи да брои с помощта на нашето приложение!</p>
+
+  <div class="short">
+    <p><b>Накратко.</b> Android приложение, което учи деца на 4–7 години да събират и изваждат. Малко влакче крачи по числова ос, докато детето брои стъпките. Можеш да започнеш с числа до 10 и да преминеш към десетици и стотици (до 1000), после да опиташ отрицателни числа и десетични дроби. Решените примери отключват нови превозни средства. Няма регистрация и покупки в приложението. Приложението е безплатно, но съдържа реклами, заявявани като насочени към деца. Интерфейсът е на 42 езика и следва езика на телефона ти.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Изтегли от Google Play</a></p>
+  </div>
+
+  <h2>Какво има в него</h2>
+  <ul class="feat">
+    <li><b>Лично приложение.</b> На екрана за добре дошъл детето избира прякор и бъдеща професия. Всичко това се съхранява само на устройството.</li>
+    <li><b>Учене, което се вижда.</b> Движи влакчето и брой стъпките. Когато видиш как се получава, логиката на аритметиката се наслагва много по-бързо.</li>
+    <li><b>От просто към по-сложно.</b> Числа до 10, после десетици (до 100) и стотици (до 1000). За тези, които продължават по-нататък: отрицателни числа и десетични дроби, въведени чрез проста игра.</li>
+    <li><b>Награди.</b> Реши няколко примера и се отваря ново превозно средство: кола, трактор, кораб, самолет, летяща чиния, жълта подводница, балон с горещ въздух. Всяко има свой звук и оставя след себе си дим или мехурчета. Верният отговор пуска конфети.</li>
+    <li><b>Превозните средства се отключват едно по едно.</b> Първо след 5 решени примера, после 3, после 1. След това всяко превозно средство е отворено 18 часа.</li>
+    <li><b>Фонове.</b> Нарисувани като детска рисунка с молив: небе, къща, тетрадка, космос, море, зима и цъфтяща поляна. Плъзни, за да ги смениш.</li>
+    <li><b>Звук.</b> Нежна фонова музика, която се изключва с едно докосване, и пет звука на стъпките за избор.</li>
+    <li><b>Удобно.</b> Тъмна тема за учене по всяко време на деня. Работи на телефони и таблети, в портретна и пейзажна ориентация.</li>
+  </ul>
+
+  <h2>Какво няма в него</h2>
+  <ul class="feat">
+    <li>Приложението учи на събиране и изваждане. Няма умножение и деление.</li>
+    <li>Има реклами от Google AdMob. Заявяват се като насочени към деца, с рейтинг „G“, и не се използват персонализирани реклами. Няма платени функции или покупки в приложението.</li>
+    <li>Приложението събира анонимна техническа статистика (Firebase Analytics): отваряния на приложението, версия на приложението, модел на устройството. Не събира имена, имейл или други лични данни. Подробности има в <a href="/bg/easycounting/privacy-policy.html">политиката за поверителност</a>.</li>
+    <li>Изисква Android 8.0 или по-нов.</li>
+  </ul>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Изтегли от Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/bg/">Всички приложения</a></li>
+    <li><a href="/bg/apps/slowread/">Slowread</a></li>
+    <li><a href="/bg/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/bg/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/bg/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/bg/easycounting/privacy-policy.html">Поверителност</a></li>
+    <li><a href="/bg/easycounting/terms-of-use.html">Условия</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="bg" data-map='{"en":["/apps/easycounting/","English","View this page in English"],"bg":["/bg/apps/easycounting/","Български","Вижте тази страница на български"]}'></script><!--/i18n:script-->
+</body>
+</html>

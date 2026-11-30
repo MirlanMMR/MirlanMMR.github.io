@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Четец за е-книги за Android: жестове вместо настройки — Slowread</title>
+<meta name="description" content="Slowread: Android четец, който настройваш направо върху страницата на книгата, без менюта. EPUB, FB2, MOBI, PDF, DjVu. Безплатна класика по рафтовете и галерия със шедьоври на живописта с истории.">
+<link rel="canonical" href="https://mirlanmmr.github.io/bg/apps/slowread/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/slowread/">
+<link rel="alternate" hreflang="bg" href="https://mirlanmmr.github.io/bg/apps/slowread/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/slowread/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Slowread",
+  "applicationCategory": "ReferenceApplication",
+  "operatingSystem": "Android 7.0+",
+  "description": "Четец за е-книги за Android, в който шрифтът, размерът и цветът се променят с жестове направо върху страницата. Отваря EPUB, FB2, MOBI, DOCX, PDF, DjVu, TXT. Безплатни книги от обществено достояние и галерия със шедьоври на живописта с истории.",
+  "url": "https://mirlanmmr.github.io/bg/apps/slowread/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread",
+  "image": "https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/bg/"
+  },
+  "alternateName": [
+    "Slowread: Ebook Reader"
+  ],
+  "inLanguage": "bg"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/bg/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="bg">Български</summary><ul><li><a href="/apps/slowread/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/bg/apps/slowread/" hreflang="bg" lang="bg" data-lang="bg" aria-current="true">Български</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480" width="64" height="64" alt="Икона на приложението Slowread">
+    <span>Slowread · четец за е-книги · Android · безплатно</span>
+  </div>
+
+  <h1>Четец, който настройваш направо върху страницата на книгата</h1>
+
+  <h2>Как започна всичко</h2>
+  <p>Обичам да чета, макар че не винаги намирам време. И никога не съм бил против четящите джаджи. Едно време правех е-книги на компютъра, зареждах ги в четец и ги пусках на Nokia с бутони. Когато се появиха съвременните смартфони, веднага свалих и платих абонаменти за няколко приложения за четене.</p>
+  <p>Какво не ми харесваше в тях? Имаше много настройки и много от тях не разбирах. Ровех в настройките, променях нещо, излизах да видя какво е станало и пак влизах. Сега, когато мога да направя всяко приложение, което искам, най-накрая се заех и с това.</p>
+  <p>Първото, на което се съсредоточих, беше четецът да се настройва възможно най-просто. За да промениш нещо, не е нужно да влизаш в настройките. Променяш го направо върху екрана на отворената книга и веднага виждаш резултата. Трябва ти друг шрифт? Плъзни настрани по екрана и шрифтът се сменя пред очите ти. Трябва ти по-голям текст? Раздалечи два пръста, за да го уголемиш, а събиране на пръстите в обратната посока го намалява. Докосване на горната зона превключва любимите ти теми, тоест цвета на фона и на текста.</p>
+  <p>Но това беше само началото. Увлякох се и се погрижих при първото отваряне на четеца на рафта вече да има книги, при това безплатни, а не празен четец или четец с книжарница. Посреща те екран за добре дошъл с цитати на велики писатели и шедьоври на световната литература, проза и поезия от обществено достояние.</p>
+  <p>Казах, че чета от телефон с бутони и от компютър. Книгата, която исках, не винаги я намирах в интернет. Някои редки книги съществуват само като PDF и често са сканирани. Винаги съм искал да чета PDF като обикновена е-книга, а не да се боря с лист A4 на малък екран. Справих се, както и с много други неща. Няма да пиша за всичко.</p>
+  <p>Ще добавя само още нещо. Като деца събирахме пощенски марки и съветски картички и обичахме да ги разглеждаме. Аз например изучавах до най-малки подробности всяка марка, картичка или снимка. Дори шарките на килима на стената. Това е заложено в нас и затова никога не изпускаме смартфоните. Не обвинявам младото поколение за това: това е чудо на техниката. Както и да е, хрумна ми да повторя нещо като албум с марки, в които често имаше миниатюри на известни картини. Затова Slowread има библиотека и галерия със шедьоври от обществено достояние, събрани по художествени школи.</p>
+  <p><b>Защо Slowread и защо „Чети без бързане“?</b> Защото художествената литература е за наслада, а не за гълтане в движение. Ние не сме от хората, които постоянно подканят потребителя: в приложението няма броячи на скоростта на четене и никакъв натиск. Чети със собствено темпо.</p>
+
+  <div class="short">
+    <p><b>Накратко.</b> Slowread е четец за е-книги за Android. Шрифтът, размерът и цветът се променят с жестове направо върху страницата на книгата, без да влизаш в настройките. Отваря EPUB, FB2, MOBI, DOCX, PDF, DjVu и TXT. По рафтовете вече има безплатни книги от обществено достояние, има търсене в Project Gutenberg, цитат на деня и галерия със шедьоври на живописта с истории за картините. Приложението е безплатно, с реклами най-долу. Не е нужна регистрация.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Изтегли от Google Play</a></p>
+  </div>
+
+  <h2>Какво има в него</h2>
+  <p><b>Удобно четене.</b></p>
+  <ul class="feat">
+    <li>Плъзни настрани, за да смениш шрифта. Събери или раздалечи пръстите, за да промениш размера на текста. Докосване на горната зона превключва любимите ти теми, тоест цвета на фона и на текста. Докосни средата и плъзни, за да получиш собствен цвят, а не само готови предварителни настройки.</li>
+    <li>Катинарът най-горе заключва външния вид, така че случайно докосване да не може да промени нищо.</li>
+    <li>Докосни края на абзац, за да добавиш отметка. Отметките и бележките към абзац са събрани в един панел.</li>
+    <li>Можеш да използваш собствен шрифт: избери един в Google Fonts, свали го, отвори файла в Slowread и книгата ти ще бъде набрана с него.</li>
+    <li>Правописна грешка в книгата? Задръж дълго до абзаца и поправи текста. Поправката ти остава върху книгата, а оригиналният файл не се променя. Можеш да запазиш поправено копие като EPUB или FB2.</li>
+  </ul>
+  <p><b>Книги.</b></p>
+  <ul class="feat">
+    <li>По рафтовете вече има признати шедьоври на световната литература от обществено достояние, проза и поезия. На английския рафт са The Odyssey, Treasure Island, The Time Machine, The War of the Worlds, сонетите на Шекспир и Leaves of Grass. Докосни книга и тя е в библиотеката ти.</li>
+    <li>Под рафтовете можеш да търсиш в целия Project Gutenberg на английски, над 33 000 произведения. Карта ти разказва за книгата, преди да я изтеглиш.</li>
+    <li>Собствените си книги добавяш сам: приложението отваря EPUB, FB2, MOBI, DOCX, PDF, DjVu (сканирани с текстов слой), TXT, MD и ZIP архиви с тях. Книга от изтеглените файлове, от месинджър или от браузър попада направо в библиотеката ти.</li>
+    <li>Библиотеката показва истински заглавия, автори и корици, взети от файла, а не списък с имена на файлове. Съдържанието идва от структурата на самата книга.</li>
+    <li>Кой формат да изтеглиш: EPUB (препоръчително) или FB2. Съдържат жив текст, който се нагажда към шрифта, размера и цвета ти, а съдържанието, корицата, изображенията и бележките под линия работят както трябва.</li>
+    <li>Цитат на деня: всеки ден нова мисъл на велик писател, дума по дума от изданието, с посочени автор и преводач.</li>
+  </ul>
+  <p><b>Галерия със шедьоври.</b> От древноегипетската живопис и пейзажите от епохата Сун през Ренесанса и Златния век на Холандия до Рембранд, Хокусай, Ван Гог и Рьорих. Произведенията са събрани по епохи и художествени школи. Всяко има история: накъде да гледаш, от какъв свят идва и защо е важно. Можеш да отвориш картина на цял екран и да приближиш щрих на четката, жест или едва забележим знак. Изображенията в галерията се зареждат от интернет.</p>
+
+  <h2>Какво няма в него</h2>
+  <ul class="feat">
+    <li>Това е четец, а не магазин. Новите издания и бестселърите добавяш сам, а приложението не продава книги. Безплатните рафтове се състоят от книги от обществено достояние.</li>
+    <li>То не е тракер за прочетени книги и не е брояч на скоростта на четене. Друго приложение носи същото име, затова търси в Google Play „Slowread“ и провери иконата и описанието.</li>
+    <li>PDF файловете и сканираните документи не се четат така плавно като EPUB и FB2. При сканирани книги много зависи от качеството на разпознаването на текста и то може да съдържа грешки.</li>
+    <li>Има реклами от Google AdMob. Няма платени функции или покупки в приложението.</li>
+    <li>Изисква Android 7.0 или по-нов.</li>
+  </ul>
+
+  <h2>Какво е положението с данните ти</h2>
+  <p>Книгите ти остават на телефона ти и никога не се изпращат никъде. Позицията ти за четене и отметките могат да се запазват в скрита папка на приложението в собствения ти Google Drive, но само ако ти сам го включиш. Подробности има в <a href="/slowread-legal/">политиката за поверителност</a>. След като добавиш книгите си, четенето работи офлайн.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Изтегли от Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/bg/">Всички приложения</a></li>
+    <li><a href="/bg/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/bg/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/bg/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/bg/apps/easycounting/">Математика за деца: 2+2</a></li>
+    <li><a href="/slowread-legal/">Поверителност</a></li>
+    <li><a href="/bg/slowread/terms-of-use.html">Условия</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="bg" data-map='{"en":["/apps/slowread/","English","View this page in English"],"bg":["/bg/apps/slowread/","Български","Вижте тази страница на български"]}'></script><!--/i18n:script-->
+</body>
+</html>

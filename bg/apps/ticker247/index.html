@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Извънредни новини в панела за известия и уиджета за Android — Ticker 24/7</title>
+<meta name="description" content="Ticker 24/7: агрегатор за новини за Android. Спешните и важните новини идват в панела за известия и в еднореден уиджет. Местни новини, новини на твоя език и световни, телевизия на живо, радио, преглед на печата. Без регистрация.">
+<link rel="canonical" href="https://mirlanmmr.github.io/bg/apps/ticker247/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/ticker247/">
+<link rel="alternate" hreflang="bg" href="https://mirlanmmr.github.io/bg/apps/ticker247/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/ticker247/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Ticker 24/7",
+  "applicationCategory": "NewsApplication",
+  "operatingSystem": "Android 7.0+",
+  "description": "Агрегатор за новини за Android: спешни и важни новини в панела за известия и в еднореден уиджет, местни новини, новини на твоя език и световни, телевизия на живо, радио, преглед на печата.",
+  "url": "https://mirlanmmr.github.io/bg/apps/ticker247/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247",
+  "image": "https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/bg/"
+  },
+  "inLanguage": "bg"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/bg/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="bg">Български</summary><ul><li><a href="/apps/ticker247/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/bg/apps/ticker247/" hreflang="bg" lang="bg" data-lang="bg" aria-current="true">Български</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480" width="64" height="64" alt="Икона на приложението Ticker 24/7">
+    <span>Ticker 24/7 · Android · безплатно</span>
+  </div>
+
+  <h1>Извънредни новини в движение: в панела, в уиджет и в лентата</h1>
+
+  <p class="lead">Един поглед към изскачащото известие, докато шофираш, и вече си в течение.</p>
+
+  <h2>Как започна всичко</h2>
+  <p>Едно време работех на телевизия, в новинарска редакция. Но не е само това. Исках приложение, което да ти дава спешни и важни новини в движение. Представях си новинарска лента, която тече точно през екрана на смартфона.</p>
+  <p>Оказа се, че така не може. Правилата на Android и Google Play много неохотно позволяват на приложение да рисува върху други приложения и има причини за това: такава лента би разсейвала, би пречила на всичко останало и би източвала батерията.</p>
+  <p>Но щом се заех с известията в панела, не можех да спра. Работих по приложението почти половин година. То е второто ми приложение след броячното за деца и се превърна в пълноценен агрегатор за новини, в същия формат като Bloomberg или Google News.</p>
+  <p>Има известия в панела, уиджет „Новини на един ред“ и самото приложение: спешни и важни новини в карусел, после предавания на живо и радиостанции, прегледи на печата по актуални теми, жизненоважни новини (спиране на тока, злополука и подобни), интересни истории и времето. И най-важното: покриваме целия свят.</p>
+
+  <div class="short">
+    <p><b>Накратко.</b> Ticker 24/7 е агрегатор за новини за Android. Спешните и важните новини идват в панела за известия и в уиджета &bdquo;Новини на един ред&ldquo;. Вътре в приложението новините са разделени на три нива: местни, на твоя език и световни. Има и новинарски телевизионни канали на живо, радио, преглед на печата, времето и валутни курсове. Не е нужна регистрация. Приложението е безплатно, с реклами. Езици: руски, английски, испански, португалски и френски.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Изтегли от Google Play</a></p>
+  </div>
+
+  <h2>Какво има в него</h2>
+  <ul class="feat">
+    <li><b>Новинарска лента в панела.</b> Спешните и важните новини идват като известие и не е нужно да отваряш приложението.</li>
+    <li><b>Уиджетът &bdquo;Новини на един ред&ldquo;.</b> Една новина, едно изречение на началния екран, като историите се сменят една друга. Докосни го и се отваря пълната карта.</li>
+    <li><b>Три нива новини.</b> Местни: какво се случва в твоята държава. Твоят език: новини от държави, където също се говори на него. Световни: какво е важно навсякъде. Разделите остават отделни, така че сам избираш какво да четеш в момента.</li>
+    <li><b>Спешно и важно в карусел.</b> Най-големите истории са събрани най-горе, останалите отдолу. Лентата се обновява всеки час, денонощно.</li>
+    <li><b>Жизненоважни новини.</b> Спирания на тока, злополуки и всичко, което засяга ежедневието ти.</li>
+    <li><b>Телевизия и радио на живо.</b> Новинарските канали се пускат направо в приложението, без отиване в YouTube: пусни един и продължи да превърташ новините, без да го затваряш. Всеки език има свои канали. Има и новинарски радиостанции от твоята държава и на твоя език.</li>
+    <li><b>Преглед на печата.</b> Едно събитие през няколко редакции: кой го е съобщил пръв, кой е добавил подробност, къде версиите се различават. Всеки абзац носи името на изданието си, а от себе си не добавяме нито дума.</li>
+    <li><b>Интересни истории и времето.</b> Интересните истории са отделени от спешните и има прогноза за времето за избрания от теб град.</li>
+    <li><b>Цялата история в приложението.</b> Прочети цялата статия, без да прескачаш към сайта на издателя.</li>
+    <li><b>Отметки, курсове на валути и криптовалути, тъмна тема.</b> Запази история и се върни към нея по-късно.</li>
+  </ul>
+
+  <h2>Без шум</h2>
+  <p>Новините се подбират по едно правило: има ли реално събитие зад тях? Преразкази на чужди мнения, реклами, маскирани като статии, и хороскопи остават извън лентата. Четем всяко съобщение. Забеляза ли нещо грешно? Кажи ни и ще го поправим.</p>
+
+  <h2>Какво няма в него</h2>
+  <ul class="feat">
+    <li>Приложението се нуждае от връзка с интернет: без нея новините няма да се обновяват.</li>
+    <li>Има реклами от Google AdMob. Няма платени функции или абонаменти.</li>
+    <li>Показваме новини, а не официални съобщения на спешните служби. Ако си в опасност, следвай тях, а не нашето известие.</li>
+    <li>Интерфейсът е на пет езика: руски, английски, испански, португалски и френски.</li>
+    <li>Изисква Android 7.0 или по-нов.</li>
+  </ul>
+  <p>Какво съхранява приложението и накъде изпраща данни е описано в <a href="/bg/ticker247/privacy-policy.html">политиката за поверителност</a>.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Изтегли от Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/bg/">Всички приложения</a></li>
+    <li><a href="/bg/apps/slowread/">Slowread</a></li>
+    <li><a href="/bg/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/bg/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/bg/apps/easycounting/">Математика за деца: 2+2</a></li>
+    <li><a href="/bg/ticker247/privacy-policy.html">Поверителност</a></li>
+    <li><a href="/bg/ticker247/terms-of-use.html">Условия</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="bg" data-map='{"en":["/apps/ticker247/","English","View this page in English"],"bg":["/bg/apps/ticker247/","Български","Вижте тази страница на български"]}'></script><!--/i18n:script-->
+</body>
+</html>
