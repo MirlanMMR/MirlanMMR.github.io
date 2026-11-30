@@ -10,7 +10,7 @@
 "1667b5": "Saldo on tulot miinus menot. Jokaisen luvun alla on muutos edelliseen jaksoon verrattuna.",
 "9b9a84": "<b>Etumerkki</b> näyttää suunnan: ”+10 %” on enemmän, ”−4 %” on vähemmän.",
 "7c687d": "<b>Peukalo ja väri</b> näyttävät, onko se hyvä vai huono. Peukalo ylös, vihreä: parempi, koska menot laskivat tai tulot kasvoivat. Peukalo alas, punainen: huonompi.",
-"f4c80e": "Kunnes jakso päättyy, sitä verrataan edellisen jakson samaan päivämäärään: marraskuun 12 päivää lokakuun ensimmäisiin 12 päivään. Kuvateksti kertoo sen: ”viime kuuhun verrattuna, samat 12 päivää”.",
+"f4c80e": "Kunnes jakso päättyy, sitä verrataan edellisen jakson yhtä moneen päivään: marraskuun 12 päivää lokakuun ensimmäisiin 12 päivään. Kuvateksti kertoo sen: ”viime kuuhun verrattuna, samat 12 päivää”.",
 "aa01c7": "Menotahti",
 "4966da": "Kaksi viivaa: kirkas on tämän jakson menot sen alusta lähtien päivä päivältä; himmeä on sama edelliselle jaksolle. Kirkas himmeän yläpuolella tarkoittaa, että kulutat nopeammin kuin viime kerralla; alapuolella, hitaammin.",
 "7d5536": "Dynamiikka",
