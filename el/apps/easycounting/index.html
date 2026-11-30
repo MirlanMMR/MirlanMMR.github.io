@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Μαθηματικά για παιδιά 4–7 ετών: μέτρημα με ένα τρενάκι — Μαθηματικά για παιδιά: 2+2</title>
+<meta name="description" content="Μια εφαρμογή Android που διδάσκει σε παιδιά 4–7 ετών να προσθέτουν και να αφαιρούν σε αριθμογραμμή: ένα τρενάκι προχωρά στους αριθμούς και οι σωστές απαντήσεις ξεκλειδώνουν νέα οχήματα και κομφετί. Χωρίς εγγραφή.">
+<link rel="canonical" href="https://mirlanmmr.github.io/el/apps/easycounting/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/easycounting/">
+<link rel="alternate" hreflang="el" href="https://mirlanmmr.github.io/el/apps/easycounting/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/easycounting/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Math for Kids: 2+2",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "Μια εφαρμογή Android που διδάσκει σε παιδιά 4–7 ετών να προσθέτουν και να αφαιρούν σε αριθμογραμμή: ένα τρενάκι προχωρά στους αριθμούς και οι σωστές απαντήσεις ξεκλειδώνουν νέα οχήματα.",
+  "url": "https://mirlanmmr.github.io/el/apps/easycounting/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "image": "https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/el/"
+  },
+  "audience": {
+    "@type": "PeopleAudience",
+    "suggestedMinAge": 4,
+    "suggestedMaxAge": 7
+  },
+  "inLanguage": "el"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/el/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="el">Ελληνικά</summary><ul><li><a href="/apps/easycounting/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/el/apps/easycounting/" hreflang="el" lang="el" data-lang="el" aria-current="true">Ελληνικά</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480" width="64" height="64" alt="Εικονίδιο εφαρμογής Μαθηματικά για παιδιά: 2+2">
+    <span>Μαθηματικά για παιδιά: 2+2 · Android · για ηλικίες 4–7 · δωρεάν</span>
+  </div>
+
+  <h1>Μαθηματικά για παιδιά: μέτρημα με ένα τρενάκι</h1>
+
+  <h2>Πώς ξεκίνησαν όλα</h2>
+  <p>Ξεκίνησε από μια απλή παρατήρηση. Τα παιδιά μαθαίνουν από το μηδέν και στην αρχή όλα μετράνε στα δάχτυλα. Ήθελα να τους δώσω κάτι που μπορούν να δουν. Μια αριθμογραμμή, για παράδειγμα: οι αριθμοί στέκονται στη σειρά και κάθε πράξη είναι βήματα πάνω της.</p>
+  <p>Πώς λειτουργεί; Υπάρχει ένας χάρακας από το 0 έως το 10. Βάζουμε τον δρομέα στο 2. Για να προσθέσουμε άλλα 2, κάνουμε δύο βήματα μαζί με το παιδί και ο δρομέας φτάνει στο 4. Δεν υπάρχει σχεδόν τίποτα να εξηγήσεις, γιατί όλα φαίνονται.</p>
+  <p>Νομίζω ότι αυτό είναι άλμα για ένα παιδί: από τα δάχτυλα κατευθείαν στη λογική του υπολογισμού. Είμαι πεπεισμένος γι' αυτό, αν και είναι η γνώμη μου και όχι επιστημονική μελέτη.</p>
+  <p>Να σκεφτείς ένα τέτοιο εκπαιδευτικό παιχνίδι είναι εύκολο, αλλά να το φτιάξεις είναι πολύ πιο δύσκολο. Ήταν η πρώτη μου εφαρμογή και τα πρώτα μου βήματα στο vibe coding ξεκίνησαν με αυτήν: την έφτιαξα μαζί με AI.</p>
+  <p>Με τον καιρό προσθέσαμε πολλά. Εκτός από αριθμούς έως το 10, τώρα υπάρχουν δεκάδες και εκατοντάδες (έως το 1000), αρνητικοί αριθμοί και δεκαδικά κλάσματα. Και μετατρέψαμε τον χάρακα σε σιδηρόδρομο. Γι' αυτό στο εξώφυλλο υπάρχει ένα τρενάκι, και τώρα το τρενάκι, και όχι ένας δρομέας, προχωρά στους αριθμούς. Προσθέσαμε διαφορετικά φόντα και μουσική για να μένουν τα παιδιά ενδιαφερόμενα. Και για τα σωστά λυμένα παραδείγματα υπάρχει ανταμοιβή: ξεκλειδώνει ένα νέο όχημα και πέφτει βροχή κομφετί.</p>
+  <p>Ήθελα επίσης η εφαρμογή να μοιάζει με ημερολόγιο και όχι με σχολικό βιβλίο. Γι' αυτό έχει μια οθόνη καλωσορίσματος όπου το παιδί διαλέγει ένα παρατσούκλι και ένα μελλοντικό επάγγελμα. Από εκεί και πέρα είναι η δική του προσωπική εφαρμογή, με το δικό του όνομα.</p>
+  <p>Θα χαρούμε αν έστω και ένα παιδί μάθει να μετράει με τη βοήθεια της εφαρμογής μας!</p>
+
+  <div class="short">
+    <p><b>Εν συντομία.</b> Μια εφαρμογή Android που διδάσκει σε παιδιά 4–7 ετών να προσθέτουν και να αφαιρούν. Ένα τρενάκι προχωρά σε αριθμογραμμή ενώ το παιδί μετράει τα βήματα. Μπορείς να ξεκινήσεις με αριθμούς έως το 10 και να προχωρήσεις σε δεκάδες και εκατοντάδες (έως το 1000), και μετά να δοκιμάσεις αρνητικούς αριθμούς και δεκαδικά κλάσματα. Τα λυμένα παραδείγματα ξεκλειδώνουν νέα οχήματα. Δεν υπάρχει εγγραφή ούτε αγορές εντός εφαρμογής. Η εφαρμογή είναι δωρεάν αλλά έχει διαφημίσεις που ζητούνται ως προσανατολισμένες σε παιδιά. Η διεπαφή είναι σε 42 γλώσσες και ακολουθεί τη γλώσσα του τηλεφώνου σου.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Λήψη από το Google Play</a></p>
+  </div>
+
+  <h2>Τι περιλαμβάνει</h2>
+  <ul class="feat">
+    <li><b>Μια προσωπική εφαρμογή.</b> Στην οθόνη καλωσορίσματος το παιδί διαλέγει ένα παρατσούκλι και ένα μελλοντικό επάγγελμα. Όλα αυτά αποθηκεύονται μόνο στη συσκευή.</li>
+    <li><b>Μάθηση που τη βλέπεις.</b> Μετακίνησε το τρενάκι και μέτρα τα βήματα. Όταν βλέπεις πώς γίνεται, η λογική της αριθμητικής κατακάθεται πολύ πιο γρήγορα.</li>
+    <li><b>Από το απλό στο πιο δύσκολο.</b> Αριθμοί έως το 10, μετά δεκάδες (έως το 100) και εκατοντάδες (έως το 1000). Για όσους προχωρούν παραπέρα: αρνητικοί αριθμοί και δεκαδικά κλάσματα, που εισάγονται μέσα από απλό παιχνίδι.</li>
+    <li><b>Ανταμοιβές.</b> Λύσε μερικά παραδείγματα και ανοίγει ένα νέο όχημα: ένα αυτοκίνητο, ένα τρακτέρ, ένα πλοίο, ένα αεροπλάνο, ένα ιπτάμενο πιάτο, ένα κίτρινο υποβρύχιο, ένα αερόστατο. Το καθένα έχει τον δικό του ήχο και αφήνει πίσω του καπνό ή φυσαλίδες. Μια σωστή απάντηση πυροδοτεί κομφετί.</li>
+    <li><b>Τα οχήματα ξεκλειδώνουν ένα ένα.</b> Πρώτα μετά από 5 λυμένα παραδείγματα, μετά 3, μετά 1. Από εκεί και πέρα κάθε όχημα είναι ανοιχτό για 18 ώρες.</li>
+    <li><b>Φόντα.</b> Σχεδιασμένα σαν παιδικό σχέδιο με μολύβι: ουρανός, σπίτι, τετράδιο, διάστημα, θάλασσα, χειμώνας και ένα λιβάδι με λουλούδια. Σύρε για να τα αλλάξεις.</li>
+    <li><b>Ήχος.</b> Απαλή μουσική υπόκρουση που την κλείνει ένα άγγιγμα και πέντε ήχοι βημάτων για να διαλέξεις.</li>
+    <li><b>Άνετο.</b> Ένα σκούρο θέμα για μελέτη οποιαδήποτε ώρα της ημέρας. Λειτουργεί σε τηλέφωνα και tablet, σε κατακόρυφο και οριζόντιο προσανατολισμό.</li>
+  </ul>
+
+  <h2>Τι δεν έχει</h2>
+  <ul class="feat">
+    <li>Η εφαρμογή διδάσκει πρόσθεση και αφαίρεση. Δεν υπάρχει πολλαπλασιασμός ή διαίρεση.</li>
+    <li>Υπάρχουν διαφημίσεις από το Google AdMob. Ζητούνται ως προσανατολισμένες σε παιδιά, με βαθμολογία «G», και δεν χρησιμοποιούνται εξατομικευμένες διαφημίσεις. Δεν υπάρχουν επί πληρωμή λειτουργίες ή αγορές εντός εφαρμογής.</li>
+    <li>Η εφαρμογή συλλέγει ανώνυμα τεχνικά στατιστικά (Firebase Analytics): ανοίγματα εφαρμογής, έκδοση εφαρμογής, μοντέλο συσκευής. Δεν συλλέγει ονόματα, email ή άλλα προσωπικά δεδομένα. Οι λεπτομέρειες υπάρχουν στην <a href="/el/easycounting/privacy-policy.html">πολιτική απορρήτου</a>.</li>
+    <li>Απαιτεί Android 8.0 ή νεότερο.</li>
+  </ul>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Λήψη από το Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/el/">Όλες οι εφαρμογές</a></li>
+    <li><a href="/el/apps/slowread/">Slowread</a></li>
+    <li><a href="/el/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/el/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/el/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/el/easycounting/privacy-policy.html">Απόρρητο</a></li>
+    <li><a href="/el/easycounting/terms-of-use.html">Όροι</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="el" data-map='{"en":["/apps/easycounting/","English","View this page in English"],"el":["/el/apps/easycounting/","Ελληνικά","Δείτε αυτή τη σελίδα στα ελληνικά"]}'></script><!--/i18n:script-->
+</body>
+</html>

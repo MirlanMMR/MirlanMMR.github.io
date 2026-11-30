@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Αριθμομηχανή για Android με πέντε οθόνες και δική σου διάταξη — Calculator: Themes &amp; Widget</title>
+<meta name="description" content="Μια αριθμομηχανή για Android που τη φτιάχνεις μόνος σου: 5 οθόνες, 22 θέματα, προσαρμοσμένα πλήκτρα, widget και αριθμομηχανή δανείων με το πραγματικό επιτόκιο. Δωρεάν, λειτουργεί χωρίς σύνδεση.">
+<link rel="canonical" href="https://mirlanmmr.github.io/el/apps/calculator/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/calculator/">
+<link rel="alternate" hreflang="el" href="https://mirlanmmr.github.io/el/apps/calculator/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/calculator/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Calculator: Themes & Widget",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "Μια αριθμομηχανή για Android που τη φτιάχνεις μόνος σου: 5 οθόνες, 22 θέματα, προσαρμοσμένα πλήκτρα, widget και αριθμομηχανή δανείων με το πραγματικό επιτόκιο.",
+  "url": "https://mirlanmmr.github.io/el/apps/calculator/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.calculator",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.calculator",
+  "image": "https://mirlanmmr.github.io/img/calculator.png",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/el/"
+  },
+  "inLanguage": "el"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/el/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="el">Ελληνικά</summary><ul><li><a href="/apps/calculator/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/el/apps/calculator/" hreflang="el" lang="el" data-lang="el" aria-current="true">Ελληνικά</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="/img/calculator.png" width="64" height="64" alt="Εικονίδιο εφαρμογής Calculator: Themes &amp; Widget">
+    <span>Calculator: Themes &amp; Widget · Android · δωρεάν</span>
+  </div>
+
+  <h1>Μια αριθμομηχανή με πέντε οθόνες που τη φτιάχνεις μόνος σου</h1>
+
+  <h2>Πώς ξεκίνησαν όλα</h2>
+  <p>Ήθελα να κατεβάσω μια αριθμομηχανή με άνετη διάταξη. Αυτό ήταν όλο. Έψαξα πολύ, κατέβασα δυο δεκάδες και καμία δεν μου κάθισε. Πρώτα ήρθε η έκπληξη, μετά η κούραση, μετά μια πραγματική απογοήτευση. Κάποια στιγμή το άφησα και χρησιμοποίησα την προεγκατεστημένη.</p>
+  <p>Τίποτα όμως δεν κρατάει για πάντα κάτω από το φεγγάρι. Ήρθε η εποχή της τεχνητής νοημοσύνης. Δεν βούτηξα αμέσως: όπως πολλοί από εσάς, πέρασα μερικά χρόνια βλέποντας reels για νευρωνικά δίκτυα και παραγόμενα βίντεο. Μια μέρα δοκίμασα να φτιάξω μια εφαρμογή με AI.</p>
+  <p>Το πρώτο που έφτιαξα δεν ήταν αριθμομηχανή αλλά <a href="/el/apps/easycounting/">μια εφαρμογή μέτρησης για παιδιά</a>: ένας χάρακας με δρομέα. Βάζεις τον δρομέα στο 2 και για να προσθέσεις άλλα 2 κάνεις δύο βήματα μαζί με το παιδί και φτάνει στο 4. Νομίζω ότι είναι πραγματικό άλμα για ένα παιδί: σταματά να μετράει στα δάχτυλα και βλέπει αμέσως πώς προκύπτει το αποτέλεσμα. Είμαι πεπεισμένος γι' αυτό, αν και είναι η γνώμη μου και όχι επιστημονική μελέτη. Αυτή την ιστορία θα την πω ξεχωριστά. Εκεί ξεκίνησαν τα πρώτα μου βήματα στο vibe coding.</p>
+  <p>Λοιπόν, πίσω στην αριθμομηχανή. Δεν ήθελα να φτιάξω άλλη μία ίδια με τις υπόλοιπες. Χρειαζόμουν μια αριθμομηχανή που να προσαρμόζεται όσο γίνεται περισσότερο. Αλλά αυτό δεν είναι το κυριότερο. Το κυριότερο είναι ότι έχει όχι μία ή δύο οθόνες αλλά πέντε. Γιατί όχι; Ένας υπολογιστής μπορεί να έχει τρεις οθόνες. Θα μπορούσα να πάω πιο ψηλά, αλλά αποφάσισα ότι οι πέντε αρκούν.</p>
+  <p>Γιατί τόσες οθόνες; Για να μη χρειάζεται να κρατάς το αποτέλεσμα στο μυαλό σου. Σύρε την οθόνη στο πλάι, υπολόγισε σε μια νέα και, αν χρειαστεί να κοιτάξεις κάτι, γύρνα στην πρώτη. Με άλλα λόγια, είναι μια επανεξέταση του ιστορικού και της μνήμης σε βολική μορφή.</p>
+
+  <div class="short">
+    <p><b>Εν συντομία.</b> Μια αριθμομηχανή για Android. Μπορείς να μετακινείς, να αφαιρείς και να προσθέτεις πλήκτρα και να διαλέγεις θέμα, χρώμα, γραμματοσειρά και ήχους. Η κύρια διαφορά είναι ότι έχει πέντε οθόνες: υπολόγισε σε μία, σύρε στο πλάι και συνέχισε σε άλλη. Υπάρχει αριθμομηχανή δανείων, ποσοστά, γεωμετρία, μετατροπέας και widget για την αρχική οθόνη. Λειτουργεί χωρίς σύνδεση. Είναι δωρεάν, με banner διαφήμισης στο κάτω μέρος. Η διεπαφή είναι στα ρωσικά και τα αγγλικά.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.calculator">Λήψη από το Google Play</a></p>
+  </div>
+
+  <h2>Τι περιλαμβάνει</h2>
+  <p><b>Φτιάξ' την όπως θέλεις.</b></p>
+  <ul class="feat">
+    <li>22 θέματα: φωτεινά, σκούρα και «ηλεκτρονικά» με φωτεινά ψηφία επτά τμημάτων όπως οι παλιές αριθμομηχανές (κόκκινο και πράσινο LED, κόκκινο και πράσινο LCD).</li>
+    <li>Το δικό σου χρώμα έμφασης, 5 σχήματα πλήκτρων, 7 γραμματοσειρές.</li>
+    <li>Η δική σου διάταξη: μετακίνησε, αφαίρεσε και πρόσθεσε πλήκτρα. Βάλε τα + − × ÷ δεξιά ή αριστερά, κάτι βολικό για αριστερόχειρες.</li>
+    <li>Εφέ αφής (κυματισμός, δαχτυλίδια, λάμψη, σπίθες), ήχοι πλήκτρων και δόνηση. Όλα προαιρετικά.</li>
+  </ul>
+  <p><b>Υπολόγισε.</b></p>
+  <ul class="feat">
+    <li>5 οθόνες: υπολόγισε σε μία, σύρε στο πλάι και συνέχισε σε άλλη. Έως 10 αγαπημένες αριθμομηχανές, με άμεση εναλλαγή μεταξύ τους.</li>
+    <li>Μενού μηχανικού στο πλήκτρο fx: ρίζες, δυνάμεις, τριγωνομετρία, λογάριθμοι, π και e.</li>
+    <li>Ιστορικό υπολογισμών, επεξεργασία με τον δρομέα, αντιγραφή και επικόλληση.</li>
+  </ul>
+  <p><b>Τύποι πρόχειροι.</b></p>
+  <ul class="feat">
+    <li>Ποσοστά: τι ποσοστό είναι ένας αριθμός, πρόσθεση ή αφαίρεση ποσοστού, ποσοστιαία μεταβολή, φόρος, σύνθετη αύξηση.</li>
+    <li>Γεωμετρία: κύκλος, ορθογώνιο, τρίγωνο, ορθογώνιο παραλληλεπίπεδο, κύλινδρος, σφαίρα, κώνος. Εισήγαγε τις τιμές και πάρε την απάντηση.</li>
+    <li>Μετατροπέας: μήκος, μάζα, θερμοκρασία, εμβαδόν, όγκος, ταχύτητα, δεδομένα.</li>
+  </ul>
+  <p><b>Δάνεια.</b> Τοκοχρεωλυτικές και διαφοροποιημένες δόσεις, πρόγραμμα πληρωμών, χρεώσεις και το πραγματικό ετήσιο επιτόκιο. Μπορείς να ελέγξεις μια προσφορά με σταθερό επιτόκιο και να δεις πόσο κοστίζει πραγματικά.</p>
+  <p><b>Widget.</b> Μια μίνι αριθμομηχανή στην αρχική οθόνη που επεκτείνεται σε πλήρη οθόνη. Η διαφάνεια και το θέμα ρυθμίζονται. Τα παραδείγματα που λύνονται στο widget πηγαίνουν στο ιστορικό.</p>
+
+  <h2>Τι δεν έχει</h2>
+  <ul class="feat">
+    <li>Προς το παρόν η διεπαφή είναι μόνο στα ρωσικά και τα αγγλικά. Ακολουθεί τη γλώσσα του τηλεφώνου σου και στο Android 13 και νεότερο μπορείς να ορίσεις ξεχωριστά τη γλώσσα της εφαρμογής.</li>
+    <li>Στο κάτω μέρος εμφανίζεται ένα banner διαφήμισης από το Google AdMob. Δεν υπάρχουν επί πληρωμή λειτουργίες ή συνδρομές.</li>
+    <li>Τα εργαλεία δανείων και ποσοστών δίνουν εκτιμήσεις, όχι οικονομικές συμβουλές. Έλεγξε τη σύμβασή σου για τους ακριβείς όρους.</li>
+    <li>Απαιτεί Android 8.0 ή νεότερο.</li>
+  </ul>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.calculator">Λήψη από το Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/el/">Όλες οι εφαρμογές</a></li>
+    <li><a href="/el/apps/slowread/">Slowread</a></li>
+    <li><a href="/el/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/el/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/el/apps/easycounting/">Μαθηματικά για παιδιά: 2+2</a></li>
+    <li><a href="/el/calculator/privacy-policy.html">Απόρρητο</a></li>
+    <li><a href="/el/calculator/terms.html">Όροι</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="el" data-map='{"en":["/apps/calculator/","English","View this page in English"],"el":["/el/apps/calculator/","Ελληνικά","Δείτε αυτή τη σελίδα στα ελληνικά"]}'></script><!--/i18n:script-->
+</body>
+</html>

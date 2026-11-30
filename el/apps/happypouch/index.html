@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Εφαρμογή καταγραφής εξόδων για Android χωρίς συνδρομή — Happy Pouch</title>
+<meta name="description" content="Happy Pouch: μια εφαρμογή προσωπικών οικονομικών για Android. Στατιστικά, προϋπολογισμοί ανά κατηγορία, μετατροπέας νομισμάτων, μεταφορά των δεδομένων σου από άλλη εφαρμογή. Όλες οι λειτουργίες δωρεάν, χωρίς συνδρομή, λειτουργεί χωρίς σύνδεση.">
+<link rel="canonical" href="https://mirlanmmr.github.io/el/apps/happypouch/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/happypouch/">
+<link rel="alternate" hreflang="el" href="https://mirlanmmr.github.io/el/apps/happypouch/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/happypouch/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Expense Tracker: Happy Pouch",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "Μια εφαρμογή προσωπικών οικονομικών για Android: έσοδα και έξοδα, προϋπολογισμοί ανά κατηγορία, στατιστικά, μετατροπέας νομισμάτων, μεταφορά δεδομένων από άλλη εφαρμογή. Όλες οι λειτουργίες δωρεάν.",
+  "url": "https://mirlanmmr.github.io/el/apps/happypouch/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "image": "https://mirlanmmr.github.io/img/happypouch.png",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/el/"
+  },
+  "alternateName": [
+    "Happy Pouch"
+  ],
+  "inLanguage": "el"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/el/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="el">Ελληνικά</summary><ul><li><a href="/apps/happypouch/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/el/apps/happypouch/" hreflang="el" lang="el" data-lang="el" aria-current="true">Ελληνικά</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="/img/happypouch.png" width="64" height="64" alt="Εικονίδιο εφαρμογής Happy Pouch">
+    <span>Happy Pouch · Android · δωρεάν</span>
+  </div>
+
+  <h1>Παρακολούθηση χρημάτων χωρίς επιπλέον χρέωση</h1>
+
+  <h2>Πώς ξεκίνησαν όλα</h2>
+  <p>Για αρκετά χρόνια χρησιμοποιούσα ο ίδιος μια εφαρμογή καταγραφής εξόδων. Δεν θα πω ποια και δεν θα την κακολογήσω. Είχε όμως ένα μείον, και όχι το μοναδικό, αλλά το πιο προφανές: ήταν ακριβή. Δεν ξέρω τι σκέφτονται οι δημιουργοί τέτοιων εφαρμογών, αλλά είχα την αίσθηση ότι φτιάχτηκε για ανθρώπους που έχουν λεφτά. Δηλαδή για ανθρώπους που έχουν πολλά.</p>
+  <p>Επειδή μπορώ να το κάνω μόνος μου, αποφάσισα να φτιάξω πρώτα μια εφαρμογή για τον εαυτό μου. Και, χωρίς ψεύτικη μετριοφροσύνη, δεν θα ήμουν ο εαυτός μου αν δεν είχα σκεφτεί μερικούς τρόπους να την κάνω ακόμα καλύτερη. Είναι καλύτερη όχι μόνο επειδή είναι δωρεάν.</p>
+  <p>Εκτός από μια ωραία διεπαφή, έχει πολλά χρήσιμα: ενσωματωμένο μετατροπέα νομισμάτων, στατιστικά και συγκριτική ανάλυση, υπενθυμίσεις πληρωμών και πολλά άλλα. Σε πολλές παρόμοιες εφαρμογές τέτοιες λειτουργίες υπάρχουν μόνο με συνδρομή ή εφάπαξ αγορά. Εδώ είναι διαθέσιμες σε όλους.</p>
+
+  <div class="short">
+    <p><b>Εν συντομία.</b> Μια εφαρμογή Android όπου καταγράφεις τα έσοδα και τα έξοδά σου. Έχει κατηγορίες και προϋπολογισμούς, πολλά νομίσματα και πορτοφόλια, μετατροπέα, στατιστικά και υπενθυμίσεις πληρωμών. Λειτουργεί χωρίς διαδίκτυο και χωρίς εγγραφή. Τα δεδομένα σου αποθηκεύονται στο τηλέφωνό σου. Τα αντίγραφα ασφαλείας στο δικό σου Google Drive είναι προαιρετικά και κρυπτογραφημένα. Μπορείς να μεταφέρεις τα δεδομένα σου από άλλη εφαρμογή με ένα αρχείο. Όλες οι λειτουργίες είναι δωρεάν, χωρίς συνδρομές ή αγορές. Στο κάτω μέρος εμφανίζεται ένα μικρό banner διαφήμισης.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Λήψη από το Google Play</a></p>
+  </div>
+
+  <h2>Τι περιλαμβάνει</h2>
+  <ul class="feat">
+    <li><b>Μια καταχώριση σε λίγα δευτερόλεπτα.</b> Διάλεξε κατηγορία με ένα άγγιγμα. Για τακτικά έξοδα η εφαρμογή θυμάται το συνηθισμένο ποσό σου. Το πεδίο ποσού έχει ενσωματωμένη αριθμομηχανή: μπορείς να πληκτρολογήσεις 120+45 ή 15% χωρίς να φύγεις από την κάρτα.</li>
+    <li><b>Ένας τροχός κατηγοριών.</b> Δείχνει το μερίδιο κάθε κατηγορίας για μια ημέρα, εβδομάδα, μήνα, τρίμηνο ή έτος. Σύρε για να μετακινηθείς μεταξύ περιόδων· άγγιξε το εικονίδιο μιας κατηγορίας για να δεις το ποσό και το μερίδιό της.</li>
+    <li><b>Νομίσματα και πορτοφόλια.</b> Πολλά νομίσματα και πορτοφόλια, με μεταφορές μεταξύ τους. Ο μετατροπέας υπολογίζει το ποσό σε οποιοδήποτε νόμισμα: τις ισοτιμίες αγοράς και πώλησης τις εισάγεις εσύ.</li>
+    <li><b>Στατιστικά για σένα.</b> Πού πάνε τα χρήματα: τα απαραίτητα, χόμπι και αθλητισμός, μικρές χαρές, τα απρόοπτα. Ρυθμός δαπανών: αυτός ο μήνας σε σχέση με τον προηγούμενο. Τι έρχεται ακόμα αυτόν τον μήνα, με πρόβλεψη. Ένα κατώτατο όριο υπολοίπου για το οποίο η εφαρμογή σε προειδοποιεί καθώς το πλησιάζεις.</li>
+    <li><b>Σύγκριση και προϋπολογισμοί.</b> Για κάθε κατηγορία βλέπεις τι αυξήθηκε και τι μειώθηκε σε σχέση με την προηγούμενη περίοδο. Μπορείς να ορίσεις μηνιαίο προϋπολογισμό ανά κατηγορία και η εφαρμογή σε προειδοποιεί στο 80% και στο 100% του ορίου.</li>
+    <li><b>Πληρωμές.</b> Δάνεια, δόσεις, ενοίκιο, λογαριασμοί κοινής ωφέλειας: τι έχει πληρωθεί, τι απομένει και πότε είναι η επόμενη πληρωμή. Τα τακτικά έσοδα, όπως ο μισθός ή η προκαταβολή, παρακολουθούνται κι αυτά.</li>
+    <li><b>Δικές σου κατηγορίες.</b> Όποια χρώματα, όποιο emoji ως εικονίδιο, υποκατηγορίες και υπενθυμίσεις. Μια διαγραμμένη καταχώριση ή υποκατηγορία περιμένει 90 ημέρες στον κάδο και μπορεί να επαναφερθεί.</li>
+    <li><b>Απόρρητο.</b> Η λειτουργία «Μόνο εικονίδια» είναι ένας διακόπτης και κανείς δεν μπορεί να διαβάσει τα έξοδά σου πάνω από τον ώμο σου. Ξεκλείδωσε με PIN, δακτυλικό αποτύπωμα ή αναγνώριση προσώπου.</li>
+    <li><b>Μεταφορά από άλλη εφαρμογή.</b> Βρες το «Εξαγωγή» στην παλιά σου εφαρμογή, αποθήκευσε το αρχείο και άνοιξέ το στο Happy Pouch («Μεταφορά δεδομένων / εισαγωγή κίνησης λογαριασμού»). Λειτουργούν αρχεία CSV, Excel (XLS και XLSX), QIF, OFX, QFX, QBO και SQLite. Πριν από την εισαγωγή βλέπεις ποια στήλη πηγαίνει πού, ώστε να μπορείς να το ελέγξεις.</li>
+  </ul>
+
+  <h2>Πού βρίσκονται τα δεδομένα σου</h2>
+  <p>Οι καταχωρίσεις και τα ποσά βρίσκονται στο τηλέφωνό σου και δεν πηγαίνουν πουθενά, εκτός αν ενεργοποιήσεις εσύ τα αντίγραφα ασφαλείας. Τα αντίγραφα αποθηκεύονται στον φάκελο Documents/HappyPouch του τηλεφώνου και παραμένουν ακόμα κι αν απεγκαταστήσεις την εφαρμογή. Προαιρετικά μπορείς να ενεργοποιήσεις αυτόματη δημιουργία αντιγράφων στο δικό σου Google Drive: η εφαρμογή βλέπει μόνο τα αρχεία που δημιούργησε. Αν συνδεθείς με Google, τα αντίγραφα κρυπτογραφούνται με το κλειδί του λογαριασμού σου και δεν ανοίγουν χωρίς αυτό. Έτσι μεταφέρονται και τα δεδομένα σου σε νέο τηλέφωνο: ένα αρχείο αντιγράφου ανοίγει από διαχειριστή αρχείων ή από το Google Drive.</p>
+
+  <h2>Τι δεν έχει</h2>
+  <ul class="feat">
+    <li>Δεν συνδέεται με τράπεζες. Εισάγεις τις συναλλαγές μόνος σου ή τις φορτώνεις από αρχείο κίνησης λογαριασμού.</li>
+    <li>Υπάρχει ένα μικρό banner διαφήμισης (Google AdMob). Δεν υπάρχουν συνδρομές, επί πληρωμή λειτουργίες ή αγορές εντός εφαρμογής.</li>
+    <li>Η διεπαφή είναι στα αγγλικά και τα ρωσικά.</li>
+    <li>Απαιτεί Android 8.0 ή νεότερο.</li>
+  </ul>
+  <p>Αν κάτι δεν είναι σαφές, δες τη <a href="/happypouch/help/en/">βοήθεια</a>.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Λήψη από το Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/el/">Όλες οι εφαρμογές</a></li>
+    <li><a href="/el/apps/slowread/">Slowread</a></li>
+    <li><a href="/el/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/el/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/el/apps/easycounting/">Μαθηματικά για παιδιά: 2+2</a></li>
+    <li><a href="/apps/happypouch/languages/">Το Happy Pouch σε 26 γλώσσες</a></li>
+    <li><a href="/el/happypouch/privacy-policy.html">Απόρρητο</a></li>
+    <li><a href="/el/happypouch/terms-of-use.html">Όροι</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="el" data-map='{"en":["/apps/happypouch/","English","View this page in English"],"el":["/el/apps/happypouch/","Ελληνικά","Δείτε αυτή τη σελίδα στα ελληνικά"]}'></script><!--/i18n:script-->
+</body>
+</html>
