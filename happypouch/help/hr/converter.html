@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pretvarač valuta u aplikaciji Happy Pouch — kako ga koristiti</title>
+<meta name="description" content="Kako radi pretvarač valuta u aplikaciji Happy Pouch: glavna valuta, kupovni i prodajni tečajevi, pretvaranje iznosa, usporedba dviju valuta, offline.">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/happypouch/help/en/converter.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://mirlanmmr.github.io/happypouch/help/zh/converter.html">
+<link rel="alternate" hreflang="es" href="https://mirlanmmr.github.io/happypouch/help/es/converter.html">
+<link rel="alternate" hreflang="es-419" href="https://mirlanmmr.github.io/happypouch/help/es-419/converter.html">
+<link rel="alternate" hreflang="id" href="https://mirlanmmr.github.io/happypouch/help/id/converter.html">
+<link rel="alternate" hreflang="pt" href="https://mirlanmmr.github.io/happypouch/help/pt/converter.html">
+<link rel="alternate" hreflang="pt-PT" href="https://mirlanmmr.github.io/happypouch/help/pt-PT/converter.html">
+<link rel="alternate" hreflang="ru" href="https://mirlanmmr.github.io/happypouch/help/ru/converter.html">
+<link rel="alternate" hreflang="ja" href="https://mirlanmmr.github.io/happypouch/help/ja/converter.html">
+<link rel="alternate" hreflang="de" href="https://mirlanmmr.github.io/happypouch/help/de/converter.html">
+<link rel="alternate" hreflang="fr" href="https://mirlanmmr.github.io/happypouch/help/fr/converter.html">
+<link rel="alternate" hreflang="tr" href="https://mirlanmmr.github.io/happypouch/help/tr/converter.html">
+<link rel="alternate" hreflang="vi" href="https://mirlanmmr.github.io/happypouch/help/vi/converter.html">
+<link rel="alternate" hreflang="ko" href="https://mirlanmmr.github.io/happypouch/help/ko/converter.html">
+<link rel="alternate" hreflang="it" href="https://mirlanmmr.github.io/happypouch/help/it/converter.html">
+<link rel="alternate" hreflang="th" href="https://mirlanmmr.github.io/happypouch/help/th/converter.html">
+<link rel="alternate" hreflang="pl" href="https://mirlanmmr.github.io/happypouch/help/pl/converter.html">
+<link rel="alternate" hreflang="uk" href="https://mirlanmmr.github.io/happypouch/help/uk/converter.html">
+<link rel="alternate" hreflang="nl" href="https://mirlanmmr.github.io/happypouch/help/nl/converter.html">
+<link rel="alternate" hreflang="ro" href="https://mirlanmmr.github.io/happypouch/help/ro/converter.html">
+<link rel="alternate" hreflang="el" href="https://mirlanmmr.github.io/happypouch/help/el/converter.html">
+<link rel="alternate" hreflang="cs" href="https://mirlanmmr.github.io/happypouch/help/cs/converter.html">
+<link rel="alternate" hreflang="sv" href="https://mirlanmmr.github.io/happypouch/help/sv/converter.html">
+<link rel="alternate" hreflang="hu" href="https://mirlanmmr.github.io/happypouch/help/hu/converter.html">
+<link rel="alternate" hreflang="bg" href="https://mirlanmmr.github.io/happypouch/help/bg/converter.html">
+<link rel="alternate" hreflang="da" href="https://mirlanmmr.github.io/happypouch/help/da/converter.html">
+<link rel="alternate" hreflang="fi" href="https://mirlanmmr.github.io/happypouch/help/fi/converter.html">
+<link rel="alternate" hreflang="no" href="https://mirlanmmr.github.io/happypouch/help/no/converter.html">
+<link rel="alternate" hreflang="hr" href="https://mirlanmmr.github.io/happypouch/help/hr/converter.html">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/happypouch/help/en/converter.html"><!--/i18n:alternates-->
+<link rel="stylesheet" href="/happypouch/help/help.css">
+</head>
+<body>
+<div class="lang"><!--i18n:switcher--><details class="langs"><summary lang="hr">Hrvatski</summary><ul><li><a href="/happypouch/help/en/converter.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/happypouch/help/zh/converter.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/happypouch/help/es/converter.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/happypouch/help/es-419/converter.html" hreflang="es-419" lang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="/happypouch/help/id/converter.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/happypouch/help/pt/converter.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/happypouch/help/pt-PT/converter.html" hreflang="pt-PT" lang="pt-PT" data-lang="pt-PT">Português (Portugal)</a></li><li><a href="/happypouch/help/ru/converter.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/happypouch/help/ja/converter.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/happypouch/help/de/converter.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/happypouch/help/fr/converter.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/happypouch/help/tr/converter.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/happypouch/help/vi/converter.html" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/happypouch/help/ko/converter.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/happypouch/help/it/converter.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/happypouch/help/th/converter.html" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="/happypouch/help/pl/converter.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/happypouch/help/uk/converter.html" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/happypouch/help/nl/converter.html" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/happypouch/help/ro/converter.html" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/happypouch/help/el/converter.html" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/happypouch/help/cs/converter.html" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/happypouch/help/sv/converter.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/happypouch/help/hu/converter.html" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/happypouch/help/bg/converter.html" hreflang="bg" lang="bg" data-lang="bg">Български</a></li><li><a href="/happypouch/help/da/converter.html" hreflang="da" lang="da" data-lang="da">Dansk</a></li><li><a href="/happypouch/help/fi/converter.html" hreflang="fi" lang="fi" data-lang="fi">Suomi</a></li><li><a href="/happypouch/help/no/converter.html" hreflang="no" lang="no" data-lang="no">Norsk</a></li><li><a href="/happypouch/help/hr/converter.html" hreflang="hr" lang="hr" data-lang="hr" aria-current="true">Hrvatski</a></li></ul></details><!--/i18n:switcher--></div>
+<div class="crumbs"><a href="/happypouch/help/hr/">Pomoć za Happy Pouch</a> · Pretvarač valuta</div>
+<h1>Pretvarač valuta</h1>
+<p class="lead">Pretvarač radi kao ploča u mjenjačnici: svaka valuta ima kupovnu i prodajnu cijenu. Tečajeve upisuješ sam; aplikacija ih ne preuzima i radi bez interneta.</p>
+
+<h2>Gdje je</h2>
+<p>Otvori bočni izbornik: gumb s tri crte gore lijevo na „Početnoj”, u „Unosima” ili u „Statistici”. Pretvarač se nalazi ispod izbora razdoblja.</p>
+
+<h2>Glavna valuta</h2>
+<p>Svi tečajevi upisuju se u odnosu na glavnu valutu, onu u kojoj trenutačno pratiš. Prikazana je kao gumb sa zastavom iznad polja iznosa. Da je promijeniš, idi u „Postavke”, odjeljak „Valute”, i označi potrebnu kao „Glavnu”.</p>
+
+<h2>Kako dodati valutu</h2>
+<p>Dodirni „+ Valuta” ispod ploče i upiši naziv ili kôd: „USD”, „euro”, „jen”. Valuta se pojavljuje u popisu; glavna valuta se ne mijenja.</p>
+
+<h2>Kako upisati tečaj</h2>
+<p>Svaka valuta na ploči ima dva polja:</p>
+<table>
+  <tr><th>Polje</th><th>Što upisati u njega</th></tr>
+  <tr><td>Kupnja</td><td>Koliko glavne valute mjenjačnica <b>daje tebi</b> za jednu jedinicu ove valute.</td></tr>
+  <tr><td>Prodaja</td><td>Koliko glavne valute mjenjačnica <b>uzima od tebe</b> za jednu jedinicu ove valute.</td></tr>
+</table>
+<p>Primjer: glavna valuta je euro, a ploča mjenjačnice prikazuje dolar na 0,91 / 0,93. Upiši 0,91 u „Kupnja” i 0,93 u „Prodaja”.</p>
+<p>Dovoljno je jedno polje: ta se cijena tada koristi u oba smjera. Prazno polje ili nula znači da tečaja nema. Tečaj se sprema odmah; gumba „Spremi” nema.</p>
+
+<h2>Kako pretvoriti iznos</h2>
+<ol>
+  <li>Upiši iznos u polje iznad ploče. Možeš računati odmah tamo: 100+50.</li>
+  <li>Rezultat u drugoj valuti pojavljuje se desno.</li>
+  <li>Strelica između njih mijenja smjer: rezultat postaje novi iznos i izračun ide unatrag.</li>
+</ol>
+<p>Ispod rezultata piše koja je cijena korištena, na primjer „$ – Kupnja”.</p>
+
+<h2>Zašto obrnuto pretvaranje daje drugačiji rezultat</h2>
+<p>Zato što mjenjačnica tako radi: kupuje jeftinije nego što prodaje. Kad mijenjaš dolare u eure, mjenjačnica <b>kupuje</b> od tebe, pa se koristi kupovna cijena. Kad mijenjaš eure u dolare, ona <b>prodaje</b> tebi, pa se koristi prodajna cijena. Aplikacija bira cijenu prema smjeru strelice.</p>
+<p>Da bi koristio drugu cijenu, dodirni njezino polje na ploči. Zasvijetli i izračun je koristi.</p>
+
+<h2>Usporedba dviju valuta međusobno</h2>
+<p>Dodirni cijenu jedne valute, a zatim cijenu druge, na primjer dolara i funte. Izračun zadržava te dvije, bez glavne valute. Da vratiš glavnu valutu, dodirni njezin gumb sa zastavom iznad polja iznosa.</p>
+<p>Nije potrebno upisivati izravan tečaj među njima: aplikacija ide preko glavne valute. Ako nova valuta još nema tečaj prema glavnoj valuti, ali ima prema drugoj valuti koja ga ima, izračun ide preko nje.</p>
+
+<h2>Što se događa s tečajevima</h2>
+<ul>
+  <li>Pohranjuju se samo na telefonu i ulaze u sigurnosnu kopiju zajedno s unosima.</li>
+  <li>Ne ažuriraju se sami: ako se tečaj promijenio, ispravi broj na ploči.</li>
+  <li>Kad promijeniš glavnu valutu, tečajeve ne treba ponovno upisivati: aplikacija ih preračunava u suprotnom smjeru.</li>
+  <li>Ako izbrišeš valutu, njezini se tečajevi brišu s njom.</li>
+</ul>
+
+<p class="note">Pretvarač ne upisuje ništa u troškove ni prihode. To je kalkulator: izračunava koliko dobivaš pri zamjeni, ali ne bilježi samu zamjenu.</p>
+
+<footer><a href="/happypouch/help/hr/">← Sve teme</a></footer>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="hr" data-map='{"en":["/happypouch/help/en/converter.html","English","View this page in English"],"zh":["/happypouch/help/zh/converter.html","简体中文","查看简体中文版本"],"es":["/happypouch/help/es/converter.html","Español","Ver esta página en español"],"es-419":["/happypouch/help/es-419/converter.html","Español (Latinoamérica)","Ver esta página en español (Latinoamérica)"],"id":["/happypouch/help/id/converter.html","Bahasa Indonesia","Lihat halaman ini dalam Bahasa Indonesia"],"pt":["/happypouch/help/pt/converter.html","Português","Ver esta página em português"],"pt-PT":["/happypouch/help/pt-PT/converter.html","Português (Portugal)","Ver esta página em português (Portugal)"],"ru":["/happypouch/help/ru/converter.html","Русский","Открыть эту страницу на русском"],"ja":["/happypouch/help/ja/converter.html","日本語","このページを日本語で見る"],"de":["/happypouch/help/de/converter.html","Deutsch","Diese Seite auf Deutsch ansehen"],"fr":["/happypouch/help/fr/converter.html","Français","Voir cette page en français"],"tr":["/happypouch/help/tr/converter.html","Türkçe","Bu sayfayı Türkçe görüntüle"],"vi":["/happypouch/help/vi/converter.html","Tiếng Việt","Xem trang này bằng tiếng Việt"],"ko":["/happypouch/help/ko/converter.html","한국어","이 페이지를 한국어로 보기"],"it":["/happypouch/help/it/converter.html","Italiano","Visualizza questa pagina in italiano"],"th":["/happypouch/help/th/converter.html","ไทย","ดูหน้านี้เป็นภาษาไทย"],"pl":["/happypouch/help/pl/converter.html","Polski","Zobacz tę stronę po polsku"],"uk":["/happypouch/help/uk/converter.html","Українська","Переглянути цю сторінку українською"],"nl":["/happypouch/help/nl/converter.html","Nederlands","Bekijk deze pagina in het Nederlands"],"ro":["/happypouch/help/ro/converter.html","Română","Vezi această pagină în limba română"],"el":["/happypouch/help/el/converter.html","Ελληνικά","Δείτε αυτή τη σελίδα στα ελληνικά"],"cs":["/happypouch/help/cs/converter.html","Čeština","Zobrazit tuto stránku v češtině"],"sv":["/happypouch/help/sv/converter.html","Svenska","Visa den här sidan på svenska"],"hu":["/happypouch/help/hu/converter.html","Magyar","A lap megtekintése magyarul"],"bg":["/happypouch/help/bg/converter.html","Български","Вижте тази страница на български"],"da":["/happypouch/help/da/converter.html","Dansk","Se denne side på dansk"],"fi":["/happypouch/help/fi/converter.html","Suomi","Näytä tämä sivu suomeksi"],"no":["/happypouch/help/no/converter.html","Norsk","Se denne siden på norsk"],"hr":["/happypouch/help/hr/converter.html","Hrvatski","Pogledaj ovu stranicu na hrvatskom"]}'></script><!--/i18n:script-->
+</body>
+</html>

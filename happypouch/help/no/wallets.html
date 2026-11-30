@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lommebøker, valutaer og overføringer i Happy Pouch</title>
+<meta name="description" content="Hvordan valutaer og lommebøker fungerer i Happy Pouch: hovedvaluta, inngående saldo, nedre grense, registrere i en lommebok, overføringer mellom lommebøker.">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/happypouch/help/en/wallets.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://mirlanmmr.github.io/happypouch/help/zh/wallets.html">
+<link rel="alternate" hreflang="es" href="https://mirlanmmr.github.io/happypouch/help/es/wallets.html">
+<link rel="alternate" hreflang="es-419" href="https://mirlanmmr.github.io/happypouch/help/es-419/wallets.html">
+<link rel="alternate" hreflang="id" href="https://mirlanmmr.github.io/happypouch/help/id/wallets.html">
+<link rel="alternate" hreflang="pt" href="https://mirlanmmr.github.io/happypouch/help/pt/wallets.html">
+<link rel="alternate" hreflang="pt-PT" href="https://mirlanmmr.github.io/happypouch/help/pt-PT/wallets.html">
+<link rel="alternate" hreflang="ru" href="https://mirlanmmr.github.io/happypouch/help/ru/wallets.html">
+<link rel="alternate" hreflang="ja" href="https://mirlanmmr.github.io/happypouch/help/ja/wallets.html">
+<link rel="alternate" hreflang="de" href="https://mirlanmmr.github.io/happypouch/help/de/wallets.html">
+<link rel="alternate" hreflang="fr" href="https://mirlanmmr.github.io/happypouch/help/fr/wallets.html">
+<link rel="alternate" hreflang="tr" href="https://mirlanmmr.github.io/happypouch/help/tr/wallets.html">
+<link rel="alternate" hreflang="vi" href="https://mirlanmmr.github.io/happypouch/help/vi/wallets.html">
+<link rel="alternate" hreflang="ko" href="https://mirlanmmr.github.io/happypouch/help/ko/wallets.html">
+<link rel="alternate" hreflang="it" href="https://mirlanmmr.github.io/happypouch/help/it/wallets.html">
+<link rel="alternate" hreflang="th" href="https://mirlanmmr.github.io/happypouch/help/th/wallets.html">
+<link rel="alternate" hreflang="pl" href="https://mirlanmmr.github.io/happypouch/help/pl/wallets.html">
+<link rel="alternate" hreflang="uk" href="https://mirlanmmr.github.io/happypouch/help/uk/wallets.html">
+<link rel="alternate" hreflang="nl" href="https://mirlanmmr.github.io/happypouch/help/nl/wallets.html">
+<link rel="alternate" hreflang="ro" href="https://mirlanmmr.github.io/happypouch/help/ro/wallets.html">
+<link rel="alternate" hreflang="el" href="https://mirlanmmr.github.io/happypouch/help/el/wallets.html">
+<link rel="alternate" hreflang="cs" href="https://mirlanmmr.github.io/happypouch/help/cs/wallets.html">
+<link rel="alternate" hreflang="sv" href="https://mirlanmmr.github.io/happypouch/help/sv/wallets.html">
+<link rel="alternate" hreflang="hu" href="https://mirlanmmr.github.io/happypouch/help/hu/wallets.html">
+<link rel="alternate" hreflang="bg" href="https://mirlanmmr.github.io/happypouch/help/bg/wallets.html">
+<link rel="alternate" hreflang="da" href="https://mirlanmmr.github.io/happypouch/help/da/wallets.html">
+<link rel="alternate" hreflang="fi" href="https://mirlanmmr.github.io/happypouch/help/fi/wallets.html">
+<link rel="alternate" hreflang="no" href="https://mirlanmmr.github.io/happypouch/help/no/wallets.html">
+<link rel="alternate" hreflang="hr" href="https://mirlanmmr.github.io/happypouch/help/hr/wallets.html">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/happypouch/help/en/wallets.html"><!--/i18n:alternates-->
+<link rel="stylesheet" href="/happypouch/help/help.css">
+</head>
+<body>
+<div class="lang"><!--i18n:switcher--><details class="langs"><summary lang="no">Norsk</summary><ul><li><a href="/happypouch/help/en/wallets.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/happypouch/help/zh/wallets.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/happypouch/help/es/wallets.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/happypouch/help/es-419/wallets.html" hreflang="es-419" lang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="/happypouch/help/id/wallets.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/happypouch/help/pt/wallets.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/happypouch/help/pt-PT/wallets.html" hreflang="pt-PT" lang="pt-PT" data-lang="pt-PT">Português (Portugal)</a></li><li><a href="/happypouch/help/ru/wallets.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/happypouch/help/ja/wallets.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/happypouch/help/de/wallets.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/happypouch/help/fr/wallets.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/happypouch/help/tr/wallets.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/happypouch/help/vi/wallets.html" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/happypouch/help/ko/wallets.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/happypouch/help/it/wallets.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/happypouch/help/th/wallets.html" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="/happypouch/help/pl/wallets.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/happypouch/help/uk/wallets.html" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/happypouch/help/nl/wallets.html" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/happypouch/help/ro/wallets.html" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/happypouch/help/el/wallets.html" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/happypouch/help/cs/wallets.html" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/happypouch/help/sv/wallets.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/happypouch/help/hu/wallets.html" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/happypouch/help/bg/wallets.html" hreflang="bg" lang="bg" data-lang="bg">Български</a></li><li><a href="/happypouch/help/da/wallets.html" hreflang="da" lang="da" data-lang="da">Dansk</a></li><li><a href="/happypouch/help/fi/wallets.html" hreflang="fi" lang="fi" data-lang="fi">Suomi</a></li><li><a href="/happypouch/help/no/wallets.html" hreflang="no" lang="no" data-lang="no" aria-current="true">Norsk</a></li><li><a href="/happypouch/help/hr/wallets.html" hreflang="hr" lang="hr" data-lang="hr">Hrvatski</a></li></ul></details><!--/i18n:switcher--></div>
+<div class="crumbs"><a href="/happypouch/help/no/">Happy Pouch-hjelp</a> · Lommebøker og valutaer</div>
+<h1>Lommebøker og valutaer</h1>
+<p class="lead">En valuta er det du teller penger i. En lommebok er der de ligger: kontanter, et kort, en innskuddskonto. Lommebøker er valgfrie: du kan ganske enkelt holde oversikt over alt i én valuta.</p>
+
+<h2>Valutaer</h2>
+<p>«Innstillinger» → «Valutaer». Ved første oppstart oppretter appen landets valuta.</p>
+<ul>
+  <li><b>Legg til</b>: knappen «+» i delens overskrift. Et navn eller en kode er nok: «USD», «euro».</li>
+  <li><b>Start</b>: valutaen du ser på akkurat nå. Marker den i listen; «Start», «Poster» og «Statistikk» viser postene i den.</li>
+  <li><b>Inngående saldo</b>: beløpet registreringen starter fra. Deretter regnes saldoen ut for deg.</li>
+  <li><b>Nedre saldogrense</b>: en valgfri grenselinje. Når pengene dine nærmer seg den, blir beløpet «Til rådighet» gult; under den, rødt.</li>
+</ul>
+<p class="note">Å slette en valuta sletter alle poster, betalinger og lommebøker i den. Den siste valutaen kan ikke slettes.</p>
+
+<h2>Lommebøker</h2>
+<p>«Innstillinger» → «Lommebøker» → «+». En lommebok har et navn, en valuta, en gjeldende saldo og et ikon.</p>
+<ul>
+  <li>Det kan være så mange lommebøker du vil: to kort, kontanter, en innskuddskonto.</li>
+  <li>Hver lommebok har sin egen valuta. Kontanter i euro og kontanter i dollar er to lommebøker.</li>
+  <li>Du kan holde oversikt over krypto på samme måte: legg til en valuta som USDT og en lommebok i den. Beløp lagres med to desimaler, så små brøkdeler av en bitcoin kan ikke registreres.</li>
+</ul>
+
+<h2>Slik knytter du en post til en lommebok</h2>
+<p>I postkortet vises det under beløpet knapper for den valutaens lommebøker. Trykk på den du trenger. Velger du ingen, har posten ingen lommebok: den teller med i valutaens totale saldo, men ikke i noen lommeboks saldo.</p>
+
+<h2>Slik ser du på én lommebok</h2>
+<p>Åpne sidemenyen og velg lommeboken i delen «Lommebok». «Start», «Poster» og «Statistikk» viser da bare den lommeboken, og «Til rådighet» viser saldoen dens. «Alle lommebøker» tar tilbake helhetsvisningen.</p>
+
+<h2>Overføringer</h2>
+<p>En overføring flytter penger fra én lommebok til en annen og regnes verken som utgift eller inntekt.</p>
+<ul>
+  <li>For å gjøre en overføring, bruk ikonet med to piler ved siden av beløpet «Til rådighet» på «Start», eller knappen i «Poster» ved siden av lommebøkene.</li>
+  <li>Overføringer fungerer bare mellom lommebøker i samme valuta. En valutaveksling kan ennå ikke registreres som en overføring.</li>
+  <li>Periodens overføringer er listet nederst i «Poster». Trykk på en overføring for å endre eller slette den.</li>
+</ul>
+
+<h2>Hvis du sletter en lommebok</h2>
+<p>Postene blir værende, men uten lommebok. Overføringer til og fra den slettes.</p>
+
+<footer><a href="/happypouch/help/no/">← Alle temaer</a></footer>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="no" data-map='{"en":["/happypouch/help/en/wallets.html","English","View this page in English"],"zh":["/happypouch/help/zh/wallets.html","简体中文","查看简体中文版本"],"es":["/happypouch/help/es/wallets.html","Español","Ver esta página en español"],"es-419":["/happypouch/help/es-419/wallets.html","Español (Latinoamérica)","Ver esta página en español (Latinoamérica)"],"id":["/happypouch/help/id/wallets.html","Bahasa Indonesia","Lihat halaman ini dalam Bahasa Indonesia"],"pt":["/happypouch/help/pt/wallets.html","Português","Ver esta página em português"],"pt-PT":["/happypouch/help/pt-PT/wallets.html","Português (Portugal)","Ver esta página em português (Portugal)"],"ru":["/happypouch/help/ru/wallets.html","Русский","Открыть эту страницу на русском"],"ja":["/happypouch/help/ja/wallets.html","日本語","このページを日本語で見る"],"de":["/happypouch/help/de/wallets.html","Deutsch","Diese Seite auf Deutsch ansehen"],"fr":["/happypouch/help/fr/wallets.html","Français","Voir cette page en français"],"tr":["/happypouch/help/tr/wallets.html","Türkçe","Bu sayfayı Türkçe görüntüle"],"vi":["/happypouch/help/vi/wallets.html","Tiếng Việt","Xem trang này bằng tiếng Việt"],"ko":["/happypouch/help/ko/wallets.html","한국어","이 페이지를 한국어로 보기"],"it":["/happypouch/help/it/wallets.html","Italiano","Visualizza questa pagina in italiano"],"th":["/happypouch/help/th/wallets.html","ไทย","ดูหน้านี้เป็นภาษาไทย"],"pl":["/happypouch/help/pl/wallets.html","Polski","Zobacz tę stronę po polsku"],"uk":["/happypouch/help/uk/wallets.html","Українська","Переглянути цю сторінку українською"],"nl":["/happypouch/help/nl/wallets.html","Nederlands","Bekijk deze pagina in het Nederlands"],"ro":["/happypouch/help/ro/wallets.html","Română","Vezi această pagină în limba română"],"el":["/happypouch/help/el/wallets.html","Ελληνικά","Δείτε αυτή τη σελίδα στα ελληνικά"],"cs":["/happypouch/help/cs/wallets.html","Čeština","Zobrazit tuto stránku v češtině"],"sv":["/happypouch/help/sv/wallets.html","Svenska","Visa den här sidan på svenska"],"hu":["/happypouch/help/hu/wallets.html","Magyar","A lap megtekintése magyarul"],"bg":["/happypouch/help/bg/wallets.html","Български","Вижте тази страница на български"],"da":["/happypouch/help/da/wallets.html","Dansk","Se denne side på dansk"],"fi":["/happypouch/help/fi/wallets.html","Suomi","Näytä tämä sivu suomeksi"],"no":["/happypouch/help/no/wallets.html","Norsk","Se denne siden på norsk"],"hr":["/happypouch/help/hr/wallets.html","Hrvatski","Pogledaj ovu stranicu na hrvatskom"]}'></script><!--/i18n:script-->
+</body>
+</html>

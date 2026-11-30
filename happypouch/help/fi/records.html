@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kirjaukset Happy Pouchissa: lista, muokkaus, poisto, haku</title>
+<meta name="description" content="Kirjaukset-näyttö Happy Pouchissa: jakson kirjaukset kategorioittain, meno- ja tulosuodatin, kirjauksen muokkaus ja poisto, roskakori, haku.">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/happypouch/help/en/records.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://mirlanmmr.github.io/happypouch/help/zh/records.html">
+<link rel="alternate" hreflang="es" href="https://mirlanmmr.github.io/happypouch/help/es/records.html">
+<link rel="alternate" hreflang="es-419" href="https://mirlanmmr.github.io/happypouch/help/es-419/records.html">
+<link rel="alternate" hreflang="id" href="https://mirlanmmr.github.io/happypouch/help/id/records.html">
+<link rel="alternate" hreflang="pt" href="https://mirlanmmr.github.io/happypouch/help/pt/records.html">
+<link rel="alternate" hreflang="pt-PT" href="https://mirlanmmr.github.io/happypouch/help/pt-PT/records.html">
+<link rel="alternate" hreflang="ru" href="https://mirlanmmr.github.io/happypouch/help/ru/records.html">
+<link rel="alternate" hreflang="ja" href="https://mirlanmmr.github.io/happypouch/help/ja/records.html">
+<link rel="alternate" hreflang="de" href="https://mirlanmmr.github.io/happypouch/help/de/records.html">
+<link rel="alternate" hreflang="fr" href="https://mirlanmmr.github.io/happypouch/help/fr/records.html">
+<link rel="alternate" hreflang="tr" href="https://mirlanmmr.github.io/happypouch/help/tr/records.html">
+<link rel="alternate" hreflang="vi" href="https://mirlanmmr.github.io/happypouch/help/vi/records.html">
+<link rel="alternate" hreflang="ko" href="https://mirlanmmr.github.io/happypouch/help/ko/records.html">
+<link rel="alternate" hreflang="it" href="https://mirlanmmr.github.io/happypouch/help/it/records.html">
+<link rel="alternate" hreflang="th" href="https://mirlanmmr.github.io/happypouch/help/th/records.html">
+<link rel="alternate" hreflang="pl" href="https://mirlanmmr.github.io/happypouch/help/pl/records.html">
+<link rel="alternate" hreflang="uk" href="https://mirlanmmr.github.io/happypouch/help/uk/records.html">
+<link rel="alternate" hreflang="nl" href="https://mirlanmmr.github.io/happypouch/help/nl/records.html">
+<link rel="alternate" hreflang="ro" href="https://mirlanmmr.github.io/happypouch/help/ro/records.html">
+<link rel="alternate" hreflang="el" href="https://mirlanmmr.github.io/happypouch/help/el/records.html">
+<link rel="alternate" hreflang="cs" href="https://mirlanmmr.github.io/happypouch/help/cs/records.html">
+<link rel="alternate" hreflang="sv" href="https://mirlanmmr.github.io/happypouch/help/sv/records.html">
+<link rel="alternate" hreflang="hu" href="https://mirlanmmr.github.io/happypouch/help/hu/records.html">
+<link rel="alternate" hreflang="bg" href="https://mirlanmmr.github.io/happypouch/help/bg/records.html">
+<link rel="alternate" hreflang="da" href="https://mirlanmmr.github.io/happypouch/help/da/records.html">
+<link rel="alternate" hreflang="fi" href="https://mirlanmmr.github.io/happypouch/help/fi/records.html">
+<link rel="alternate" hreflang="no" href="https://mirlanmmr.github.io/happypouch/help/no/records.html">
+<link rel="alternate" hreflang="hr" href="https://mirlanmmr.github.io/happypouch/help/hr/records.html">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/happypouch/help/en/records.html"><!--/i18n:alternates-->
+<link rel="stylesheet" href="/happypouch/help/help.css">
+</head>
+<body>
+<div class="lang"><!--i18n:switcher--><details class="langs"><summary lang="fi">Suomi</summary><ul><li><a href="/happypouch/help/en/records.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/happypouch/help/zh/records.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/happypouch/help/es/records.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/happypouch/help/es-419/records.html" hreflang="es-419" lang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="/happypouch/help/id/records.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/happypouch/help/pt/records.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/happypouch/help/pt-PT/records.html" hreflang="pt-PT" lang="pt-PT" data-lang="pt-PT">Português (Portugal)</a></li><li><a href="/happypouch/help/ru/records.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/happypouch/help/ja/records.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/happypouch/help/de/records.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/happypouch/help/fr/records.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/happypouch/help/tr/records.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/happypouch/help/vi/records.html" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/happypouch/help/ko/records.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/happypouch/help/it/records.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/happypouch/help/th/records.html" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="/happypouch/help/pl/records.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/happypouch/help/uk/records.html" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/happypouch/help/nl/records.html" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/happypouch/help/ro/records.html" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/happypouch/help/el/records.html" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/happypouch/help/cs/records.html" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/happypouch/help/sv/records.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/happypouch/help/hu/records.html" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/happypouch/help/bg/records.html" hreflang="bg" lang="bg" data-lang="bg">Български</a></li><li><a href="/happypouch/help/da/records.html" hreflang="da" lang="da" data-lang="da">Dansk</a></li><li><a href="/happypouch/help/fi/records.html" hreflang="fi" lang="fi" data-lang="fi" aria-current="true">Suomi</a></li><li><a href="/happypouch/help/no/records.html" hreflang="no" lang="no" data-lang="no">Norsk</a></li><li><a href="/happypouch/help/hr/records.html" hreflang="hr" lang="hr" data-lang="hr">Hrvatski</a></li></ul></details><!--/i18n:switcher--></div>
+<div class="crumbs"><a href="/happypouch/help/fi/">Happy Pouch -ohje</a> · Kirjaukset</div>
+<h1>Kirjaukset</h1>
+<p class="lead">”Kirjaukset” on lista kaikesta, mikä jaksolle on syötetty, ryhmiteltynä kategorioittain. Täällä kirjaukset löydetään, korjataan ja poistetaan.</p>
+
+<h2>Mitä näytöllä on</h2>
+<ul>
+  <li><b>Jakso</b> ylhäällä, sama kuin ”Etusivulla” ja ”Tilastoissa”. Siirrä sitä nuolilla tai pyyhkäisemällä vasemmalle ja oikealle.</li>
+  <li><b>”Käytettävissä”</b>: saldo jakson lopussa.</li>
+  <li><b>Lompakot</b>, jos niitä on: kunkin saldo ja siirtopainike.</li>
+  <li><b>Kytkin ”Kaikki / Menot / Tulot”</b>: mitä lista näyttää.</li>
+  <li><b>Kategoriat</b> jakson summineen, suurimmat ensin.</li>
+  <li><b>Siirrot</b> lompakoiden välillä, listan alareunassa, vain näkymässä ”Kaikki”.</li>
+</ul>
+
+<h2>Miten pääset kirjaukseen</h2>
+<p>Napauta kategoriaa.</p>
+<ul>
+  <li>Jos siinä on yksi kirjaus, kirjaus avautuu heti.</li>
+  <li>Jos jakso on päivä, kirjausten lista avautuu.</li>
+  <li>Jos jakso on pidempi, kategoria avautuu osissa: vuosi neljänneksiin, neljännes kuukausiin, kuukausi viikkoihin, viikko päiviin. Jatka napauttamista, kunnes pääset kirjauksiin.</li>
+</ul>
+
+<h2>Miten muokkaat kirjausta</h2>
+<p>Napauta sitä. Kortissa voit muuttaa summaa, kategoriaa, alakategoriaa, päivämäärää, lompakkoa ja muistiinpanoa, ja sitten ”Tallenna”.</p>
+<p class="note">Menoa ei voi muuttaa tuloksi eikä päinvastoin. Jos kirjaus on syötetty väärän lajin mukaan, poista se ja syötä uudelleen.</p>
+
+<h2>Miten poistat kirjauksen</h2>
+<p>Avaa kirjaus ja napauta ”Poista”. Kirjaus siirtyy roskakoriin.</p>
+<ul>
+  <li>Heti poiston jälkeen näytön alareunassa näkyy muutaman sekunnin ajan ”Kumoa poisto”.</li>
+  <li>Kirjaus pysyy roskakorissa 90 päivää: ”Asetukset” → ”Roskakori”. Siellä voit palauttaa sen tai poistaa sen pysyvästi.</li>
+  <li>Kysymys ”Poistetaanko tämä kirjaus?” kytketään pois samasta paikasta: ”Kysy ennen poistamista”.</li>
+</ul>
+
+<h2>Miten lisäät kirjauksen täältä</h2>
+<p>Pyöreä ”+”-painike oikealla alhaalla. Valitse kortissa ”Meno” tai ”Tulo”. Painike piiloutuu, kun vierität listaa alaspäin, ja palaa, kun vierität ylöspäin.</p>
+
+<h2>Haku</h2>
+<p>Suurennuslasi ylhäällä. Voit hakea muistiinpanon, kategorian, lompakon, summan ja päivämäärän mukaan. Tulos rajautuu lajin (meno vai tulo), kategorian ja ajan mukaan: kuukausi, 3 kuukautta, vuosi, koko aika. Hakurivin alla ovat löytyneiden kirjausten määrä ja niiden summa.</p>
+
+<h2>Vain kuvakkeet</h2>
+<p>”Asetukset” → ”Vain kuvakkeet” korvaa kategorioiden nimet kuvakkeilla ”Etusivulla” ja ”Kirjauksissa”, jotta näyttöön vilkaiseva ei näe, mihin rahat menevät.</p>
+
+<footer><a href="/happypouch/help/fi/">← Kaikki aiheet</a></footer>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="fi" data-map='{"en":["/happypouch/help/en/records.html","English","View this page in English"],"zh":["/happypouch/help/zh/records.html","简体中文","查看简体中文版本"],"es":["/happypouch/help/es/records.html","Español","Ver esta página en español"],"es-419":["/happypouch/help/es-419/records.html","Español (Latinoamérica)","Ver esta página en español (Latinoamérica)"],"id":["/happypouch/help/id/records.html","Bahasa Indonesia","Lihat halaman ini dalam Bahasa Indonesia"],"pt":["/happypouch/help/pt/records.html","Português","Ver esta página em português"],"pt-PT":["/happypouch/help/pt-PT/records.html","Português (Portugal)","Ver esta página em português (Portugal)"],"ru":["/happypouch/help/ru/records.html","Русский","Открыть эту страницу на русском"],"ja":["/happypouch/help/ja/records.html","日本語","このページを日本語で見る"],"de":["/happypouch/help/de/records.html","Deutsch","Diese Seite auf Deutsch ansehen"],"fr":["/happypouch/help/fr/records.html","Français","Voir cette page en français"],"tr":["/happypouch/help/tr/records.html","Türkçe","Bu sayfayı Türkçe görüntüle"],"vi":["/happypouch/help/vi/records.html","Tiếng Việt","Xem trang này bằng tiếng Việt"],"ko":["/happypouch/help/ko/records.html","한국어","이 페이지를 한국어로 보기"],"it":["/happypouch/help/it/records.html","Italiano","Visualizza questa pagina in italiano"],"th":["/happypouch/help/th/records.html","ไทย","ดูหน้านี้เป็นภาษาไทย"],"pl":["/happypouch/help/pl/records.html","Polski","Zobacz tę stronę po polsku"],"uk":["/happypouch/help/uk/records.html","Українська","Переглянути цю сторінку українською"],"nl":["/happypouch/help/nl/records.html","Nederlands","Bekijk deze pagina in het Nederlands"],"ro":["/happypouch/help/ro/records.html","Română","Vezi această pagină în limba română"],"el":["/happypouch/help/el/records.html","Ελληνικά","Δείτε αυτή τη σελίδα στα ελληνικά"],"cs":["/happypouch/help/cs/records.html","Čeština","Zobrazit tuto stránku v češtině"],"sv":["/happypouch/help/sv/records.html","Svenska","Visa den här sidan på svenska"],"hu":["/happypouch/help/hu/records.html","Magyar","A lap megtekintése magyarul"],"bg":["/happypouch/help/bg/records.html","Български","Вижте тази страница на български"],"da":["/happypouch/help/da/records.html","Dansk","Se denne side på dansk"],"fi":["/happypouch/help/fi/records.html","Suomi","Näytä tämä sivu suomeksi"],"no":["/happypouch/help/no/records.html","Norsk","Se denne siden på norsk"],"hr":["/happypouch/help/hr/records.html","Hrvatski","Pogledaj ovu stranicu na hrvatskom"]}'></script><!--/i18n:script-->
+</body>
+</html>
