@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ο μετατροπέας νομισμάτων στο Happy Pouch — πώς τον χρησιμοποιείς</title>
+<meta name="description" content="Πώς λειτουργεί ο μετατροπέας νομισμάτων του Happy Pouch: κύριο νόμισμα, ισοτιμίες αγοράς και πώλησης, μετατροπή ποσού, σύγκριση δύο νομισμάτων, offline.">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/happypouch/help/en/converter.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://mirlanmmr.github.io/happypouch/help/zh/converter.html">
+<link rel="alternate" hreflang="es" href="https://mirlanmmr.github.io/happypouch/help/es/converter.html">
+<link rel="alternate" hreflang="es-419" href="https://mirlanmmr.github.io/happypouch/help/es-419/converter.html">
+<link rel="alternate" hreflang="id" href="https://mirlanmmr.github.io/happypouch/help/id/converter.html">
+<link rel="alternate" hreflang="pt" href="https://mirlanmmr.github.io/happypouch/help/pt/converter.html">
+<link rel="alternate" hreflang="pt-PT" href="https://mirlanmmr.github.io/happypouch/help/pt-PT/converter.html">
+<link rel="alternate" hreflang="ru" href="https://mirlanmmr.github.io/happypouch/help/ru/converter.html">
+<link rel="alternate" hreflang="ja" href="https://mirlanmmr.github.io/happypouch/help/ja/converter.html">
+<link rel="alternate" hreflang="de" href="https://mirlanmmr.github.io/happypouch/help/de/converter.html">
+<link rel="alternate" hreflang="fr" href="https://mirlanmmr.github.io/happypouch/help/fr/converter.html">
+<link rel="alternate" hreflang="tr" href="https://mirlanmmr.github.io/happypouch/help/tr/converter.html">
+<link rel="alternate" hreflang="vi" href="https://mirlanmmr.github.io/happypouch/help/vi/converter.html">
+<link rel="alternate" hreflang="ko" href="https://mirlanmmr.github.io/happypouch/help/ko/converter.html">
+<link rel="alternate" hreflang="it" href="https://mirlanmmr.github.io/happypouch/help/it/converter.html">
+<link rel="alternate" hreflang="th" href="https://mirlanmmr.github.io/happypouch/help/th/converter.html">
+<link rel="alternate" hreflang="pl" href="https://mirlanmmr.github.io/happypouch/help/pl/converter.html">
+<link rel="alternate" hreflang="uk" href="https://mirlanmmr.github.io/happypouch/help/uk/converter.html">
+<link rel="alternate" hreflang="nl" href="https://mirlanmmr.github.io/happypouch/help/nl/converter.html">
+<link rel="alternate" hreflang="ro" href="https://mirlanmmr.github.io/happypouch/help/ro/converter.html">
+<link rel="alternate" hreflang="el" href="https://mirlanmmr.github.io/happypouch/help/el/converter.html">
+<link rel="alternate" hreflang="cs" href="https://mirlanmmr.github.io/happypouch/help/cs/converter.html">
+<link rel="alternate" hreflang="sv" href="https://mirlanmmr.github.io/happypouch/help/sv/converter.html">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/happypouch/help/en/converter.html"><!--/i18n:alternates-->
+<link rel="stylesheet" href="/happypouch/help/help.css">
+</head>
+<body>
+<div class="lang"><!--i18n:switcher--><details class="langs"><summary lang="el">Ελληνικά</summary><ul><li><a href="/happypouch/help/en/converter.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/happypouch/help/zh/converter.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/happypouch/help/es/converter.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/happypouch/help/es-419/converter.html" hreflang="es-419" lang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="/happypouch/help/id/converter.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/happypouch/help/pt/converter.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/happypouch/help/pt-PT/converter.html" hreflang="pt-PT" lang="pt-PT" data-lang="pt-PT">Português (Portugal)</a></li><li><a href="/happypouch/help/ru/converter.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/happypouch/help/ja/converter.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/happypouch/help/de/converter.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/happypouch/help/fr/converter.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/happypouch/help/tr/converter.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/happypouch/help/vi/converter.html" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/happypouch/help/ko/converter.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/happypouch/help/it/converter.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/happypouch/help/th/converter.html" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="/happypouch/help/pl/converter.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/happypouch/help/uk/converter.html" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/happypouch/help/nl/converter.html" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/happypouch/help/ro/converter.html" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/happypouch/help/el/converter.html" hreflang="el" lang="el" data-lang="el" aria-current="true">Ελληνικά</a></li><li><a href="/happypouch/help/cs/converter.html" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/happypouch/help/sv/converter.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li></ul></details><!--/i18n:switcher--></div>
+<div class="crumbs"><a href="/happypouch/help/el/">Βοήθεια Happy Pouch</a> · Μετατροπέας νομισμάτων</div>
+<h1>Μετατροπέας νομισμάτων</h1>
+<p class="lead">Ο μετατροπέας λειτουργεί όπως ο πίνακας σε ένα ανταλλακτήριο: κάθε νόμισμα έχει τιμή αγοράς και τιμή πώλησης. Τις ισοτιμίες τις εισάγεις εσύ· η εφαρμογή δεν τις κατεβάζει και λειτουργεί χωρίς διαδίκτυο.</p>
+
+<h2>Πού βρίσκεται</h2>
+<p>Άνοιξε το πλαϊνό μενού: το κουμπί με τις τρεις γραμμές πάνω αριστερά στην «Αρχική», στις «Καταχωρίσεις» ή στα «Στατιστικά». Ο μετατροπέας βρίσκεται κάτω από την επιλογή περιόδου.</p>
+
+<h2>Κύριο νόμισμα</h2>
+<p>Όλες οι ισοτιμίες γράφονται σε σχέση με το κύριο νόμισμα, αυτό στο οποίο παρακολουθείς αυτή τη στιγμή. Εμφανίζεται ως κουμπί με σημαία πάνω από το πεδίο ποσού. Για να το αλλάξεις, πήγαινε στις «Ρυθμίσεις», ενότητα «Νομίσματα», και σημείωσε αυτό που χρειάζεσαι ως «Κύριο».</p>
+
+<h2>Πώς προσθέτεις νόμισμα</h2>
+<p>Άγγιξε «+ Νόμισμα» κάτω από τον πίνακα και πληκτρολόγησε όνομα ή κωδικό: «USD», «ευρώ», «γιεν». Το νόμισμα εμφανίζεται στη λίστα· το κύριο νόμισμα δεν αλλάζει.</p>
+
+<h2>Πώς εισάγεις ισοτιμία</h2>
+<p>Κάθε νόμισμα στον πίνακα έχει δύο πεδία:</p>
+<table>
+  <tr><th>Πεδίο</th><th>Τι γράφεις σε αυτό</th></tr>
+  <tr><td>Αγορά</td><td>Πόσο κύριο νόμισμα <b>σου δίνει</b> το ανταλλακτήριο για μία μονάδα αυτού του νομίσματος.</td></tr>
+  <tr><td>Πώληση</td><td>Πόσο κύριο νόμισμα <b>παίρνει από σένα</b> το ανταλλακτήριο για μία μονάδα αυτού του νομίσματος.</td></tr>
+</table>
+<p>Παράδειγμα: το κύριο νόμισμα είναι το ευρώ και ο πίνακας του ανταλλακτηρίου δείχνει το δολάριο στα 0,91 / 0,93. Γράψε 0,91 στο «Αγορά» και 0,93 στο «Πώληση».</p>
+<p>Αρκεί ένα πεδίο: αυτή η τιμή χρησιμοποιείται τότε και προς τις δύο κατευθύνσεις. Ένα κενό πεδίο ή ένα μηδέν σημαίνει ότι δεν υπάρχει ισοτιμία. Η ισοτιμία αποθηκεύεται αμέσως· δεν υπάρχει κουμπί «Αποθήκευση».</p>
+
+<h2>Πώς μετατρέπεις ένα ποσό</h2>
+<ol>
+  <li>Πληκτρολόγησε το ποσό στο πεδίο πάνω από τον πίνακα. Μπορείς να υπολογίσεις επί τόπου: 100+50.</li>
+  <li>Το αποτέλεσμα στο άλλο νόμισμα εμφανίζεται δεξιά.</li>
+  <li>Το βέλος ανάμεσά τους αλλάζει την κατεύθυνση: το αποτέλεσμα γίνεται το νέο ποσό και ο υπολογισμός τρέχει αντίστροφα.</li>
+</ol>
+<p>Κάτω από το αποτέλεσμα γράφει ποια τιμή χρησιμοποιήθηκε, για παράδειγμα «$ – Αγορά».</p>
+
+<h2>Γιατί η αντίστροφη μετατροπή δίνει διαφορετικό αποτέλεσμα</h2>
+<p>Επειδή έτσι λειτουργεί ένα ανταλλακτήριο: αγοράζει φθηνότερα από ό,τι πουλά. Όταν αλλάζεις δολάρια σε ευρώ, το ανταλλακτήριο <b>αγοράζει</b> από σένα, οπότε χρησιμοποιείται η τιμή αγοράς. Όταν αλλάζεις ευρώ σε δολάρια, <b>πουλά</b> σε σένα, οπότε χρησιμοποιείται η τιμή πώλησης. Η εφαρμογή επιλέγει την τιμή ανάλογα με την κατεύθυνση του βέλους.</p>
+<p>Για να χρησιμοποιήσεις την άλλη τιμή, άγγιξε το πεδίο της στον πίνακα. Φωτίζεται και ο υπολογισμός τη χρησιμοποιεί.</p>
+
+<h2>Σύγκριση δύο νομισμάτων μεταξύ τους</h2>
+<p>Άγγιξε την τιμή ενός νομίσματος και μετά την τιμή ενός άλλου, για παράδειγμα του δολαρίου και της λίρας. Ο υπολογισμός κρατά αυτά τα δύο, χωρίς το κύριο νόμισμα. Για να επαναφέρεις το κύριο νόμισμα, άγγιξε το κουμπί του με τη σημαία πάνω από το πεδίο ποσού.</p>
+<p>Δεν χρειάζεται να εισαγάγεις άμεση ισοτιμία μεταξύ τους: η εφαρμογή περνά μέσω του κύριου νομίσματος. Αν ένα νέο νόμισμα δεν έχει ακόμα ισοτιμία προς το κύριο νόμισμα, αλλά έχει προς ένα άλλο νόμισμα που έχει, ο υπολογισμός περνά μέσω εκείνου.</p>
+
+<h2>Τι γίνεται με τις ισοτιμίες</h2>
+<ul>
+  <li>Αποθηκεύονται μόνο στο τηλέφωνο και μπαίνουν στο αντίγραφο ασφαλείας μαζί με τις καταχωρίσεις.</li>
+  <li>Δεν ενημερώνονται μόνες τους: αν μια ισοτιμία άλλαξε, διόρθωσε τον αριθμό στον πίνακα.</li>
+  <li>Όταν αλλάζεις το κύριο νόμισμα, δεν χρειάζεται να εισαγάγεις ξανά τις ισοτιμίες: η εφαρμογή τις υπολογίζει εκ νέου προς την αντίθετη κατεύθυνση.</li>
+  <li>Αν διαγράψεις ένα νόμισμα, οι ισοτιμίες του διαγράφονται μαζί του.</li>
+</ul>
+
+<p class="note">Ο μετατροπέας δεν γράφει τίποτα στα έξοδα ή στα έσοδα. Είναι μια αριθμομηχανή: υπολογίζει πόσα παίρνεις σε μια ανταλλαγή, αλλά δεν καταγράφει την ίδια την ανταλλαγή.</p>
+
+<footer><a href="/happypouch/help/el/">← Όλα τα θέματα</a></footer>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="el" data-map='{"en":["/happypouch/help/en/converter.html","English","View this page in English"],"zh":["/happypouch/help/zh/converter.html","简体中文","查看简体中文版本"],"es":["/happypouch/help/es/converter.html","Español","Ver esta página en español"],"es-419":["/happypouch/help/es-419/converter.html","Español (Latinoamérica)","Ver esta página en español (Latinoamérica)"],"id":["/happypouch/help/id/converter.html","Bahasa Indonesia","Lihat halaman ini dalam Bahasa Indonesia"],"pt":["/happypouch/help/pt/converter.html","Português","Ver esta página em português"],"pt-PT":["/happypouch/help/pt-PT/converter.html","Português (Portugal)","Ver esta página em português (Portugal)"],"ru":["/happypouch/help/ru/converter.html","Русский","Открыть эту страницу на русском"],"ja":["/happypouch/help/ja/converter.html","日本語","このページを日本語で見る"],"de":["/happypouch/help/de/converter.html","Deutsch","Diese Seite auf Deutsch ansehen"],"fr":["/happypouch/help/fr/converter.html","Français","Voir cette page en français"],"tr":["/happypouch/help/tr/converter.html","Türkçe","Bu sayfayı Türkçe görüntüle"],"vi":["/happypouch/help/vi/converter.html","Tiếng Việt","Xem trang này bằng tiếng Việt"],"ko":["/happypouch/help/ko/converter.html","한국어","이 페이지를 한국어로 보기"],"it":["/happypouch/help/it/converter.html","Italiano","Visualizza questa pagina in italiano"],"th":["/happypouch/help/th/converter.html","ไทย","ดูหน้านี้เป็นภาษาไทย"],"pl":["/happypouch/help/pl/converter.html","Polski","Zobacz tę stronę po polsku"],"uk":["/happypouch/help/uk/converter.html","Українська","Переглянути цю сторінку українською"],"nl":["/happypouch/help/nl/converter.html","Nederlands","Bekijk deze pagina in het Nederlands"],"ro":["/happypouch/help/ro/converter.html","Română","Vezi această pagină în limba română"],"el":["/happypouch/help/el/converter.html","Ελληνικά","Δείτε αυτή τη σελίδα στα ελληνικά"],"cs":["/happypouch/help/cs/converter.html","Čeština","Zobrazit tuto stránku v češtině"],"sv":["/happypouch/help/sv/converter.html","Svenska","Visa den här sidan på svenska"]}'></script><!--/i18n:script-->
+</body>
+</html>

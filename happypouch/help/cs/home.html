@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Domovská obrazovka Happy Pouch: graf, zůstatek, nový záznam</title>
+<meta name="description" content="Co ukazuje obrazovka Domů v Happy Pouch: peníze k dispozici, součty za období, graf kategorií, řádek Pozor a jak přidat výdaj nebo příjem.">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/happypouch/help/en/home.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://mirlanmmr.github.io/happypouch/help/zh/home.html">
+<link rel="alternate" hreflang="es" href="https://mirlanmmr.github.io/happypouch/help/es/home.html">
+<link rel="alternate" hreflang="es-419" href="https://mirlanmmr.github.io/happypouch/help/es-419/home.html">
+<link rel="alternate" hreflang="id" href="https://mirlanmmr.github.io/happypouch/help/id/home.html">
+<link rel="alternate" hreflang="pt" href="https://mirlanmmr.github.io/happypouch/help/pt/home.html">
+<link rel="alternate" hreflang="pt-PT" href="https://mirlanmmr.github.io/happypouch/help/pt-PT/home.html">
+<link rel="alternate" hreflang="ru" href="https://mirlanmmr.github.io/happypouch/help/ru/home.html">
+<link rel="alternate" hreflang="ja" href="https://mirlanmmr.github.io/happypouch/help/ja/home.html">
+<link rel="alternate" hreflang="de" href="https://mirlanmmr.github.io/happypouch/help/de/home.html">
+<link rel="alternate" hreflang="fr" href="https://mirlanmmr.github.io/happypouch/help/fr/home.html">
+<link rel="alternate" hreflang="tr" href="https://mirlanmmr.github.io/happypouch/help/tr/home.html">
+<link rel="alternate" hreflang="vi" href="https://mirlanmmr.github.io/happypouch/help/vi/home.html">
+<link rel="alternate" hreflang="ko" href="https://mirlanmmr.github.io/happypouch/help/ko/home.html">
+<link rel="alternate" hreflang="it" href="https://mirlanmmr.github.io/happypouch/help/it/home.html">
+<link rel="alternate" hreflang="th" href="https://mirlanmmr.github.io/happypouch/help/th/home.html">
+<link rel="alternate" hreflang="pl" href="https://mirlanmmr.github.io/happypouch/help/pl/home.html">
+<link rel="alternate" hreflang="uk" href="https://mirlanmmr.github.io/happypouch/help/uk/home.html">
+<link rel="alternate" hreflang="nl" href="https://mirlanmmr.github.io/happypouch/help/nl/home.html">
+<link rel="alternate" hreflang="ro" href="https://mirlanmmr.github.io/happypouch/help/ro/home.html">
+<link rel="alternate" hreflang="el" href="https://mirlanmmr.github.io/happypouch/help/el/home.html">
+<link rel="alternate" hreflang="cs" href="https://mirlanmmr.github.io/happypouch/help/cs/home.html">
+<link rel="alternate" hreflang="sv" href="https://mirlanmmr.github.io/happypouch/help/sv/home.html">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/happypouch/help/en/home.html"><!--/i18n:alternates-->
+<link rel="stylesheet" href="/happypouch/help/help.css">
+</head>
+<body>
+<div class="lang"><!--i18n:switcher--><details class="langs"><summary lang="cs">Čeština</summary><ul><li><a href="/happypouch/help/en/home.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/happypouch/help/zh/home.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/happypouch/help/es/home.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/happypouch/help/es-419/home.html" hreflang="es-419" lang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="/happypouch/help/id/home.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/happypouch/help/pt/home.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/happypouch/help/pt-PT/home.html" hreflang="pt-PT" lang="pt-PT" data-lang="pt-PT">Português (Portugal)</a></li><li><a href="/happypouch/help/ru/home.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/happypouch/help/ja/home.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/happypouch/help/de/home.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/happypouch/help/fr/home.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/happypouch/help/tr/home.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/happypouch/help/vi/home.html" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/happypouch/help/ko/home.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/happypouch/help/it/home.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/happypouch/help/th/home.html" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="/happypouch/help/pl/home.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/happypouch/help/uk/home.html" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/happypouch/help/nl/home.html" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/happypouch/help/ro/home.html" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/happypouch/help/el/home.html" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/happypouch/help/cs/home.html" hreflang="cs" lang="cs" data-lang="cs" aria-current="true">Čeština</a></li><li><a href="/happypouch/help/sv/home.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li></ul></details><!--/i18n:switcher--></div>
+<div class="crumbs"><a href="/happypouch/help/cs/">Nápověda Happy Pouch</a> · Domů</div>
+<h1>Domů</h1>
+<p class="lead">„Domů“ ukazuje, kolik peněz máte k dispozici, kolik za období odešlo a přišlo a na co. Odtud se také přidávají nové záznamy.</p>
+
+<h2>Co je na obrazovce, shora dolů</h2>
+<ul>
+  <li><b>Datum nebo období</b>: den, týden, měsíc, čtvrtletí nebo rok. Délka období se volí v postranní nabídce.</li>
+  <li><b>„K dispozici“</b>: zůstatek na konci období, tedy počáteční zůstatek plus všechny příjmy minus všechny výdaje.</li>
+  <li><b>Součty období</b>: dvě čísla v jednom rámečku, výdaje s „−“ a příjmy s „+“.</li>
+  <li><b>Graf</b>: kruh rozdělený na kategorie.</li>
+  <li><b>Řada ikon kategorií</b> pod grafem.</li>
+  <li><b>Tlačítka „Výdaj“ a „Příjem“.</b></li>
+</ul>
+
+<h2>Jak změnit období</h2>
+<p>Přejeďte prstem doleva nebo doprava přes horní část obrazovky nebo přes střed grafu. Doleva je další období, doprava předchozí. Do budoucnosti se posunout nelze.</p>
+
+<h2>Jak číst graf</h2>
+<ul>
+  <li>Každá výseč je jedna kategorie; její velikost je podíl kategorie na výdajích za období.</li>
+  <li>Klepněte na číslo příjmů v rámečku součtů a graf ukáže příjmy. Klepněte na výdaje a vrátí se.</li>
+  <li>Řada pod grafem obsahuje jen kategorie, které mají v tomto období záznamy, největší první.</li>
+  <li>Posuňte řadu nebo veďte prst po prstenci a graf se otočí. Výseč kategorie, která se ocitne uprostřed řady, se vysune a její částka a podíl se objeví ve středu kruhu.</li>
+  <li>Klepněte na výseč nebo ikonu a tato kategorie se přesune doprostřed.</li>
+  <li>Stiskněte a podržte výseč a střed ukáže její podíl.</li>
+  <li>Šedá výseč jsou záznamy bez kategorie.</li>
+</ul>
+<p>První místo v řadě je prázdné: když je uprostřed, střed kruhu ukazuje součet za období.</p>
+
+<h2>Jak otevřít záznamy kategorie</h2>
+<p>Přesuňte kategorii doprostřed a klepněte na střed kruhu. Je-li záznam jeden, otevře se k úpravě. Je-li jich víc, objeví se seznam: klepněte na ten, který potřebujete.</p>
+
+<h2>Jak přidat záznam</h2>
+<ol>
+  <li>Klepněte na „Výdaj“ nebo „Příjem“.</li>
+  <li>Zadejte částku. V poli lze počítat: 990+180. Klávesa „=“ vloží výsledek a uloží výpočet do „Historie výpočtů“.</li>
+  <li>Vyberte kategorii nebo rovnou vytvořte novou: „Nová“.</li>
+  <li>Chcete-li, přidejte podkategorii, poznámku, peněženku nebo změňte datum.</li>
+  <li>Klepněte na „Uložit“.</li>
+</ol>
+<p>Pokud kartu zavřete bez uložení, zadané se zachová: příště vám aplikace nabídne pokračovat tam, kde jste skončili. „Začít znovu“ kartu vyčistí.</p>
+<p>Záznam lze uložit bez kategorie; dostane se na šedé místo „Bez kategorie“.</p>
+<p class="note">Rychlý způsob: stiskněte a podržte ikonu aplikace na domovské obrazovce telefonu a vyberte „Přidat výdaj“ nebo „Přidat příjem“.</p>
+
+<h2>Barva částky „K dispozici“</h2>
+<table>
+  <tr><th>Barva</th><th>Co znamená</th></tr>
+  <tr><td>Normální</td><td>peníze jsou nad spodní hranicí, nebo není hranice nastavena</td></tr>
+  <tr><td>Žlutá, s „!“</td><td>zůstatek je blízko hranice</td></tr>
+  <tr><td>Červená</td><td>zůstatek je pod hranicí nebo pod nulou</td></tr>
+</table>
+<p>Hranice se nastavuje v kartě měny: „Nastavení“ → „Měny“ → „Spodní hranice zůstatku“. Více v <a href="/happypouch/help/cs/wallets.html">„Peněženky a měny“</a>.</p>
+
+<h2>Řádek „Pozor“</h2>
+<p>Objeví se, když něco vyžaduje akci: platba je splatná, očekává se příjem, limit kategorie je vyčerpán, zůstatek je pod hranicí. Příklad: „Pozor: platby: 2, limity: 1“. Řádek lze vypnout v „Nastavení“, část „Připomínky“.</p>
+
+<h2>Hledání a postranní nabídka</h2>
+<p>Tlačítko se třemi pruhy vlevo nahoře otevře postranní nabídku: období, převodník měn, měna, peněženka. Lupa otevře hledání podle poznámky, kategorie, částky a data.</p>
+
+<footer><a href="/happypouch/help/cs/">← Všechna témata</a></footer>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="cs" data-map='{"en":["/happypouch/help/en/home.html","English","View this page in English"],"zh":["/happypouch/help/zh/home.html","简体中文","查看简体中文版本"],"es":["/happypouch/help/es/home.html","Español","Ver esta página en español"],"es-419":["/happypouch/help/es-419/home.html","Español (Latinoamérica)","Ver esta página en español (Latinoamérica)"],"id":["/happypouch/help/id/home.html","Bahasa Indonesia","Lihat halaman ini dalam Bahasa Indonesia"],"pt":["/happypouch/help/pt/home.html","Português","Ver esta página em português"],"pt-PT":["/happypouch/help/pt-PT/home.html","Português (Portugal)","Ver esta página em português (Portugal)"],"ru":["/happypouch/help/ru/home.html","Русский","Открыть эту страницу на русском"],"ja":["/happypouch/help/ja/home.html","日本語","このページを日本語で見る"],"de":["/happypouch/help/de/home.html","Deutsch","Diese Seite auf Deutsch ansehen"],"fr":["/happypouch/help/fr/home.html","Français","Voir cette page en français"],"tr":["/happypouch/help/tr/home.html","Türkçe","Bu sayfayı Türkçe görüntüle"],"vi":["/happypouch/help/vi/home.html","Tiếng Việt","Xem trang này bằng tiếng Việt"],"ko":["/happypouch/help/ko/home.html","한국어","이 페이지를 한국어로 보기"],"it":["/happypouch/help/it/home.html","Italiano","Visualizza questa pagina in italiano"],"th":["/happypouch/help/th/home.html","ไทย","ดูหน้านี้เป็นภาษาไทย"],"pl":["/happypouch/help/pl/home.html","Polski","Zobacz tę stronę po polsku"],"uk":["/happypouch/help/uk/home.html","Українська","Переглянути цю сторінку українською"],"nl":["/happypouch/help/nl/home.html","Nederlands","Bekijk deze pagina in het Nederlands"],"ro":["/happypouch/help/ro/home.html","Română","Vezi această pagină în limba română"],"el":["/happypouch/help/el/home.html","Ελληνικά","Δείτε αυτή τη σελίδα στα ελληνικά"],"cs":["/happypouch/help/cs/home.html","Čeština","Zobrazit tuto stránku v češtině"],"sv":["/happypouch/help/sv/home.html","Svenska","Visa den här sidan på svenska"]}'></script><!--/i18n:script-->
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zabezpečení a soukromí v Happy Pouch</title>
+<meta name="description" content="Kde Happy Pouch uchovává vaše data, jak aplikaci zamknout, skrýt názvy kategorií a co může vidět Disk Google.">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/happypouch/help/en/security.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://mirlanmmr.github.io/happypouch/help/zh/security.html">
+<link rel="alternate" hreflang="es" href="https://mirlanmmr.github.io/happypouch/help/es/security.html">
+<link rel="alternate" hreflang="es-419" href="https://mirlanmmr.github.io/happypouch/help/es-419/security.html">
+<link rel="alternate" hreflang="id" href="https://mirlanmmr.github.io/happypouch/help/id/security.html">
+<link rel="alternate" hreflang="pt" href="https://mirlanmmr.github.io/happypouch/help/pt/security.html">
+<link rel="alternate" hreflang="pt-PT" href="https://mirlanmmr.github.io/happypouch/help/pt-PT/security.html">
+<link rel="alternate" hreflang="ru" href="https://mirlanmmr.github.io/happypouch/help/ru/security.html">
+<link rel="alternate" hreflang="ja" href="https://mirlanmmr.github.io/happypouch/help/ja/security.html">
+<link rel="alternate" hreflang="de" href="https://mirlanmmr.github.io/happypouch/help/de/security.html">
+<link rel="alternate" hreflang="fr" href="https://mirlanmmr.github.io/happypouch/help/fr/security.html">
+<link rel="alternate" hreflang="tr" href="https://mirlanmmr.github.io/happypouch/help/tr/security.html">
+<link rel="alternate" hreflang="vi" href="https://mirlanmmr.github.io/happypouch/help/vi/security.html">
+<link rel="alternate" hreflang="ko" href="https://mirlanmmr.github.io/happypouch/help/ko/security.html">
+<link rel="alternate" hreflang="it" href="https://mirlanmmr.github.io/happypouch/help/it/security.html">
+<link rel="alternate" hreflang="th" href="https://mirlanmmr.github.io/happypouch/help/th/security.html">
+<link rel="alternate" hreflang="pl" href="https://mirlanmmr.github.io/happypouch/help/pl/security.html">
+<link rel="alternate" hreflang="uk" href="https://mirlanmmr.github.io/happypouch/help/uk/security.html">
+<link rel="alternate" hreflang="nl" href="https://mirlanmmr.github.io/happypouch/help/nl/security.html">
+<link rel="alternate" hreflang="ro" href="https://mirlanmmr.github.io/happypouch/help/ro/security.html">
+<link rel="alternate" hreflang="el" href="https://mirlanmmr.github.io/happypouch/help/el/security.html">
+<link rel="alternate" hreflang="cs" href="https://mirlanmmr.github.io/happypouch/help/cs/security.html">
+<link rel="alternate" hreflang="sv" href="https://mirlanmmr.github.io/happypouch/help/sv/security.html">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/happypouch/help/en/security.html"><!--/i18n:alternates-->
+<link rel="stylesheet" href="/happypouch/help/help.css">
+</head>
+<body>
+<div class="lang"><!--i18n:switcher--><details class="langs"><summary lang="cs">Čeština</summary><ul><li><a href="/happypouch/help/en/security.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/happypouch/help/zh/security.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/happypouch/help/es/security.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/happypouch/help/es-419/security.html" hreflang="es-419" lang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="/happypouch/help/id/security.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/happypouch/help/pt/security.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/happypouch/help/pt-PT/security.html" hreflang="pt-PT" lang="pt-PT" data-lang="pt-PT">Português (Portugal)</a></li><li><a href="/happypouch/help/ru/security.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/happypouch/help/ja/security.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/happypouch/help/de/security.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/happypouch/help/fr/security.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/happypouch/help/tr/security.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/happypouch/help/vi/security.html" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/happypouch/help/ko/security.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/happypouch/help/it/security.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/happypouch/help/th/security.html" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="/happypouch/help/pl/security.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/happypouch/help/uk/security.html" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/happypouch/help/nl/security.html" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/happypouch/help/ro/security.html" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/happypouch/help/el/security.html" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/happypouch/help/cs/security.html" hreflang="cs" lang="cs" data-lang="cs" aria-current="true">Čeština</a></li><li><a href="/happypouch/help/sv/security.html" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li></ul></details><!--/i18n:switcher--></div>
+<div class="crumbs"><a href="/happypouch/help/cs/">Nápověda Happy Pouch</a> · Zabezpečení</div>
+<h1>Zabezpečení a soukromí</h1>
+<p class="lead">Záznamy jsou uloženy jen ve vašem telefonu. Aplikace nemá účet, server ani registraci a sledování funguje bez internetu.</p>
+
+<h2>Kde jsou data</h2>
+<ul>
+  <li><b>V aplikaci v telefonu.</b> Nikam se neodesílají.</li>
+  <li><b>V zálohách v telefonu</b>: složka „Documents/HappyPouch“. Pokud jste se přihlásili ke Googlu, jsou šifrované (viz níže); bez přihlášení jsou nešifrované.</li>
+  <li><b>Na vašem Disku Google</b>, jen pokud jste automatickou zálohu zapnuli sami.</li>
+</ul>
+<p>Více o zálohách v <a href="/happypouch/help/cs/backups.html">„Zálohy a nový telefon“</a>.</p>
+
+<h2>Šifrování záloh</h2>
+<p>Když se přihlásíte ke Googlu (volitelné, „Nastavení“ → „Automatická záloha na Disk Google“), aplikace vytvoří náhodný klíč a uloží ho na váš Disk Google, do skryté složky aplikace. Rozhraní Disku ho nezobrazuje a jiné aplikace ho nemohou číst. Google k tomu při přihlášení žádá oprávnění „Zobrazovat, vytvářet a mazat vlastní konfigurační data na vašem Disku Google“. Každá záloha je tímto klíčem šifrována (AES-256): v telefonu, na Disku i při „Uložit jinam…“.</p>
+<ul>
+  <li>Soubor zálohy, který se dostane do nepovolaných rukou přes messenger, cloud nebo jinou aplikaci, nelze bez vašeho účtu Google otevřít.</li>
+  <li>Na novém telefonu se přihlaste ke stejnému účtu Google: aplikace si klíč vezme sama a zálohy otevře. Žádné samostatné heslo neexistuje a zapomenuté heslo ke Googlu lze obnovit přes Google.</li>
+  <li>Poprvé na novém telefonu potřebujete připojení k internetu, abyste klíč získali.</li>
+  <li>Bez přihlášení ke Googlu žádné šifrování není: zálohy jsou nešifrované, jako dříve.</li>
+  <li>Zálohy vytvořené před zapnutím šifrování zůstanou nešifrované, dokud je nevytlačí novější.</li>
+</ul>
+<p class="note">Nemažte data aplikace v nastavení Disku Google („Spravovat aplikace“ → Happy Pouch → „Smazat skrytá data aplikace“) a neztrácejte přístup k účtu Google: bez klíče nelze šifrované zálohy otevřít. Kopie klíče je uložena i v telefonu, ale při přeinstalování nebo na novém telefonu se ztratí.</p>
+
+<h2>Ochrana přihlášení</h2>
+<p>„Nastavení“ → „Ochrana přihlášení“. Aplikace se pak odemyká stejně jako váš telefon: PIN, gesto, otisk prstu nebo obličej.</p>
+<ul>
+  <li>Aplikace nemá vlastní heslo: používá zámek telefonu. Pokud je vypnutý, aplikace vás požádá, abyste nejprve v nastavení telefonu zapnuli zámek obrazovky.</li>
+  <li>„Zeptat se znovu, pokud byla aplikace zavřena“ určuje, za jak dlouho po opuštění aplikace je kontrola potřeba znovu: ihned, 30 sekund, 1 minuta, 5 minut.</li>
+  <li>Pokud kontrolu zrušíte, aplikace zůstane zamčená; tlačítko „Otevřít“ se zeptá znovu.</li>
+</ul>
+<p class="note">Ochrana přihlášení zamyká obrazovku aplikace. Soubory záloh jsou zamčeny šifrováním, které funguje, pokud jste se přihlásili ke Googlu.</p>
+
+<h2>Jen ikony</h2>
+<p>„Nastavení“ → „Jen ikony“. Na „Domů“ a v „Záznamech“ ikony nahradí názvy kategorií. Kdo se letmo podívá na obrazovku, vidí částky, ale ne na co jsou.</p>
+
+<h2>K čemu se může dostat Google</h2>
+<p>Automatická záloha na Disk Google je volitelná. Pokud ji zapnete:</p>
+<ul>
+  <li>na Disku aplikace vidí jen soubory, které sama vytvořila; k jiným souborům přístup nemá;</li>
+  <li>zálohy a klíč leží na vašem Disku a vývojář k nim přístup nemá; zálohy jsou tímto klíčem šifrovány;</li>
+  <li>„Odhlásit se“ zastaví automatické zálohy; uložené zálohy zůstanou na Disku a můžete je smazat přímo v Disku Google.</li>
+</ul>
+
+<h2>Připomínky</h2>
+<p>Oznámení o pravidelné platbě je vidět na zamykací obrazovce telefonu. Pokud to nechcete, vyberte „Jen v aplikaci“ nebo tečku na ikoně v „Nastavení“, část „Připomínky“.</p>
+
+<h2>Mazání</h2>
+<ul>
+  <li>Smazané záznamy a kategorie zůstanou v koši 90 dní: „Nastavení“ → „Koš“. „Vyprázdnit“ je smaže navždy.</li>
+  <li>„Nastavení“ → „Data“ → „Smazat všechna data“ vymaže vše v telefonu. Zálohy na Disku a ve složce „Documents/HappyPouch“ zůstanou; v případě potřeby je smažte zvlášť.</li>
+</ul>
+
+<h2>Odeslání souboru přes jinou službu</h2>
+<p>Soubor zálohy odeslaný do messengeru, cloudu nebo AI asistentovi je šifrovaný, pokud jste se přihlásili ke Googlu: bez vašeho účtu ho nelze přečíst. Bez přihlášení je soubor nešifrovaný a ta služba ho vidí.</p>
+
+<p><a href="/cs/happypouch/privacy-policy.html">Zásady ochrany soukromí</a></p>
+
+<footer><a href="/happypouch/help/cs/">← Všechna témata</a></footer>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="cs" data-map='{"en":["/happypouch/help/en/security.html","English","View this page in English"],"zh":["/happypouch/help/zh/security.html","简体中文","查看简体中文版本"],"es":["/happypouch/help/es/security.html","Español","Ver esta página en español"],"es-419":["/happypouch/help/es-419/security.html","Español (Latinoamérica)","Ver esta página en español (Latinoamérica)"],"id":["/happypouch/help/id/security.html","Bahasa Indonesia","Lihat halaman ini dalam Bahasa Indonesia"],"pt":["/happypouch/help/pt/security.html","Português","Ver esta página em português"],"pt-PT":["/happypouch/help/pt-PT/security.html","Português (Portugal)","Ver esta página em português (Portugal)"],"ru":["/happypouch/help/ru/security.html","Русский","Открыть эту страницу на русском"],"ja":["/happypouch/help/ja/security.html","日本語","このページを日本語で見る"],"de":["/happypouch/help/de/security.html","Deutsch","Diese Seite auf Deutsch ansehen"],"fr":["/happypouch/help/fr/security.html","Français","Voir cette page en français"],"tr":["/happypouch/help/tr/security.html","Türkçe","Bu sayfayı Türkçe görüntüle"],"vi":["/happypouch/help/vi/security.html","Tiếng Việt","Xem trang này bằng tiếng Việt"],"ko":["/happypouch/help/ko/security.html","한국어","이 페이지를 한국어로 보기"],"it":["/happypouch/help/it/security.html","Italiano","Visualizza questa pagina in italiano"],"th":["/happypouch/help/th/security.html","ไทย","ดูหน้านี้เป็นภาษาไทย"],"pl":["/happypouch/help/pl/security.html","Polski","Zobacz tę stronę po polsku"],"uk":["/happypouch/help/uk/security.html","Українська","Переглянути цю сторінку українською"],"nl":["/happypouch/help/nl/security.html","Nederlands","Bekijk deze pagina in het Nederlands"],"ro":["/happypouch/help/ro/security.html","Română","Vezi această pagină în limba română"],"el":["/happypouch/help/el/security.html","Ελληνικά","Δείτε αυτή τη σελίδα στα ελληνικά"],"cs":["/happypouch/help/cs/security.html","Čeština","Zobrazit tuto stránku v češtině"],"sv":["/happypouch/help/sv/security.html","Svenska","Visa den här sidan på svenska"]}'></script><!--/i18n:script-->
+</body>
+</html>
