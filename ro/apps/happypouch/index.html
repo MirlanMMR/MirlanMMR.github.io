@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aplicație de evidență a cheltuielilor pentru Android, fără abonament — Happy Pouch</title>
+<meta name="description" content="Happy Pouch: o aplicație de finanțe personale pentru Android. Statistici, bugete pe categorii, convertor valutar, mutarea datelor din altă aplicație. Toate funcțiile sunt gratuite, fără abonament, funcționează offline.">
+<link rel="canonical" href="https://mirlanmmr.github.io/ro/apps/happypouch/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/happypouch/">
+<link rel="alternate" hreflang="ro" href="https://mirlanmmr.github.io/ro/apps/happypouch/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/happypouch/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Expense Tracker: Happy Pouch",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "O aplicație de finanțe personale pentru Android: venituri și cheltuieli, bugete pe categorii, statistici, convertor valutar, mutarea datelor din altă aplicație. Toate funcțiile sunt gratuite.",
+  "url": "https://mirlanmmr.github.io/ro/apps/happypouch/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "image": "https://mirlanmmr.github.io/img/happypouch.png",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/ro/"
+  },
+  "alternateName": [
+    "Happy Pouch"
+  ],
+  "inLanguage": "ro"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/ro/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="ro">Română</summary><ul><li><a href="/apps/happypouch/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/ro/apps/happypouch/" hreflang="ro" lang="ro" data-lang="ro" aria-current="true">Română</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="/img/happypouch.png" width="64" height="64" alt="Pictograma aplicației Happy Pouch">
+    <span>Happy Pouch · Android · gratuit</span>
+  </div>
+
+  <h1>Evidența banilor fără să plătești în plus</h1>
+
+  <h2>Cum a început totul</h2>
+  <p>Câțiva ani am folosit eu însumi o aplicație de evidență a cheltuielilor. Nu voi spune care și nici nu o voi vorbi de rău. Dar avea un minus, și nu singurul, ci cel mai vizibil: era scumpă. Nu știu ce gândesc dezvoltatorii unor asemenea aplicații, dar am avut senzația că a fost făcută pentru oameni care au bani. Adică pentru cei care au mulți.</p>
+  <p>Cum pot face asta singur, am hotărât să fac mai întâi o aplicație pentru mine. Și, fără falsă modestie, n-aș fi eu dacă n-aș fi născocit câteva moduri de a o face și mai bună. E mai bună nu doar pentru că e gratuită.</p>
+  <p>Pe lângă o interfață plăcută, are o mulțime de lucruri utile: un convertor valutar integrat, statistici și analiză comparativă, mementouri de plată și multe altele. În multe aplicații similare, asemenea funcții vin doar cu abonament sau cu o achiziție unică. Aici sunt la dispoziția tuturor.</p>
+
+  <div class="short">
+    <p><b>Pe scurt.</b> O aplicație Android în care îți înregistrezi veniturile și cheltuielile. Are categorii și bugete, mai multe valute și portofele, un convertor, statistici și mementouri de plată. Funcționează fără internet și fără înregistrare. Datele tale sunt stocate pe telefon. Copiile de rezervă în propriul Google Drive sunt opționale și criptate. Îți poți muta datele din altă aplicație cu ajutorul unui fișier. Toate funcțiile sunt gratuite, fără abonamente sau achiziții. În partea de jos se afișează un singur banner publicitar mic.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Descarcă din Google Play</a></p>
+  </div>
+
+  <h2>Ce conține</h2>
+  <ul class="feat">
+    <li><b>O înregistrare în câteva secunde.</b> Alege o categorie dintr-o atingere. Pentru cheltuielile obișnuite, aplicația își amintește suma ta uzuală. Câmpul sumei are un calculator integrat: poți tasta 120+45 sau 15% fără să părăsești fișa.</li>
+    <li><b>O roată a categoriilor.</b> Arată ponderea fiecărei categorii pentru o zi, o săptămână, o lună, un trimestru sau un an. Trage cu degetul ca să treci între perioade; atinge pictograma unei categorii ca să vezi suma și ponderea ei.</li>
+    <li><b>Valute și portofele.</b> Mai multe valute și portofele, cu transferuri între ele. Convertorul calculează suma în orice valută: cursurile de cumpărare și de vânzare le introduci tu.</li>
+    <li><b>Statistici despre tine.</b> Unde se duc banii: strictul necesar, hobby-uri și sport, mici bucurii, neprevăzutul. Ritmul cheltuielilor: luna aceasta față de luna trecută. Ce mai urmează în luna aceasta, cu o prognoză. Un prag inferior al soldului, despre care aplicația te avertizează când te apropii de el.</li>
+    <li><b>Comparație și bugete.</b> Pentru fiecare categorie vezi ce a crescut și ce a scăzut față de perioada anterioară. Poți seta un buget lunar pentru fiecare categorie, iar aplicația te avertizează la 80% și 100% din limită.</li>
+    <li><b>Plăți.</b> Credite, rate, chirie, utilități: ce e plătit, ce a rămas și când e următoarea plată. Veniturile regulate, cum ar fi salariul sau avansul, sunt urmărite și ele.</li>
+    <li><b>Categoriile tale.</b> Orice culori, orice emoji ca pictogramă, subcategorii și mementouri. O înregistrare sau o subcategorie ștearsă așteaptă 90 de zile în coșul de gunoi și poate fi restaurată.</li>
+    <li><b>Confidențialitate.</b> Modul „Doar pictograme” este un singur comutator, iar nimeni nu-ți poate citi cheltuielile peste umăr. Deblochează cu PIN, amprentă sau deblocare facială.</li>
+    <li><b>Mutarea din altă aplicație.</b> Găsește „Export” în vechea ta aplicație, salvează fișierul și deschide-l în Happy Pouch („Transfer de date / import extras”). Funcționează fișiere CSV, Excel (XLS și XLSX), QIF, OFX, QFX, QBO și SQLite. Înainte de import vezi care coloană ajunge unde, ca să poți verifica.</li>
+  </ul>
+
+  <h2>Unde sunt datele tale</h2>
+  <p>Înregistrările și sumele rămân pe telefonul tău și nu merg nicăieri, decât dacă activezi tu însuți copiile de rezervă. Copiile de rezervă sunt salvate în dosarul Documents/HappyPouch de pe telefon și rămân chiar dacă dezinstalezi aplicația. Opțional, poți activa copierea automată în propriul Google Drive: aplicația vede doar fișierele create de ea. Dacă te autentifici cu Google, copiile sunt criptate cu cheia contului tău și nu se deschid fără ea. Așa se mută datele și pe un telefon nou: un fișier de copie se deschide dintr-un manager de fișiere sau din Google Drive.</p>
+
+  <h2>Ce nu are</h2>
+  <ul class="feat">
+    <li>Nu se conectează la bănci. Introduci tranzacțiile singur sau le încarci dintr-un fișier de extras.</li>
+    <li>Există un singur banner publicitar mic (Google AdMob). Nu există abonamente, funcții plătite sau achiziții în aplicație.</li>
+    <li>Interfața este în engleză și rusă.</li>
+    <li>Are nevoie de Android 8.0 sau mai nou.</li>
+  </ul>
+  <p>Dacă ceva nu e clar, vezi <a href="/happypouch/help/en/">ajutorul</a>.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Descarcă din Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/ro/">Toate aplicațiile</a></li>
+    <li><a href="/ro/apps/slowread/">Slowread</a></li>
+    <li><a href="/ro/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/ro/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/ro/apps/easycounting/">Matematică pentru copii: 2+2</a></li>
+    <li><a href="/apps/happypouch/languages/">Happy Pouch în 26 de limbi</a></li>
+    <li><a href="/ro/happypouch/privacy-policy.html">Confidențialitate</a></li>
+    <li><a href="/ro/happypouch/terms-of-use.html">Termeni</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="ro" data-map='{"en":["/apps/happypouch/","English","View this page in English"],"ro":["/ro/apps/happypouch/","Română","Vezi această pagină în limba română"]}'></script><!--/i18n:script-->
+</body>
+</html>

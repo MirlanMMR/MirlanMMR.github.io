@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aplicațiile Android MMR Lab: cititor de cărți electronice, știri, finanțe, calculator, matematică pentru copii</title>
+<meta name="description" content="Cinci aplicații Android de la MMR Lab: cititorul de cărți electronice Slowread, agregatorul de știri Ticker 24/7, aplicația de evidență a cheltuielilor Happy Pouch, un calculator cu cinci ecrane și aplicația de matematică 2+2 pentru copii. Toate gratuite, fără abonamente.">
+<link rel="canonical" href="https://mirlanmmr.github.io/ro/apps/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/">
+<link rel="alternate" hreflang="ro" href="https://mirlanmmr.github.io/ro/apps/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+  .list{display:grid;gap:16px;margin:28px 0 0}
+  .app{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .app-top{display:flex;gap:14px;align-items:center;margin-bottom:10px}
+  .app img{width:56px;height:56px;border-radius:14px;flex:none;background:var(--soft)}
+  .app h2{margin:0;font-size:22px;line-height:1.25}
+  .app .tag{color:var(--muted);font-size:14px}
+  .app p{margin:0 0 14px}
+  .links{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .links .btn{font-size:14px;padding:9px 14px;border-radius:10px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "MMR Lab Android apps",
+  "url": "https://mirlanmmr.github.io/ro/apps/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/ro/",
+    "email": "mmr.lab.help@gmail.com"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://mirlanmmr.github.io/ro/apps/slowread/",
+        "name": "Slowread"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://mirlanmmr.github.io/ro/apps/ticker247/",
+        "name": "Ticker 24/7"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://mirlanmmr.github.io/ro/apps/happypouch/",
+        "name": "Happy Pouch"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://mirlanmmr.github.io/ro/apps/calculator/",
+        "name": "Calculator: Themes & Widget"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://mirlanmmr.github.io/ro/apps/easycounting/",
+        "name": "Math for Kids: 2+2"
+      }
+    ]
+  },
+  "inLanguage": "ro"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/ro/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="ro">Română</summary><ul><li><a href="/apps/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/ro/apps/" hreflang="ro" lang="ro" data-lang="ro" aria-current="true">Română</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <h1>Aplicațiile Android MMR Lab</h1>
+  <p>Aplicații mici, pe care le fac singur. Toate sunt gratuite, fără abonamente sau funcții plătite. Cele mai multe au reclame, iar Happy Pouch are doar un banner mic. Fiecare aplicație are povestea ei, pe care o găsești la „Citește mai mult”.</p>
+
+  <div class="list">
+
+    <article class="app">
+      <div class="app-top">
+        <img src="https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480" width="56" height="56" alt="Pictograma Slowread">
+        <div><h2>Slowread</h2><div class="tag">Cititor de cărți electronice</div></div>
+      </div>
+      <p>Un cititor pe care îl reglezi prin gesturi direct pe pagina cărții. Deschide EPUB, FB2, MOBI, PDF, DjVu. Clasici gratuiți pe rafturi, plus o galerie de capodopere ale picturii, cu povești.</p>
+      <div class="links"><a class="btn" href="/ro/apps/slowread/">Citește mai mult</a><a href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Google Play</a></div>
+    </article>
+
+    <article class="app">
+      <div class="app-top">
+        <img src="https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480" width="56" height="56" alt="Pictograma Ticker 24/7">
+        <div><h2>Ticker 24/7</h2><div class="tag">Știri</div></div>
+      </div>
+      <p>Un agregator de știri. Știrile urgente și vitale ajung în panoul de notificări și într-un widget cu o singură linie. Știri locale, în limba ta și internaționale, televiziune în direct, radio și revista presei.</p>
+      <div class="links"><a class="btn" href="/ro/apps/ticker247/">Citește mai mult</a><a href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Google Play</a></div>
+    </article>
+
+    <article class="app">
+      <div class="app-top">
+        <img src="/img/happypouch.png" width="56" height="56" alt="Pictograma Happy Pouch">
+        <div><h2>Happy Pouch</h2><div class="tag">Evidența cheltuielilor și veniturilor</div></div>
+      </div>
+      <p>Finanțe personale fără abonament. Categorii și bugete, statistici, convertor valutar, mementouri de plată, mutarea datelor din altă aplicație. Funcționează offline.</p>
+      <div class="links"><a class="btn" href="/ro/apps/happypouch/">Citește mai mult</a><a href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Google Play</a></div>
+    </article>
+
+    <article class="app">
+      <div class="app-top">
+        <img src="/img/calculator.png" width="56" height="56" alt="Pictograma Calculator: Themes &amp; Widget">
+        <div><h2>Calculator: Themes &amp; Widget</h2><div class="tag">Calculator</div></div>
+      </div>
+      <p>Un calculator pe care ți-l construiești singur: cinci ecrane, 22 de teme, taste personalizate, un calculator de credite cu dobânda reală și un widget.</p>
+      <div class="links"><a class="btn" href="/ro/apps/calculator/">Citește mai mult</a><a href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.calculator">Google Play</a></div>
+    </article>
+
+    <article class="app">
+      <div class="app-top">
+        <img src="https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480" width="56" height="56" alt="Pictograma Matematică pentru copii: 2+2">
+        <div><h2>Matematică pentru copii: 2+2</h2><div class="tag">Matematică pentru copii de 4–7 ani</div></div>
+      </div>
+      <p>Un antrenor pentru adunare și scădere: un trenuleț pășește pe o axă numerică, iar răspunsurile corecte deblochează vehicule noi și confetti.</p>
+      <div class="links"><a class="btn" href="/ro/apps/easycounting/">Citește mai mult</a><a href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Google Play</a></div>
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a> · <a href="/ro/">Pagina principală</a></div>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="ro" data-map='{"en":["/apps/","English","View this page in English"],"ro":["/ro/apps/","Română","Vezi această pagină în limba română"]}'></script><!--/i18n:script-->
+</body>
+</html>

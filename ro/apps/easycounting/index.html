@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matematică pentru copii de 4–7 ani: numărat cu un trenuleț — Matematică pentru copii: 2+2</title>
+<meta name="description" content="O aplicație Android care îi învață pe copiii de 4–7 ani să adune și să scadă pe o axă numerică: un trenuleț pășește pe numere, iar răspunsurile corecte deblochează vehicule noi și confetti. Fără înregistrare.">
+<link rel="canonical" href="https://mirlanmmr.github.io/ro/apps/easycounting/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/easycounting/">
+<link rel="alternate" hreflang="ro" href="https://mirlanmmr.github.io/ro/apps/easycounting/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/easycounting/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Math for Kids: 2+2",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "O aplicație Android care îi învață pe copiii de 4–7 ani să adune și să scadă pe o axă numerică: un trenuleț pășește pe numere, iar răspunsurile corecte deblochează vehicule noi.",
+  "url": "https://mirlanmmr.github.io/ro/apps/easycounting/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "image": "https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/ro/"
+  },
+  "audience": {
+    "@type": "PeopleAudience",
+    "suggestedMinAge": 4,
+    "suggestedMaxAge": 7
+  },
+  "inLanguage": "ro"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/ro/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="ro">Română</summary><ul><li><a href="/apps/easycounting/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/ro/apps/easycounting/" hreflang="ro" lang="ro" data-lang="ro" aria-current="true">Română</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480" width="64" height="64" alt="Pictograma aplicației Matematică pentru copii: 2+2">
+    <span>Matematică pentru copii: 2+2 · Android · pentru 4–7 ani · gratuit</span>
+  </div>
+
+  <h1>Matematică pentru copii: numărat cu un trenuleț</h1>
+
+  <h2>Cum a început totul</h2>
+  <p>Totul a început de la o observație simplă. Copiii învață de la zero și, la început, toți numără pe degete. Voiam să le dau ceva ce pot vedea. O axă numerică, de pildă: numerele stau la rând, iar orice operație sunt pași pe ea.</p>
+  <p>Cum funcționează? Există o riglă de la 0 la 10. Punem cursorul pe 2. Ca să mai adăugăm 2, facem împreună cu copilul doi pași, iar cursorul ajunge pe 4. Aproape că nu e nimic de explicat, pentru că totul se vede.</p>
+  <p>Cred că e un salt pentru un copil: de pe degete direct la logica calculului. Sunt convins de asta, deși e părerea mea, nu un studiu științific.</p>
+  <p>A născoci un asemenea antrenor e ușor, dar a-l construi e mult mai greu. A fost prima mea aplicație și primii mei pași în vibe coding au început cu ea: am făcut-o împreună cu AI.</p>
+  <p>Cu timpul am adăugat multe. Pe lângă numerele până la 10, acum există zeci și sute (până la 1000), numere negative și fracții zecimale. Și am transformat rigla într-o cale ferată. De aceea pe copertă e un trenuleț, iar acum trenulețul, nu un cursor, pășește pe numere. Am adăugat fundaluri diferite și muzică, ca să rămână copiii interesați. Iar pentru exemplele rezolvate corect există o recompensă: se deblochează un vehicul nou și plouă cu confetti.</p>
+  <p>Mai voiam ca aplicația să semene cu un jurnal, nu cu un manual. De aceea are un ecran de bun venit, unde copilul își alege o poreclă și o viitoare meserie. De atunci este aplicația lui personală, sub propriul nume.</p>
+  <p>Ne vom bucura dacă măcar un copil învață să numere cu ajutorul aplicației noastre!</p>
+
+  <div class="short">
+    <p><b>Pe scurt.</b> O aplicație Android care îi învață pe copiii de 4–7 ani să adune și să scadă. Un trenuleț pășește pe o axă numerică, iar copilul numără pașii. Poți începe cu numere până la 10 și trece la zeci și sute (până la 1000), apoi să încerci numere negative și fracții zecimale. Exemplele rezolvate deblochează vehicule noi. Nu există înregistrare și nici achiziții în aplicație. Aplicația este gratuită, dar are reclame solicitate ca fiind destinate copiilor. Interfața este în 42 de limbi și urmează limba telefonului tău.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Descarcă din Google Play</a></p>
+  </div>
+
+  <h2>Ce conține</h2>
+  <ul class="feat">
+    <li><b>O aplicație personală.</b> Pe ecranul de bun venit, copilul își alege o poreclă și o viitoare meserie. Toate acestea sunt stocate doar pe dispozitiv.</li>
+    <li><b>Învățare pe care o vezi.</b> Mută trenulețul și numără pașii. Când vezi cum se întâmplă, logica aritmeticii se așază mult mai repede.</li>
+    <li><b>De la simplu la mai greu.</b> Numere până la 10, apoi zeci (până la 100) și sute (până la 1000). Pentru cei care merg mai departe: numere negative și fracții zecimale, introduse printr-un joc simplu.</li>
+    <li><b>Recompense.</b> Rezolvă câteva exemple și se deschide un vehicul nou: o mașină, un tractor, o navă, un avion, un platou zburător, un submarin galben, un balon cu aer cald. Fiecare are sunetul lui și lasă în urmă fum sau bule. Un răspuns corect declanșează confetti.</li>
+    <li><b>Vehiculele se deblochează pe rând.</b> Mai întâi după 5 exemple rezolvate, apoi 3, apoi 1. După aceea fiecare vehicul rămâne deschis 18 ore.</li>
+    <li><b>Fundaluri.</b> Desenate ca un desen de copil în creion: cer, casă, caiet, spațiu, mare, iarnă și o pajiște cu flori. Trage cu degetul ca să le schimbi.</li>
+    <li><b>Sunet.</b> O muzică de fundal blândă, pe care o oprește o singură atingere, și cinci sunete de pași la alegere.</li>
+    <li><b>Comod.</b> O temă întunecată pentru învățat la orice oră. Funcționează pe telefoane și tablete, în mod portret și peisaj.</li>
+  </ul>
+
+  <h2>Ce nu are</h2>
+  <ul class="feat">
+    <li>Aplicația învață adunarea și scăderea. Nu există înmulțire sau împărțire.</li>
+    <li>Există reclame de la Google AdMob. Sunt solicitate ca fiind destinate copiilor, cu clasificarea „G”, iar reclamele personalizate nu sunt folosite. Nu există funcții plătite sau achiziții în aplicație.</li>
+    <li>Aplicația colectează statistici tehnice anonime (Firebase Analytics): deschiderile aplicației, versiunea aplicației, modelul dispozitivului. Nu colectează nume, e-mail sau alte date personale. Detalii găsești în <a href="/ro/easycounting/privacy-policy.html">politica de confidențialitate</a>.</li>
+    <li>Are nevoie de Android 8.0 sau mai nou.</li>
+  </ul>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Descarcă din Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/ro/">Toate aplicațiile</a></li>
+    <li><a href="/ro/apps/slowread/">Slowread</a></li>
+    <li><a href="/ro/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/ro/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/ro/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/ro/easycounting/privacy-policy.html">Confidențialitate</a></li>
+    <li><a href="/ro/easycounting/terms-of-use.html">Termeni</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="ro" data-map='{"en":["/apps/easycounting/","English","View this page in English"],"ro":["/ro/apps/easycounting/","Română","Vezi această pagină în limba română"]}'></script><!--/i18n:script-->
+</body>
+</html>
