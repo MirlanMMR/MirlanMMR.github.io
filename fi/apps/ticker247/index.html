@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuoreet uutiset ilmoituspalkissa ja widgetissä Androidille — Ticker 24/7</title>
+<meta name="description" content="Ticker 24/7: uutisaggregaattori Androidille. Kiireelliset ja tärkeät uutiset saapuvat ilmoituspalkkiisi ja yksirivisessä widgetissä. Paikalliset uutiset, oman kielesi uutiset ja maailmanuutiset, suora tv, radio, lehdistökatsaus. Ei rekisteröitymistä.">
+<link rel="canonical" href="https://mirlanmmr.github.io/fi/apps/ticker247/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/ticker247/">
+<link rel="alternate" hreflang="fi" href="https://mirlanmmr.github.io/fi/apps/ticker247/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/ticker247/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Ticker 24/7",
+  "applicationCategory": "NewsApplication",
+  "operatingSystem": "Android 7.0+",
+  "description": "Uutisaggregaattori Androidille: kiireelliset ja tärkeät uutiset ilmoituspalkissa ja yksirivisessä widgetissä, paikalliset uutiset, oman kielesi uutiset ja maailmanuutiset, suora tv, radio, lehdistökatsaus.",
+  "url": "https://mirlanmmr.github.io/fi/apps/ticker247/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247",
+  "image": "https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/fi/"
+  },
+  "inLanguage": "fi"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/fi/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="fi">Suomi</summary><ul><li><a href="/apps/ticker247/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/fi/apps/ticker247/" hreflang="fi" lang="fi" data-lang="fi" aria-current="true">Suomi</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480" width="64" height="64" alt="Ticker 24/7 -sovelluskuvake">
+    <span>Ticker 24/7 · Android · ilmainen</span>
+  </div>
+
+  <h1>Tuoreet uutiset lennossa: ilmoituspalkissa, widgetissä ja syötteessä</h1>
+
+  <p class="lead">Yksi vilkaisu ponnahdusilmoitukseen ajaessasi, ja olet jo ajan tasalla.</p>
+
+  <h2>Näin kaikki alkoi</h2>
+  <p>Olen työskennellyt aiemmin televisiossa, uutistoimituksessa. Mutta se ei ole koko juttu. Halusin sovelluksen, joka antaa kiireelliset ja tärkeät uutiset lennossa. Kuvittelin uutisryöpyn, joka juoksee suoraan älypuhelimen näytön poikki.</p>
+  <p>Kävi ilmi, ettei niin voi tehdä. Androidin ja Google Playn säännöt eivät mielellään salli sovelluksen piirtämistä muiden sovellusten päälle, ja siihen on syynsä: sellainen ryöppy häiritsisi, olisi tiellä kaikelle muulle ja tyhjentäisi akun.</p>
+  <p>Mutta kun olin kerran ryhtynyt tekemään ilmoituksia ilmoituspalkkiin, en voinut lopettaa. Työskentelin sovelluksen parissa lähes puoli vuotta. Se on toinen sovellukseni lasten laskusovelluksen jälkeen, ja siitä kehittyi täysi uutisaggregaattori, samaa muotoa kuin Bloomberg tai Google News.</p>
+  <p>Siinä on ilmoitukset ilmoituspalkissa, ”Uutiset yhdellä rivillä” -widget ja itse sovellus: kiireelliset ja tärkeät uutiset karusellissa, sitten suorat lähetykset ja radioasemat, ajankohtaisten aiheiden lehdistökatsaukset, elintärkeät uutiset (sähkökatko, onnettomuus ja vastaavat), mielenkiintoisia tarinoita ja sää. Ja tärkeintä: katamme koko maailman.</p>
+
+  <div class="short">
+    <p><b>Lyhyesti.</b> Ticker 24/7 on uutisaggregaattori Androidille. Kiireelliset ja tärkeät uutiset saapuvat ilmoituspalkkiisi ja &rdquo;Uutiset yhdellä rivillä&rdquo; -widgetiin. Sovelluksen sisällä uutiset on jaettu kolmeen tasoon: paikallisiin, omalla kielelläsi oleviin ja maailmanuutisiin. Siinä on myös suoria uutiskanavia televisiossa, radio, lehdistökatsaus, sää ja valuuttakurssit. Rekisteröitymistä ei tarvita. Sovellus on ilmainen, mainoksilla. Kielet: venäjä, englanti, espanja, portugali ja ranska.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Lataa Google Playsta</a></p>
+  </div>
+
+  <h2>Mitä siinä on</h2>
+  <ul class="feat">
+    <li><b>Uutisryöppy ilmoituspalkissa.</b> Kiireelliset ja tärkeät uutiset saapuvat ilmoituksena, eikä sovellusta tarvitse avata.</li>
+    <li><b>&rdquo;Uutiset yhdellä rivillä&rdquo; -widget.</b> Yksi uutinen, yksi lause aloitusnäytöllä, tarinat korvaavat toisensa. Napauta sitä, ja koko kortti aukeaa.</li>
+    <li><b>Kolme uutistasoa.</b> Paikalliset: mitä maassasi tapahtuu. Oma kielesi: uutisia maista, joissa sitä myös puhutaan. Maailma: mikä on tärkeää kaikkialla. Osiot pysyvät erillisinä, joten valitset itse, mitä luet juuri nyt.</li>
+    <li><b>Kiireelliset ja tärkeät karusellissa.</b> Suurimmat tarinat kerätään ylös, loput niiden alle. Syöte päivittyy joka tunti, ympäri vuorokauden.</li>
+    <li><b>Elintärkeät uutiset.</b> Sähkökatkot, onnettomuudet ja kaikki, mikä koskettaa arkeasi.</li>
+    <li><b>Suora tv ja radio.</b> Uutiskanavat toistetaan suoraan sovelluksessa, ilman poikkeamaa YouTubeen: käynnistä yksi ja jatka uutisten selaamista sulkematta sitä. Jokaisella kielellä on omat kanavansa. Mukana on myös uutisradioasemia omasta maastasi ja omalla kielelläsi.</li>
+    <li><b>Lehdistökatsaus.</b> Yksi tapahtuma usean toimituksen kautta: kuka kertoi siitä ensin, kuka lisäsi yksityiskohdan, missä kertomukset eroavat. Jokaisessa kappaleessa on lähteen nimi, emmekä lisää sanaakaan omaamme.</li>
+    <li><b>Mielenkiintoiset tarinat ja sää.</b> Mielenkiintoiset tarinat pidetään erillään kiireellisistä, ja valitsemallesi kaupungille on sää.</li>
+    <li><b>Koko tarina sovelluksessa.</b> Lue koko artikkeli ilman siirtymistä julkaisijan sivustolle.</li>
+    <li><b>Kirjanmerkit, valuutta- ja kryptokurssit, tumma teema.</b> Tallenna tarina ja palaa siihen myöhemmin.</li>
+  </ul>
+
+  <h2>Ei kohinaa</h2>
+  <p>Uutiset valitaan yhden säännön mukaan: onko niiden takana todellinen tapahtuma? Muiden mielipiteiden uudelleenkerronta, artikkeleiksi naamioidut mainokset ja horoskoopit jäävät syötteen ulkopuolelle. Luemme jokaisen uutisen. Huomasitko jotain väärää? Kerro meille, niin korjaamme sen.</p>
+
+  <h2>Mitä siinä ei ole</h2>
+  <ul class="feat">
+    <li>Sovellus tarvitsee internetyhteyden: ilman sitä uutiset eivät päivity.</li>
+    <li>Mukana on Google AdMobin mainoksia. Maksullisia ominaisuuksia tai tilauksia ei ole.</li>
+    <li>Näytämme uutisia, emme pelastusviranomaisten virallisia tiedotteita. Jos olet vaarassa, noudata heidän ohjeitaan, älä ilmoitustamme.</li>
+    <li>Käyttöliittymä on viidellä kielellä: venäjä, englanti, espanja, portugali ja ranska.</li>
+    <li>Vaatii Android 7.0:n tai uudemman.</li>
+  </ul>
+  <p>Mitä sovellus tallentaa ja minne se lähettää tietoja, on kuvattu <a href="/fi/ticker247/privacy-policy.html">tietosuojakäytännössä</a>.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Lataa Google Playsta</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/fi/">Kaikki sovellukset</a></li>
+    <li><a href="/fi/apps/slowread/">Slowread</a></li>
+    <li><a href="/fi/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/fi/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/fi/apps/easycounting/">Matikka lapsille: 2+2</a></li>
+    <li><a href="/fi/ticker247/privacy-policy.html">Tietosuoja</a></li>
+    <li><a href="/fi/ticker247/terms-of-use.html">Ehdot</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="fi" data-map='{"en":["/apps/ticker247/","English","View this page in English"],"fi":["/fi/apps/ticker247/","Suomi","Näytä tämä sivu suomeksi"]}'></script><!--/i18n:script-->
+</body>
+</html>

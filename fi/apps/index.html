@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MMR Labin Android-sovellukset: e-kirjojen lukija, uutiset, talous, laskin, matikka lapsille</title>
+<meta name="description" content="Viisi Android-sovellusta MMR Labilta: Slowread-e-kirjojen lukija, Ticker 24/7 -uutisaggregaattori, Happy Pouch -menoseuranta, viiden näytön laskin ja 2+2-matematiikkasovellus lapsille. Kaikki ilmaisia, ilman tilauksia.">
+<link rel="canonical" href="https://mirlanmmr.github.io/fi/apps/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/">
+<link rel="alternate" hreflang="fi" href="https://mirlanmmr.github.io/fi/apps/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+  .list{display:grid;gap:16px;margin:28px 0 0}
+  .app{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .app-top{display:flex;gap:14px;align-items:center;margin-bottom:10px}
+  .app img{width:56px;height:56px;border-radius:14px;flex:none;background:var(--soft)}
+  .app h2{margin:0;font-size:22px;line-height:1.25}
+  .app .tag{color:var(--muted);font-size:14px}
+  .app p{margin:0 0 14px}
+  .links{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .links .btn{font-size:14px;padding:9px 14px;border-radius:10px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "MMR Lab Android apps",
+  "url": "https://mirlanmmr.github.io/fi/apps/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/fi/",
+    "email": "mmr.lab.help@gmail.com"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://mirlanmmr.github.io/fi/apps/slowread/",
+        "name": "Slowread"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://mirlanmmr.github.io/fi/apps/ticker247/",
+        "name": "Ticker 24/7"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://mirlanmmr.github.io/fi/apps/happypouch/",
+        "name": "Happy Pouch"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://mirlanmmr.github.io/fi/apps/calculator/",
+        "name": "Calculator: Themes & Widget"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://mirlanmmr.github.io/fi/apps/easycounting/",
+        "name": "Math for Kids: 2+2"
+      }
+    ]
+  },
+  "inLanguage": "fi"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/fi/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="fi">Suomi</summary><ul><li><a href="/apps/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/fi/apps/" hreflang="fi" lang="fi" data-lang="fi" aria-current="true">Suomi</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <h1>MMR Labin Android-sovellukset</h1>
+  <p>Pieniä sovelluksia, jotka teen itse. Kaikki ovat ilmaisia, ilman tilauksia tai maksullisia ominaisuuksia. Useimmissa on mainoksia, ja Happy Pouchissa vain yksi pieni banneri. Jokaisella sovelluksella on oma tarinansa, jonka löydät kohdasta ”Lue lisää”.</p>
+
+  <div class="list">
+
+    <article class="app">
+      <div class="app-top">
+        <img src="https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480" width="56" height="56" alt="Slowread-kuvake">
+        <div><h2>Slowread</h2><div class="tag">E-kirjojen lukija</div></div>
+      </div>
+      <p>Lukija, jota säädät eleillä suoraan kirjan sivulla. Avaa EPUB, FB2, MOBI, PDF, DjVu. Ilmaisia klassikoita hyllyissä sekä maalaustaiteen mestariteosten galleria tarinoineen.</p>
+      <div class="links"><a class="btn" href="/fi/apps/slowread/">Lue lisää</a><a href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Google Play</a></div>
+    </article>
+
+    <article class="app">
+      <div class="app-top">
+        <img src="https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480" width="56" height="56" alt="Ticker 24/7 -kuvake">
+        <div><h2>Ticker 24/7</h2><div class="tag">Uutiset</div></div>
+      </div>
+      <p>Uutisaggregaattori. Kiireelliset ja tärkeät uutiset saapuvat ilmoituspalkkiisi ja yksirivisessä widgetissä. Paikalliset uutiset, oman kielesi uutiset ja maailmanuutiset, suora tv, radio ja lehdistökatsaus.</p>
+      <div class="links"><a class="btn" href="/fi/apps/ticker247/">Lue lisää</a><a href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Google Play</a></div>
+    </article>
+
+    <article class="app">
+      <div class="app-top">
+        <img src="/img/happypouch.png" width="56" height="56" alt="Happy Pouch -kuvake">
+        <div><h2>Happy Pouch</h2><div class="tag">Menojen ja tulojen seuranta</div></div>
+      </div>
+      <p>Henkilökohtainen talous ilman tilausta. Kategoriat ja budjetit, tilastot, valuuttamuunnin, maksumuistutukset, tietojesi siirto toisesta sovelluksesta. Toimii offline-tilassa.</p>
+      <div class="links"><a class="btn" href="/fi/apps/happypouch/">Lue lisää</a><a href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Google Play</a></div>
+    </article>
+
+    <article class="app">
+      <div class="app-top">
+        <img src="/img/calculator.png" width="56" height="56" alt="Calculator: Themes &amp; Widget -kuvake">
+        <div><h2>Calculator: Themes &amp; Widget</h2><div class="tag">Laskin</div></div>
+      </div>
+      <p>Laskin, jonka kokoat itse: viisi näyttöä, 22 teemaa, omat näppäimet, lainalaskin todellisella korolla ja widget.</p>
+      <div class="links"><a class="btn" href="/fi/apps/calculator/">Lue lisää</a><a href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.calculator">Google Play</a></div>
+    </article>
+
+    <article class="app">
+      <div class="app-top">
+        <img src="https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480" width="56" height="56" alt="Matikka lapsille: 2+2 -kuvake">
+        <div><h2>Matikka lapsille: 2+2</h2><div class="tag">Matikka 4–7-vuotiaille lapsille</div></div>
+      </div>
+      <p>Yhteen- ja vähennyslaskun harjoitin: pieni juna astelee lukusuoralla, ja oikeat vastaukset avaavat uusia ajoneuvoja ja konfettia.</p>
+      <div class="links"><a class="btn" href="/fi/apps/easycounting/">Lue lisää</a><a href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Google Play</a></div>
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a> · <a href="/fi/">Etusivu</a></div>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="fi" data-map='{"en":["/apps/","English","View this page in English"],"fi":["/fi/apps/","Suomi","Näytä tämä sivu suomeksi"]}'></script><!--/i18n:script-->
+</body>
+</html>

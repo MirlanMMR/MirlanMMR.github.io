@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-kirjojen lukija Androidille: eleet asetusten sijaan — Slowread</title>
+<meta name="description" content="Slowread: Android-lukija, jota säädät suoraan kirjan sivulla, ilman valikoita. EPUB, FB2, MOBI, PDF, DjVu. Ilmaisia klassikoita hyllyissä ja maalaustaiteen mestariteosten galleria tarinoineen.">
+<link rel="canonical" href="https://mirlanmmr.github.io/fi/apps/slowread/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/slowread/">
+<link rel="alternate" hreflang="fi" href="https://mirlanmmr.github.io/fi/apps/slowread/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/slowread/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Slowread",
+  "applicationCategory": "ReferenceApplication",
+  "operatingSystem": "Android 7.0+",
+  "description": "Android-e-kirjojen lukija, jossa fontti, koko ja väri muuttuvat eleillä suoraan sivulla. Avaa EPUB, FB2, MOBI, DOCX, PDF, DjVu, TXT. Ilmaisia vapaita kirjoja ja maalaustaiteen mestariteosten galleria tarinoineen.",
+  "url": "https://mirlanmmr.github.io/fi/apps/slowread/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread",
+  "image": "https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/fi/"
+  },
+  "alternateName": [
+    "Slowread: Ebook Reader"
+  ],
+  "inLanguage": "fi"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/fi/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="fi">Suomi</summary><ul><li><a href="/apps/slowread/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/fi/apps/slowread/" hreflang="fi" lang="fi" data-lang="fi" aria-current="true">Suomi</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480" width="64" height="64" alt="Slowread-sovelluskuvake">
+    <span>Slowread · e-kirjojen lukija · Android · ilmainen</span>
+  </div>
+
+  <h1>Lukija, jota säädät suoraan kirjan sivulla</h1>
+
+  <h2>Näin kaikki alkoi</h2>
+  <p>Rakastan lukemista, vaikka aikaa ei aina löydy. Enkä ole koskaan vastustanut lukulaitteita. Ennen kokosin e-kirjoja tietokoneella, latasin ne lukijaan ja ajoin niitä näppäinpuhelimella Nokialla. Kun nykyaikaiset älypuhelimet tulivat, latasin ja tilasin heti pari lukusovellusta.</p>
+  <p>Mikä niissä ei miellyttänyt? Asetuksia oli todella paljon, ja monia en ymmärtänyt. Kaivelin asetuksia, muutin jotain, poistuin katsomaan, mitä siitä tuli, ja menin takaisin sisään. Nyt kun voin tehdä minkä tahansa sovelluksen, jonka haluan, pääsin vihdoin tähänkin.</p>
+  <p>Ensimmäinen asia, johon keskityin, oli tehdä lukijasta mahdollisimman helppo säätää. Jotta voisit muuttaa jotain, sinun ei pitäisi joutua asetuksiin. Muutat sen suoraan avoimen kirjan näytöllä ja näet tuloksen heti. Tarvitsetko toisen fontin? Pyyhkäise sivuttain näytöllä, ja fontti vaihtuu silmiesi edessä. Tarvitsetko suurempaa tekstiä? Levitä kaksi sormea erilleen suurentaaksesi, ja nipistys toiseen suuntaan pienentää sitä. Napautus ylävyöhykkeelle vaihtaa suosikkiteemojasi, eli taustan ja tekstin väriä.</p>
+  <p>Mutta se oli vasta alkua. Innostuin ja huolehdin siitä, että kun avaat lukijan ensimmäisen kerran, hyllyssä on jo kirjoja, ja vieläpä ilmaisia, eikä tyhjää lukijaa tai kirjakauppaa. Tervetulonäyttö tervehtii sinua suurten kirjailijoiden sitaateilla ja maailmankirjallisuuden mestariteoksilla, vapaiden teosten proosalla ja runoudella.</p>
+  <p>Sanoin, että luen näppäinpuhelimesta ja tietokoneelta. Haluamaani kirjaa en aina löytänyt netistä. Jotkin harvinaiset kirjat ovat olemassa vain PDF-muodossa, ja usein ne ovat skannauksia. Olen aina halunnut lukea PDF-tiedoston kuin tavallisen e-kirjan enkä kamppailla A4-arkin kanssa pienellä näytöllä. Onnistuin siinä, kuten monessa muussakin. En kirjoita kaikesta.</p>
+  <p>Lisään vielä yhden asian. Lapsina keräsimme postimerkkejä ja neuvostoliittolaisia postikortteja, ja rakastimme katsella niitä. Minä esimerkiksi tutkin jokaisen postimerkin, postikortin tai valokuvan yksityiskohtia myöten. Jopa seinällä olevan maton kuviot. Se on meihin sisäänrakennettu, ja siksi emme koskaan päästä älypuhelimista irti. En syytä siitä nuorempaa sukupolvea: se on tekniikan ihme. Joka tapauksessa sain idean toistaa jotain postimerkkialbumin kaltaista, jossa oli usein pienoiskuvia kuuluisista maalauksista. Siksi Slowreadissa on kirjasto ja galleria, jossa on vapaita mestariteoksia taidekoulukunnittain koottuna.</p>
+  <p><b>Miksi Slowread ja miksi ”Lue kiireettä”?</b> Koska kaunokirjallisuudesta pitää nauttia, ei nielaista sitä lennossa. Emme ole sellaisia, jotka patistavat käyttäjää jatkuvasti: sovelluksessa ei ole lukunopeuslaskureita eikä painetta. Lue omaan tahtiisi.</p>
+
+  <div class="short">
+    <p><b>Lyhyesti.</b> Slowread on e-kirjojen lukija Androidille. Fontti, koko ja väri muuttuvat eleillä suoraan kirjan sivulla, ilman että tarvitsee mennä asetuksiin. Se avaa EPUB-, FB2-, MOBI-, DOCX-, PDF-, DjVu- ja TXT-tiedostoja. Hyllyissä on jo ilmaisia vapaita kirjoja, ja mukana on haku Project Gutenbergista, päivän sitaatti sekä maalaustaiteen mestariteosten galleria maalauksia käsittelevine tarinoineen. Sovellus on ilmainen, mainoksilla alareunassa. Rekisteröitymistä ei tarvita.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Lataa Google Playsta</a></p>
+  </div>
+
+  <h2>Mitä siinä on</h2>
+  <p><b>Miellyttävä lukeminen.</b></p>
+  <ul class="feat">
+    <li>Pyyhkäise sivuttain vaihtaaksesi fonttia. Nipistä tai levitä sormia muuttaaksesi tekstin kokoa. Napautus ylävyöhykkeelle vaihtaa suosikkiteemojasi, eli taustan ja tekstin väriä. Kosketa keskikohtaa ja vedä saadaksesi oman värisi, ei vain valmiita esiasetuksia.</li>
+    <li>Yläreunan lukko lukitsee ulkoasun, jotta vahingossa tehty kosketus ei voi muuttaa mitään.</li>
+    <li>Napauta kappaleen reunaa lisätäksesi kirjanmerkin. Kappaleen kirjanmerkit ja muistiinpanot kerätään yhteen paneeliin.</li>
+    <li>Voit käyttää omaa fonttiasi: valitse sellainen Google Fontsista, lataa se, avaa tiedosto Slowreadissa, ja kirjasi taitetaan sillä.</li>
+    <li>Painovirhe kirjassa? Paina pitkään kappaleen vierestä ja korjaa teksti. Muokkauksesi pysyy kirjan päällä, eikä alkuperäiseen tiedostoon kosketa. Voit tallentaa korjatun kopion EPUB- tai FB2-muodossa.</li>
+  </ul>
+  <p><b>Kirjat.</b></p>
+  <ul class="feat">
+    <li>Hyllyissä on jo tunnustettuja maailmankirjallisuuden mestariteoksia vapaista teoksista, proosaa ja runoutta. Englanninkielisellä hyllyllä on The Odyssey, Treasure Island, The Time Machine, The War of the Worlds, Shakespearen Sonnets ja Leaves of Grass. Napauta kirjaa, ja se on kirjastossasi.</li>
+    <li>Hyllyjen alla voit hakea koko Project Gutenbergista englanniksi, yli 33 000 teosta. Kortti kertoo kirjasta ennen kuin lataat sen.</li>
+    <li>Omat kirjasi lisäät itse: sovellus avaa EPUB-, FB2-, MOBI-, DOCX-, PDF-, DjVu- (tekstikerroksellisia skannauksia), TXT- ja MD-tiedostoja sekä niitä sisältäviä ZIP-arkistoja. Kirja latauksistasi, viestisovelluksesta tai selaimesta päätyy suoraan kirjastoosi.</li>
+    <li>Kirjasto näyttää todelliset nimet, tekijät ja kannet tiedostosta, ei luetteloa tiedostonimistä. Sisällysluettelo tulee kirjan omasta rakenteesta.</li>
+    <li>Mikä muoto kannattaa ladata: EPUB (suositus) tai FB2. Niissä on elävää tekstiä, joka mukautuu fonttiisi, kokoosi ja väriisi, ja sisällysluettelo, kansi, kuvat ja alaviitteet toimivat kuten pitääkin.</li>
+    <li>Päivän sitaatti: joka päivä uusi ajatus suurelta kirjailijalta, sana sanalta painoksesta, tekijä ja suomentaja mainittuina.</li>
+  </ul>
+  <p><b>Mestariteosten galleria.</b> Muinaisesta egyptiläisestä maalauksesta ja Song-kauden maisemista renessanssin ja Alankomaiden kultakauden kautta Rembrandtiin, Hokusaihin, Van Goghiin ja Roerichiin. Teokset on koottu aikakausittain ja taidekoulukunnittain. Jokaisella on tarina: mihin kannattaa katsoa, mistä maailmasta se on peräisin ja miksi se on tärkeä. Voit avata maalauksen koko näytölle ja zoomata siveltimenvetoon, eleeseen tai tuskin näkyvään merkkiin. Gallerian kuvat ladataan internetistä.</p>
+
+  <h2>Mitä siinä ei ole</h2>
+  <ul class="feat">
+    <li>Se on lukija, ei kauppa. Uutuudet ja bestsellerit lisäät itse, eikä sovellus myy kirjoja. Ilmaiset hyllyt koostuvat vapaista kirjoista.</li>
+    <li>Se ei ole luettujen kirjojen seurantasovellus eikä lukunopeuslaskuri. Toisella sovelluksella on sama nimi, joten hae Google Playsta ”Slowread” ja tarkista kuvake ja kuvaus.</li>
+    <li>PDF-tiedostot ja skannaukset eivät lue yhtä sujuvasti kuin EPUB ja FB2. Skannattujen kirjojen kohdalla paljon riippuu tekstintunnistuksen laadusta, ja siinä voi olla virheitä.</li>
+    <li>Mukana on Google AdMobin mainoksia. Maksullisia ominaisuuksia tai sovelluksensisäisiä ostoja ei ole.</li>
+    <li>Vaatii Android 7.0:n tai uudemman.</li>
+  </ul>
+
+  <h2>Entä tietosi</h2>
+  <p>Kirjasi pysyvät puhelimessasi, eikä niitä lähetetä minnekään. Lukukohtasi ja kirjanmerkkisi voidaan tallentaa omalla Google Drivellasi olevaan piilotettuun sovelluskansioon, mutta vain jos otat sen itse käyttöön. Lisätiedot ovat <a href="/slowread-legal/">tietosuojakäytännössä</a>. Kun olet lisännyt kirjasi, lukeminen toimii offline-tilassa.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Lataa Google Playsta</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/fi/">Kaikki sovellukset</a></li>
+    <li><a href="/fi/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/fi/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/fi/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/fi/apps/easycounting/">Matikka lapsille: 2+2</a></li>
+    <li><a href="/slowread-legal/">Tietosuoja</a></li>
+    <li><a href="/fi/slowread/terms-of-use.html">Ehdot</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="fi" data-map='{"en":["/apps/slowread/","English","View this page in English"],"fi":["/fi/apps/slowread/","Suomi","Näytä tämä sivu suomeksi"]}'></script><!--/i18n:script-->
+</body>
+</html>

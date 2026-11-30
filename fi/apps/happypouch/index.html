@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menoseuranta Androidille ilman tilausta — Happy Pouch</title>
+<meta name="description" content="Happy Pouch: henkilökohtaisen talouden sovellus Androidille. Tilastot, budjetit kategorioittain, valuuttamuunnin, tietojesi siirto toisesta sovelluksesta. Kaikki ominaisuudet ilmaisia, ei tilausta, toimii offline-tilassa.">
+<link rel="canonical" href="https://mirlanmmr.github.io/fi/apps/happypouch/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/happypouch/">
+<link rel="alternate" hreflang="fi" href="https://mirlanmmr.github.io/fi/apps/happypouch/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/happypouch/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Expense Tracker: Happy Pouch",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "Henkilökohtaisen talouden sovellus Androidille: tulot ja menot, budjetit kategorioittain, tilastot, valuuttamuunnin, tietojen siirto toisesta sovelluksesta. Kaikki ominaisuudet ovat ilmaisia.",
+  "url": "https://mirlanmmr.github.io/fi/apps/happypouch/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "image": "https://mirlanmmr.github.io/img/happypouch.png",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/fi/"
+  },
+  "alternateName": [
+    "Happy Pouch"
+  ],
+  "inLanguage": "fi"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/fi/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="fi">Suomi</summary><ul><li><a href="/apps/happypouch/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/fi/apps/happypouch/" hreflang="fi" lang="fi" data-lang="fi" aria-current="true">Suomi</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="/img/happypouch.png" width="64" height="64" alt="Happy Pouch -sovelluskuvake">
+    <span>Happy Pouch · Android · ilmainen</span>
+  </div>
+
+  <h1>Rahan seuranta, josta ei tarvitse maksaa lisää</h1>
+
+  <h2>Näin kaikki alkoi</h2>
+  <p>Useita vuosia käytin itse menojen seurantasovellusta. En kerro mitä, enkä aio puhua siitä pahaa. Mutta siinä oli miinus, ja ei ainoa, vaan ilmeisin: se oli kallis. En tiedä, mitä tällaisten sovellusten tekijät ajattelevat, mutta minulle tuli tunne, että se oli tehty ihmisille, joilla on rahaa. Siis ihmisille, joilla sitä on paljon.</p>
+  <p>Koska osaan tehdä sen itse, päätin tehdä ensin sovelluksen itselleni. Ja ilman valheellista vaatimattomuutta, en olisi oma itseni, ellen olisi keksinyt pariakin tapaa tehdä siitä vielä parempi. Se on parempi, ei vain siksi, että se on ilmainen.</p>
+  <p>Miellyttävän käyttöliittymän lisäksi siinä on paljon hyödyllistä: sisäänrakennettu valuuttamuunnin, tilastot ja vertaileva analyysi, maksumuistutukset ja paljon muuta. Monessa vastaavassa sovelluksessa tällaiset ominaisuudet tulevat vain tilauksen tai kertaostoksen kanssa. Täällä ne ovat kaikkien käytettävissä.</p>
+
+  <div class="short">
+    <p><b>Lyhyesti.</b> Android-sovellus, johon kirjaat tulosi ja menosi. Siinä on kategoriat ja budjetit, useita valuuttoja ja lompakoita, muunnin, tilastot ja maksumuistutukset. Se toimii ilman internetiä ja ilman rekisteröitymistä. Tietosi tallennetaan puhelimeesi. Varmuuskopiot omalle Google Drivellesi ovat valinnaisia ja salattuja. Voit siirtää tietosi toisesta sovelluksesta tiedostolla. Kaikki ominaisuudet ovat ilmaisia, ilman tilauksia tai ostoksia. Alareunassa näkyy yksi pieni bannerimainos.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Lataa Google Playsta</a></p>
+  </div>
+
+  <h2>Mitä siinä on</h2>
+  <ul class="feat">
+    <li><b>Kirjaus parissa sekunnissa.</b> Valitse kategoria yhdellä napautuksella. Säännöllisissä menoissa sovellus muistaa tavanomaisen summasi. Summakentässä on sisäänrakennettu laskin: voit kirjoittaa 120+45 tai 15 % poistumatta kortilta.</li>
+    <li><b>Kategoriapyörä.</b> Se näyttää jokaisen kategorian osuuden päivältä, viikolta, kuukaudelta, neljännekseltä tai vuodelta. Pyyhkäise siirtyäksesi jaksojen välillä; napauta kategorian kuvaketta nähdäksesi sen summan ja osuuden.</li>
+    <li><b>Valuutat ja lompakot.</b> Useita valuuttoja ja lompakoita, niiden välisin siirroin. Muunnin laskee summan missä tahansa valuutassa: osto- ja myyntikurssit syötät itse.</li>
+    <li><b>Tilastoja sinusta.</b> Minne raha menee: välttämättömät, harrastukset ja urheilu, pienet ilot, odottamaton. Kulutustahti: tämä kuukausi viime kuuhun verrattuna. Mitä tälle kuukaudelle on vielä tulossa, ennusteineen. Saldon alaraja, josta sovellus varoittaa sinua, kun lähestyt sitä.</li>
+    <li><b>Vertailu ja budjetit.</b> Jokaisen kategorian kohdalla näet, mikä on noussut ja laskenut edelliseen jaksoon verrattuna. Voit asettaa kuukausibudjetin kategoriaa kohden, ja sovellus varoittaa 80 %:n ja 100 %:n kohdalla rajasta.</li>
+    <li><b>Maksut.</b> Lainat, osamaksut, vuokra, kulutuspalvelut: mikä on maksettu, mitä on jäljellä ja milloin seuraava maksu erääntyy. Säännölliset tulot, kuten palkka tai ennakko, seurataan myös.</li>
+    <li><b>Omat kategoriasi.</b> Mitkä tahansa värit, mikä tahansa emoji kuvakkeena, alakategoriat ja muistutukset. Poistettu kirjaus tai alakategoria odottaa roskakorissa 90 päivää ja voidaan palauttaa.</li>
+    <li><b>Yksityisyys.</b> ”Vain kuvakkeet” -tila on yksi kytkin, eikä kukaan voi lukea menojasi olkasi yli. Avaa PIN-koodilla, sormenjäljellä tai kasvojentunnistuksella.</li>
+    <li><b>Siirtyminen toisesta sovelluksesta.</b> Etsi vanhasta sovelluksestasi ”Vie”, tallenna tiedosto ja avaa se Happy Pouchissa (”Siirrä tietoja / tuo tiliote”). CSV-, Excel- (XLS ja XLSX), QIF-, OFX-, QFX-, QBO- ja SQLite-tiedostot toimivat. Ennen tuontia näet, mikä sarake menee minnekin, joten voit tarkistaa sen.</li>
+  </ul>
+
+  <h2>Missä tietosi ovat</h2>
+  <p>Kirjaukset ja summat ovat puhelimessasi eivätkä mene minnekään, ellet itse ota varmuuskopioita käyttöön. Varmuuskopiot tallennetaan puhelimen Documents/HappyPouch-kansioon, ja ne säilyvät, vaikka poistaisit sovelluksen. Voit halutessasi ottaa käyttöön automaattisen varmuuskopioinnin omalle Google Drivellesi: sovellus näkee vain itse luomansa tiedostot. Jos kirjaudut sisään Googlella, kopiot salataan tilisi avaimella, eikä niitä voi avata ilman sitä. Näin tietosi siirtyvät myös uuteen puhelimeen: kopiotiedosto avataan tiedostonhallinnasta tai Google Drivesta.</p>
+
+  <h2>Mitä siinä ei ole</h2>
+  <ul class="feat">
+    <li>Se ei yhdisty pankkeihin. Syötät tapahtumat itse tai lataat ne tiliotetiedostosta.</li>
+    <li>Mukana on yksi pieni bannerimainos (Google AdMob). Tilauksia, maksullisia ominaisuuksia tai sovelluksensisäisiä ostoja ei ole.</li>
+    <li>Käyttöliittymä on englanniksi ja venäjäksi.</li>
+    <li>Vaatii Android 8.0:n tai uudemman.</li>
+  </ul>
+  <p>Jos jokin on epäselvää, katso <a href="/happypouch/help/en/">ohje</a>.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Lataa Google Playsta</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/fi/">Kaikki sovellukset</a></li>
+    <li><a href="/fi/apps/slowread/">Slowread</a></li>
+    <li><a href="/fi/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/fi/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/fi/apps/easycounting/">Matikka lapsille: 2+2</a></li>
+    <li><a href="/apps/happypouch/languages/">Happy Pouch 26 kielellä</a></li>
+    <li><a href="/fi/happypouch/privacy-policy.html">Tietosuoja</a></li>
+    <li><a href="/fi/happypouch/terms-of-use.html">Ehdot</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="fi" data-map='{"en":["/apps/happypouch/","English","View this page in English"],"fi":["/fi/apps/happypouch/","Suomi","Näytä tämä sivu suomeksi"]}'></script><!--/i18n:script-->
+</body>
+</html>
