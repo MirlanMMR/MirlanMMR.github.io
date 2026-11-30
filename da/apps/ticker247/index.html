@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seneste nyt i din notifikationsrude og widget til Android — Ticker 24/7</title>
+<meta name="description" content="Ticker 24/7: en nyhedsaggregator til Android. Hastende og vigtige nyheder lander i din notifikationsrude og i en enlinjes widget. Lokale nyheder, nyheder på dit sprog og verdensnyheder, live-tv, radio, pressemonitorering. Ingen tilmelding.">
+<link rel="canonical" href="https://mirlanmmr.github.io/da/apps/ticker247/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/ticker247/">
+<link rel="alternate" hreflang="da" href="https://mirlanmmr.github.io/da/apps/ticker247/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/ticker247/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Ticker 24/7",
+  "applicationCategory": "NewsApplication",
+  "operatingSystem": "Android 7.0+",
+  "description": "En nyhedsaggregator til Android: hastende og vigtige nyheder i notifikationsruden og i en enlinjes widget, lokale nyheder, nyheder på dit sprog og verdensnyheder, live-tv, radio, pressemonitorering.",
+  "url": "https://mirlanmmr.github.io/da/apps/ticker247/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247",
+  "image": "https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/da/"
+  },
+  "inLanguage": "da"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/da/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="da">Dansk</summary><ul><li><a href="/apps/ticker247/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/da/apps/ticker247/" hreflang="da" lang="da" data-lang="da" aria-current="true">Dansk</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480" width="64" height="64" alt="Ticker 24/7-appikon">
+    <span>Ticker 24/7 · Android · gratis</span>
+  </div>
+
+  <h1>Seneste nyt i farten: i ruden, i en widget og i feedet</h1>
+
+  <p class="lead">Ét blik på pop op-notifikationen, mens du kører, og du er allerede opdateret.</p>
+
+  <h2>Sådan begyndte det hele</h2>
+  <p>Jeg har tidligere arbejdet i fjernsynet, på en nyhedsredaktion. Men det er ikke hele pointen. Jeg ville have en app, der giver dig hastende og vigtige nyheder i farten. Jeg forestillede mig et nyhedsbånd, der løber lige hen over en smartphones skærm.</p>
+  <p>Det viste sig, at det ikke kan lade sig gøre. Reglerne for Android og Google Play er meget uvillige til at lade en app tegne oven på andre apps, og der er grunde til det: sådan et bånd ville distrahere, stå i vejen for alt andet og dræne batteriet.</p>
+  <p>Men da jeg først var gået i gang med notifikationer i ruden, kunne jeg ikke stoppe. Jeg arbejdede på appen i næsten et halvt år. Det er min anden app efter regneappen til børn, og den blev til en fuldgyldig nyhedsaggregator i samme format som Bloomberg eller Google News.</p>
+  <p>Den har notifikationer i ruden, en widget ”Nyheder på én linje” og selve appen: hastende og vigtige nyheder i en karrusel, derefter live-udsendelser og radiostationer, pressemonitorering om aktuelle emner, livsvigtige nyheder (et strømsvigt, en ulykke og lignende), interessante historier og vejret. Og vigtigst: vi dækker hele verden.</p>
+
+  <div class="short">
+    <p><b>Kort sagt.</b> Ticker 24/7 er en nyhedsaggregator til Android. Hastende og vigtige nyheder lander i din notifikationsrude og i widgetten &rdquo;Nyheder på én linje&rdquo;. Inde i appen er nyhederne delt i tre niveauer: lokale, på dit sprog og verdensnyheder. Den har også nyhedskanaler på tv live, radio, pressemonitorering, vejr og valutakurser. Ingen tilmelding er nødvendig. Appen er gratis, med reklamer. Sprog: russisk, engelsk, spansk, portugisisk og fransk.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Hent på Google Play</a></p>
+  </div>
+
+  <h2>Hvad den indeholder</h2>
+  <ul class="feat">
+    <li><b>Et nyhedsbånd i ruden.</b> Hastende og vigtige nyheder kommer som notifikation, og du behøver ikke åbne appen.</li>
+    <li><b>Widgetten &rdquo;Nyheder på én linje&rdquo;.</b> Én nyhed, én sætning på startskærmen, hvor historierne afløser hinanden. Tryk på den, og det fulde kort åbnes.</li>
+    <li><b>Tre niveauer af nyheder.</b> Lokalt: hvad der sker i dit land. Dit sprog: nyheder fra lande, hvor det også tales. Verden: hvad der betyder noget overalt. Sektionerne holdes adskilt, så du selv vælger, hvad du læser lige nu.</li>
+    <li><b>Hastende og vigtigt i en karrusel.</b> De største historier samles øverst, resten nedenunder. Feedet opdateres hver time, døgnet rundt.</li>
+    <li><b>Livsvigtige nyheder.</b> Strømsvigt, ulykker og alt, der berører din hverdag.</li>
+    <li><b>Live-tv og radio.</b> Nyhedskanaler afspilles direkte i appen, uden omvej via YouTube: start en og fortsæt med at scrolle gennem nyhederne uden at lukke den. Hvert sprog har sine egne kanaler. Der er også nyhedsradiostationer fra dit land og på dit sprog.</li>
+    <li><b>Pressemonitorering.</b> Én begivenhed gennem flere redaktioner: hvem rapporterede den først, hvem tilføjede en detalje, hvor afviger beretningerne. Hvert afsnit bærer navnet på sin kilde, og vi tilføjer ikke et ord af eget.</li>
+    <li><b>Interessante historier og vejret.</b> Interessante historier holdes adskilt fra hastende, og der er vejr for den by, du vælger.</li>
+    <li><b>Hele historien i appen.</b> Læs hele artiklen uden at hoppe over til udgiverens hjemmeside.</li>
+    <li><b>Bogmærker, valuta- og kryptokurser, mørkt tema.</b> Gem en historie og vend tilbage til den senere.</li>
+  </ul>
+
+  <h2>Ingen støj</h2>
+  <p>Nyheder udvælges efter én regel: er der en reel begivenhed bag? Gengivelser af andres holdninger, reklamer forklædt som artikler og horoskoper holdes ude af feedet. Vi læser hver eneste rapport. Har du set noget forkert? Fortæl os det, så retter vi det.</p>
+
+  <h2>Hvad den ikke har</h2>
+  <ul class="feat">
+    <li>Appen kræver en internetforbindelse: uden den opdateres nyhederne ikke.</li>
+    <li>Der er reklamer fra Google AdMob. Der er ingen betalte funktioner eller abonnementer.</li>
+    <li>Vi viser nyheder, ikke officielle meddelelser fra redningstjenesterne. Hvis du er i fare, så følg dem, ikke vores notifikation.</li>
+    <li>Brugerfladen findes på fem sprog: russisk, engelsk, spansk, portugisisk og fransk.</li>
+    <li>Den kræver Android 7.0 eller nyere.</li>
+  </ul>
+  <p>Hvad appen gemmer, og hvor den sender data hen, er beskrevet i <a href="/da/ticker247/privacy-policy.html">privatlivspolitikken</a>.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Hent på Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/da/">Alle apps</a></li>
+    <li><a href="/da/apps/slowread/">Slowread</a></li>
+    <li><a href="/da/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/da/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/da/apps/easycounting/">Matematik for børn: 2+2</a></li>
+    <li><a href="/da/ticker247/privacy-policy.html">Privatliv</a></li>
+    <li><a href="/da/ticker247/terms-of-use.html">Vilkår</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="da" data-map='{"en":["/apps/ticker247/","English","View this page in English"],"da":["/da/apps/ticker247/","Dansk","Se denne side på dansk"]}'></script><!--/i18n:script-->
+</body>
+</html>

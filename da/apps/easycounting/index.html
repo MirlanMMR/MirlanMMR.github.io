@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matematik for børn i alderen 4–7 år: tælling med et lille tog — Matematik for børn: 2+2</title>
+<meta name="description" content="En Android-app, der lærer børn i alderen 4–7 år at lægge sammen og trække fra på en tallinje: et lille tog træder frem langs tallene, og rigtige svar låser op for nye køretøjer og konfetti. Ingen tilmelding.">
+<link rel="canonical" href="https://mirlanmmr.github.io/da/apps/easycounting/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/easycounting/">
+<link rel="alternate" hreflang="da" href="https://mirlanmmr.github.io/da/apps/easycounting/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/easycounting/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Math for Kids: 2+2",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "En Android-app, der lærer børn i alderen 4–7 år at lægge sammen og trække fra på en tallinje: et lille tog træder frem langs tallene, og rigtige svar låser op for nye køretøjer.",
+  "url": "https://mirlanmmr.github.io/da/apps/easycounting/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "image": "https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/da/"
+  },
+  "audience": {
+    "@type": "PeopleAudience",
+    "suggestedMinAge": 4,
+    "suggestedMaxAge": 7
+  },
+  "inLanguage": "da"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/da/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="da">Dansk</summary><ul><li><a href="/apps/easycounting/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/da/apps/easycounting/" hreflang="da" lang="da" data-lang="da" aria-current="true">Dansk</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480" width="64" height="64" alt="Matematik for børn: 2+2-appikon">
+    <span>Matematik for børn: 2+2 · Android · for 4–7 år · gratis</span>
+  </div>
+
+  <h1>Matematik for børn: tælling med et lille tog</h1>
+
+  <h2>Sådan begyndte det hele</h2>
+  <p>Det begyndte med en simpel iagttagelse. Børn lærer fra nul, og først tæller alle på fingrene. Jeg ville give dem noget, de kan se. En tallinje, for eksempel: tallene står på række, og enhver regneoperation er skridt langs den.</p>
+  <p>Hvordan virker det? Der er en lineal fra 0 til 10. Vi sætter skyderen på 2. For at lægge 2 mere til tager vi to skridt sammen med barnet, og skyderen lander på 4. Der er næsten intet at forklare, for alt kan ses.</p>
+  <p>Jeg tror, det her er et spring for et barn: fra fingrene direkte til regnelogikken. Det er jeg overbevist om, selv om det er min mening og ikke et videnskabeligt studie.</p>
+  <p>At finde på sådan en træner er let, men at bygge den er meget sværere. Det var min første app, og mine første skridt i vibe coding begyndte med den: jeg lavede den sammen med AI.</p>
+  <p>Med tiden tilføjede vi meget. Ud over tal op til 10 er der nu tiere og hundreder (op til 1000), negative tal og decimalbrøker. Og vi forvandlede linealen til en jernbane. Derfor er der et lille tog på omslaget, og nu er det toget, ikke en skyder, der træder frem langs tallene. Vi tilføjede forskellige baggrunde og musik for at holde børnene interesserede. Og for rigtigt løste eksempler er der en belønning: et nyt køretøj låses op, og konfetti regner ned.</p>
+  <p>Jeg ville også gerne have, at appen føles som en dagbog og ikke som en lærebog. Derfor har den en velkomstskærm, hvor barnet vælger et kælenavn og et fremtidigt erhverv. Derfra er det barnets egen personlige app, under barnets eget navn.</p>
+  <p>Vi bliver glade, hvis blot ét barn lærer at tælle ved hjælp af vores app!</p>
+
+  <div class="short">
+    <p><b>Kort sagt.</b> En Android-app, der lærer børn i alderen 4–7 år at lægge sammen og trække fra. Et lille tog træder frem langs en tallinje, mens barnet tæller skridtene. Du kan starte med tal op til 10 og gå videre til tiere og hundreder (op til 1000), og derefter prøve negative tal og decimalbrøker. Løste eksempler låser op for nye køretøjer. Der er ingen tilmelding og ingen køb i appen. Appen er gratis, men har reklamer, der anmodes som børnerettede. Brugerfladen findes på 42 sprog og følger telefonens sprog.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Hent på Google Play</a></p>
+  </div>
+
+  <h2>Hvad den indeholder</h2>
+  <ul class="feat">
+    <li><b>En personlig app.</b> På velkomstskærmen vælger barnet et kælenavn og et fremtidigt erhverv. Alt dette gemmes kun på enheden.</li>
+    <li><b>Læring, man kan se.</b> Flyt toget og tæl skridtene. Når du ser, hvordan det foregår, falder regnelogikken meget hurtigere på plads.</li>
+    <li><b>Fra enkelt til sværere.</b> Tal op til 10, derefter tiere (op til 100) og hundreder (op til 1000). Til dem, der går videre: negative tal og decimalbrøker, indført gennem simpel leg.</li>
+    <li><b>Belønninger.</b> Løs et par eksempler, og et nyt køretøj åbnes: en bil, en traktor, et skib, et fly, en flyvende tallerken, en gul ubåd, en luftballon. Hvert har sin egen lyd og efterlader røg eller bobler. Et rigtigt svar udløser konfetti.</li>
+    <li><b>Køretøjer låses op ét ad gangen.</b> Først efter 5 løste eksempler, så 3, så 1. Derefter er hvert køretøj åbent i 18 timer.</li>
+    <li><b>Baggrunde.</b> Tegnet som en børnetegning med blyant: himmel, hus, notesbog, rummet, hav, vinter og en blomstrende eng. Stryg for at skifte.</li>
+    <li><b>Lyd.</b> Blid baggrundsmusik, som ét tryk slår fra, og fem skridtlyde at vælge imellem.</li>
+    <li><b>Behageligt.</b> Et mørkt tema til læring når som helst på dagen. Virker på telefoner og tablets, i stående og liggende format.</li>
+  </ul>
+
+  <h2>Hvad den ikke har</h2>
+  <ul class="feat">
+    <li>Appen lærer addition og subtraktion. Der er ingen multiplikation eller division.</li>
+    <li>Der er reklamer fra Google AdMob. De anmodes som børnerettede, med rating ”G”, og personlige reklamer bruges ikke. Der er ingen betalte funktioner eller køb i appen.</li>
+    <li>Appen indsamler anonym teknisk statistik (Firebase Analytics): appåbninger, appversion, enhedsmodel. Den indsamler ikke navne, e-mail eller andre personoplysninger. Detaljer findes i <a href="/da/easycounting/privacy-policy.html">privatlivspolitikken</a>.</li>
+    <li>Den kræver Android 8.0 eller nyere.</li>
+  </ul>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Hent på Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/da/">Alle apps</a></li>
+    <li><a href="/da/apps/slowread/">Slowread</a></li>
+    <li><a href="/da/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/da/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/da/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/da/easycounting/privacy-policy.html">Privatliv</a></li>
+    <li><a href="/da/easycounting/terms-of-use.html">Vilkår</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="da" data-map='{"en":["/apps/easycounting/","English","View this page in English"],"da":["/da/apps/easycounting/","Dansk","Se denne side på dansk"]}'></script><!--/i18n:script-->
+</body>
+</html>

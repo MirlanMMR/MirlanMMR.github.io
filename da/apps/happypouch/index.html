@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Udgiftsapp til Android uden abonnement — Happy Pouch</title>
+<meta name="description" content="Happy Pouch: en privatøkonomiapp til Android. Statistik, budgetter pr. kategori, valutaomregner, flytning af dine data fra en anden app. Alle funktioner er gratis, intet abonnement, virker offline.">
+<link rel="canonical" href="https://mirlanmmr.github.io/da/apps/happypouch/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/happypouch/">
+<link rel="alternate" hreflang="da" href="https://mirlanmmr.github.io/da/apps/happypouch/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/happypouch/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Expense Tracker: Happy Pouch",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "En privatøkonomiapp til Android: indtægter og udgifter, budgetter pr. kategori, statistik, valutaomregner, flytning af data fra en anden app. Alle funktioner er gratis.",
+  "url": "https://mirlanmmr.github.io/da/apps/happypouch/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "image": "https://mirlanmmr.github.io/img/happypouch.png",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/da/"
+  },
+  "alternateName": [
+    "Happy Pouch"
+  ],
+  "inLanguage": "da"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/da/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="da">Dansk</summary><ul><li><a href="/apps/happypouch/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/da/apps/happypouch/" hreflang="da" lang="da" data-lang="da" aria-current="true">Dansk</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="/img/happypouch.png" width="64" height="64" alt="Happy Pouch-appikon">
+    <span>Happy Pouch · Android · gratis</span>
+  </div>
+
+  <h1>Pengeregistrering, du ikke betaler ekstra for</h1>
+
+  <h2>Sådan begyndte det hele</h2>
+  <p>I flere år brugte jeg selv en app til at registrere udgifter. Jeg siger ikke hvilken, og jeg vil heller ikke tale dårligt om den. Men den havde et minus, og ikke det eneste, men det mest åbenlyse: den var dyr. Jeg ved ikke, hvad udviklerne af den slags apps tænker, men jeg fik indtrykket af, at den var lavet til folk, der har penge. Altså folk, der har mange af dem.</p>
+  <p>Da jeg kan gøre det selv, besluttede jeg først at lave en app til mig selv. Og uden falsk beskedenhed ville jeg ikke være mig selv, hvis jeg ikke havde fundet på et par måder at gøre den endnu bedre på. Den er bedre ikke kun, fordi den er gratis.</p>
+  <p>Ud over en dejlig brugerflade har den en masse nyttige ting: en indbygget valutaomregner, statistik og sammenlignende analyse, betalingspåmindelser og meget mere. I mange lignende apps følger sådanne funktioner kun med et abonnement eller et engangskøb. Her er de tilgængelige for alle.</p>
+
+  <div class="short">
+    <p><b>Kort sagt.</b> En Android-app, hvor du registrerer dine indtægter og udgifter. Den har kategorier og budgetter, flere valutaer og punge, en omregner, statistik og betalingspåmindelser. Den virker uden internet og uden tilmelding. Dine data gemmes på din telefon. Sikkerhedskopier til dit eget Google Drev er valgfri og krypterede. Du kan flytte dine data fra en anden app med en fil. Alle funktioner er gratis, uden abonnementer eller køb. En lille bannerreklame vises nederst.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Hent på Google Play</a></p>
+  </div>
+
+  <h2>Hvad den indeholder</h2>
+  <ul class="feat">
+    <li><b>En post på et par sekunder.</b> Vælg en kategori med ét tryk. Ved faste udgifter husker appen dit sædvanlige beløb. Beløbsfeltet har en indbygget lommeregner: du kan skrive 120+45 eller 15 %, uden at forlade kortet.</li>
+    <li><b>Et kategorihjul.</b> Det viser hver kategoris andel for en dag, uge, måned, kvartal eller år. Stryg for at skifte mellem perioder; tryk på et kategoriikon for at se dets sum og andel.</li>
+    <li><b>Valutaer og punge.</b> Flere valutaer og punge, med overførsler imellem dem. Omregneren udregner beløbet i enhver valuta: køber- og sælgerkurserne indtaster du selv.</li>
+    <li><b>Statistik om dig.</b> Hvor pengene bliver af: nødvendigheder, hobbyer og sport, små glæder, det uventede. Forbrugstempo: denne måned sammenlignet med sidste. Hvad der stadig venter denne måned, med en prognose. En nedre grænse for saldoen, som appen advarer dig om, når du nærmer dig den.</li>
+    <li><b>Sammenligning og budgetter.</b> For hver kategori kan du se, hvad der er steget og faldet i forhold til den foregående periode. Du kan sætte et månedligt budget pr. kategori, og appen advarer dig ved 80 % og 100 % af grænsen.</li>
+    <li><b>Betalinger.</b> Lån, afdrag, husleje, forbrug: hvad der er betalt, hvad der er tilbage, og hvornår næste betaling forfalder. Faste indtægter som løn eller forskud spores også.</li>
+    <li><b>Dine egne kategorier.</b> Alle farver, enhver emoji som ikon, underkategorier og påmindelser. En slettet post eller underkategori venter i papirkurven i 90 dage og kan gendannes.</li>
+    <li><b>Privatliv.</b> Tilstanden ”Kun ikoner” er én kontakt, og ingen kan læse dine udgifter over skulderen. Lås op med PIN-kode, fingeraftryk eller ansigtsgenkendelse.</li>
+    <li><b>Flytning fra en anden app.</b> Find ”Eksportér” i din gamle app, gem filen og åbn den i Happy Pouch (”Overfør data / importér kontoudtog”). Filer af typen CSV, Excel (XLS og XLSX), QIF, OFX, QFX, QBO og SQLite virker. Før importen kan du se, hvilken kolonne der havner hvor, så du kan kontrollere det.</li>
+  </ul>
+
+  <h2>Hvor dine data findes</h2>
+  <p>Poster og beløb ligger på din telefon og går ingen steder, medmindre du selv slår sikkerhedskopier til. Sikkerhedskopier gemmes i mappen Documents/HappyPouch på telefonen og bliver, selv om du afinstallerer appen. Du kan valgfrit slå automatisk sikkerhedskopiering til dit eget Google Drev til: appen kan kun se de filer, den selv har oprettet. Hvis du logger ind med Google, krypteres kopierne med din kontos nøgle og kan ikke åbnes uden den. Sådan flytter dine data også til en ny telefon: en kopifil åbnes fra en filhåndtering eller fra Google Drev.</p>
+
+  <h2>Hvad den ikke har</h2>
+  <ul class="feat">
+    <li>Den forbinder ikke til banker. Du indtaster transaktioner selv eller indlæser dem fra en kontoudtogsfil.</li>
+    <li>Der er en lille bannerreklame (Google AdMob). Der er ingen abonnementer, betalte funktioner eller køb i appen.</li>
+    <li>Brugerfladen findes på engelsk og russisk.</li>
+    <li>Den kræver Android 8.0 eller nyere.</li>
+  </ul>
+  <p>Hvis noget er uklart, så se <a href="/happypouch/help/en/">hjælpen</a>.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Hent på Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/da/">Alle apps</a></li>
+    <li><a href="/da/apps/slowread/">Slowread</a></li>
+    <li><a href="/da/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/da/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/da/apps/easycounting/">Matematik for børn: 2+2</a></li>
+    <li><a href="/apps/happypouch/languages/">Happy Pouch på 26 sprog</a></li>
+    <li><a href="/da/happypouch/privacy-policy.html">Privatliv</a></li>
+    <li><a href="/da/happypouch/terms-of-use.html">Vilkår</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="da" data-map='{"en":["/apps/happypouch/","English","View this page in English"],"da":["/da/apps/happypouch/","Dansk","Se denne side på dansk"]}'></script><!--/i18n:script-->
+</body>
+</html>
