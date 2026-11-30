@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matematika pro děti od 4 do 7 let: počítání s vláčkem — Matematika pro děti: 2+2</title>
+<meta name="description" content="Aplikace pro Android, která učí děti od 4 do 7 let sčítat a odčítat na číselné ose: vláček kráčí po číslech a správné odpovědi odemykají nová vozidla a konfety. Bez registrace.">
+<link rel="canonical" href="https://mirlanmmr.github.io/cs/apps/easycounting/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/easycounting/">
+<link rel="alternate" hreflang="cs" href="https://mirlanmmr.github.io/cs/apps/easycounting/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/easycounting/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Math for Kids: 2+2",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "Aplikace pro Android, která učí děti od 4 do 7 let sčítat a odčítat na číselné ose: vláček kráčí po číslech a správné odpovědi odemykají nová vozidla.",
+  "url": "https://mirlanmmr.github.io/cs/apps/easycounting/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "image": "https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/cs/"
+  },
+  "audience": {
+    "@type": "PeopleAudience",
+    "suggestedMinAge": 4,
+    "suggestedMaxAge": 7
+  },
+  "inLanguage": "cs"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/cs/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="cs">Čeština</summary><ul><li><a href="/apps/easycounting/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/cs/apps/easycounting/" hreflang="cs" lang="cs" data-lang="cs" aria-current="true">Čeština</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480" width="64" height="64" alt="Ikona aplikace Matematika pro děti: 2+2">
+    <span>Matematika pro děti: 2+2 · Android · pro věk 4–7 let · zdarma</span>
+  </div>
+
+  <h1>Matematika pro děti: počítání s vláčkem</h1>
+
+  <h2>Jak to všechno začalo</h2>
+  <p>Začalo to jednoduchým pozorováním. Děti se učí od nuly a nejdřív všechny počítají na prstech. Chtěl jsem jim dát něco, co mohou vidět. Například číselnou osu: čísla stojí v řadě a každá operace jsou kroky po ní.</p>
+  <p>Jak to funguje? Je tu pravítko od 0 do 10. Postavíme jezdec na 2. Abychom přidali další 2, uděláme s dítětem dva kroky a jezdec se dostane na 4. Není téměř co vysvětlovat, protože všechno je vidět.</p>
+  <p>Myslím, že je to pro dítě skok: od prstů rovnou k logice počítání. Jsem o tom přesvědčen, i když je to můj názor, ne vědecká studie.</p>
+  <p>Vymyslet takový trenažér je snadné, ale postavit ho je mnohem těžší. Byla to moje první aplikace a první kroky ve vibe codingu začaly právě s ní: dělal jsem ji společně s AI.</p>
+  <p>Časem jsme přidali spoustu věcí. Kromě čísel do 10 jsou tu nyní desítky a stovky (do 1000), záporná čísla a desetinná čísla. A pravítko jsme proměnili v železnici. Proto je na obálce vláček a po číslech teď kráčí vláček, ne jezdec. Přidali jsme různá pozadí a hudbu, aby děti zůstaly zaujaté. A za správně vyřešené příklady je odměna: odemkne se nové vozidlo a sype se konfetový déšť.</p>
+  <p>Chtěl jsem také, aby aplikace působila jako deník, ne jako učebnice. Proto má uvítací obrazovku, kde si dítě vybere přezdívku a budoucí povolání. Od té chvíle je to jeho osobní aplikace pod jeho jménem.</p>
+  <p>Budeme rádi, když se s pomocí naší aplikace naučí počítat byť jediné dítě!</p>
+
+  <div class="short">
+    <p><b>Stručně.</b> Aplikace pro Android, která učí děti od 4 do 7 let sčítat a odčítat. Vláček kráčí po číselné ose, zatímco dítě počítá kroky. Můžete začít s čísly do 10 a přejít na desítky a stovky (do 1000), pak vyzkoušet záporná čísla a desetinná čísla. Vyřešené příklady odemykají nová vozidla. Není tu registrace ani nákupy v aplikaci. Aplikace je zdarma, ale obsahuje reklamy, které se vyžadují jako určené dětem. Rozhraní je ve 42 jazycích a řídí se jazykem telefonu.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Stáhnout z Google Play</a></p>
+  </div>
+
+  <h2>Co v ní je</h2>
+  <ul class="feat">
+    <li><b>Osobní aplikace.</b> Na uvítací obrazovce si dítě vybere přezdívku a budoucí povolání. To vše se ukládá jen v zařízení.</li>
+    <li><b>Učení, které vidíte.</b> Posouvejte vláček a počítejte kroky. Když vidíte, jak to funguje, logika aritmetiky zapadne mnohem rychleji.</li>
+    <li><b>Od jednoduchého ke složitějšímu.</b> Čísla do 10, pak desítky (do 100) a stovky (do 1000). Pro ty, kdo jdou dál: záporná čísla a desetinná čísla, uvedená jednoduchou hrou.</li>
+    <li><b>Odměny.</b> Vyřešte pár příkladů a otevře se nové vozidlo: auto, traktor, loď, letadlo, létající talíř, žlutá ponorka, horkovzdušný balon. Každé má svůj zvuk a za sebou zanechává kouř nebo bubliny. Správná odpověď spustí konfety.</li>
+    <li><b>Vozidla se odemykají jedno po druhém.</b> Nejdřív po 5 vyřešených příkladech, pak po 3, pak po 1. Poté je každé vozidlo otevřené 18 hodin.</li>
+    <li><b>Pozadí.</b> Nakreslená jako dětský obrázek tužkou: obloha, dům, sešit, vesmír, moře, zima a rozkvetlá louka. Přejetím je měníte.</li>
+    <li><b>Zvuk.</b> Jemná hudba na pozadí, kterou vypne jedno klepnutí, a pět zvuků kroků k výběru.</li>
+    <li><b>Pohodlné.</b> Tmavý motiv pro učení v kteroukoli denní dobu. Funguje na telefonech a tabletech, na výšku i na šířku.</li>
+  </ul>
+
+  <h2>Co v ní není</h2>
+  <ul class="feat">
+    <li>Aplikace učí sčítání a odčítání. Násobení a dělení v ní není.</li>
+    <li>Jsou tu reklamy od Google AdMob. Vyžadují se jako určené dětem, s hodnocením „G“, a personalizované reklamy se nepoužívají. Žádné placené funkce ani nákupy v aplikaci neexistují.</li>
+    <li>Aplikace sbírá anonymní technické statistiky (Firebase Analytics): otevření aplikace, verzi aplikace, model zařízení. Nesbírá jména, e-maily ani jiné osobní údaje. Podrobnosti jsou v <a href="/cs/easycounting/privacy-policy.html">zásadách ochrany soukromí</a>.</li>
+    <li>Potřebuje Android 8.0 nebo novější.</li>
+  </ul>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Stáhnout z Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/cs/">Všechny aplikace</a></li>
+    <li><a href="/cs/apps/slowread/">Slowread</a></li>
+    <li><a href="/cs/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/cs/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/cs/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/cs/easycounting/privacy-policy.html">Soukromí</a></li>
+    <li><a href="/cs/easycounting/terms-of-use.html">Podmínky</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="cs" data-map='{"en":["/apps/easycounting/","English","View this page in English"],"cs":["/cs/apps/easycounting/","Čeština","Zobrazit tuto stránku v češtině"]}'></script><!--/i18n:script-->
+</body>
+</html>

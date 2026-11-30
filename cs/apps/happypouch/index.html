@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sledování výdajů pro Android bez předplatného — Happy Pouch</title>
+<meta name="description" content="Happy Pouch: aplikace pro osobní finance pro Android. Statistiky, rozpočty podle kategorií, převodník měn, přenos dat z jiné aplikace. Všechny funkce zdarma, bez předplatného, funguje offline.">
+<link rel="canonical" href="https://mirlanmmr.github.io/cs/apps/happypouch/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/happypouch/">
+<link rel="alternate" hreflang="cs" href="https://mirlanmmr.github.io/cs/apps/happypouch/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/happypouch/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Expense Tracker: Happy Pouch",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "Aplikace pro osobní finance pro Android: příjmy a výdaje, rozpočty podle kategorií, statistiky, převodník měn, přenos dat z jiné aplikace. Všechny funkce zdarma.",
+  "url": "https://mirlanmmr.github.io/cs/apps/happypouch/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "image": "https://mirlanmmr.github.io/img/happypouch.png",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/cs/"
+  },
+  "alternateName": [
+    "Happy Pouch"
+  ],
+  "inLanguage": "cs"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/cs/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="cs">Čeština</summary><ul><li><a href="/apps/happypouch/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/cs/apps/happypouch/" hreflang="cs" lang="cs" data-lang="cs" aria-current="true">Čeština</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="/img/happypouch.png" width="64" height="64" alt="Ikona aplikace Happy Pouch">
+    <span>Happy Pouch · Android · zdarma</span>
+  </div>
+
+  <h1>Sledování peněz, za které nic nepřiplácíte</h1>
+
+  <h2>Jak to všechno začalo</h2>
+  <p>Několik let jsem sám používal aplikaci na sledování výdajů. Neřeknu jakou a ani o ní nebudu mluvit špatně. Měla ale jedno mínus, a ne jediné, ale nejviditelnější: byla drahá. Nevím, co si autoři takových aplikací myslí, ale měl jsem pocit, že je dělaná pro lidi, kteří mají peníze. Tedy pro ty, kdo jich mají hodně.</p>
+  <p>Protože to umím sám, rozhodl jsem se nejdřív udělat aplikaci pro sebe. A bez falešné skromnosti, nebyl bych sám sebou, kdybych nevymyslel pár způsobů, jak ji ještě vylepšit. Je lepší nejen proto, že je zdarma.</p>
+  <p>Kromě příjemného rozhraní má spoustu užitečných věcí: vestavěný převodník měn, statistiky a srovnávací analýzu, připomínky plateb a mnohem víc. V mnoha podobných aplikacích takové funkce přicházejí jen s předplatným nebo jednorázovým nákupem. Tady jsou k dispozici všem.</p>
+
+  <div class="short">
+    <p><b>Stručně.</b> Aplikace pro Android, do které zapisujete své příjmy a výdaje. Má kategorie a rozpočty, více měn a peněženek, převodník, statistiky a připomínky plateb. Funguje bez internetu a bez registrace. Vaše data jsou uložena v telefonu. Zálohy na váš vlastní Disk Google jsou volitelné a šifrované. Data z jiné aplikace můžete přenést souborem. Všechny funkce jsou zdarma, bez předplatného a nákupů. Dole se zobrazuje jeden malý reklamní banner.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Stáhnout z Google Play</a></p>
+  </div>
+
+  <h2>Co v ní je</h2>
+  <ul class="feat">
+    <li><b>Záznam za pár vteřin.</b> Vyberte kategorii jedním klepnutím. U pravidelných výdajů si aplikace pamatuje vaši obvyklou částku. Pole částky má vestavěnou kalkulačku: můžete napsat 120+45 nebo 15 %, aniž byste opustili kartu.</li>
+    <li><b>Kolo kategorií.</b> Ukazuje podíl každé kategorie za den, týden, měsíc, čtvrtletí nebo rok. Přejetím se pohybujete mezi obdobími; klepnutím na ikonu kategorie uvidíte její částku a podíl.</li>
+    <li><b>Měny a peněženky.</b> Více měn a peněženek s převody mezi nimi. Převodník vypočítá částku v libovolné měně: nákupní a prodejní kurzy zadáváte sami.</li>
+    <li><b>Statistiky o vás.</b> Kam peníze odcházejí: nezbytnosti, koníčky a sport, malé radosti, nečekané. Tempo výdajů: tento měsíc oproti minulému. Co ještě tento měsíc čeká, s předpovědí. Spodní hranice zůstatku, před jejímž přiblížením vás aplikace varuje.</li>
+    <li><b>Srovnání a rozpočty.</b> U každé kategorie vidíte, co vzrostlo a co kleslo oproti předchozímu období. Pro každou kategorii můžete nastavit měsíční rozpočet a aplikace vás varuje při 80 % a 100 % limitu.</li>
+    <li><b>Platby.</b> Úvěry, splátky, nájem, energie: co je zaplaceno, co zbývá a kdy je další platba. Sledují se i pravidelné příjmy, například mzda nebo záloha.</li>
+    <li><b>Vlastní kategorie.</b> Libovolné barvy, libovolné emoji jako ikona, podkategorie a připomínky. Smazaný záznam nebo podkategorie čeká 90 dní v koši a lze ho obnovit.</li>
+    <li><b>Soukromí.</b> Režim „Jen ikony“ je jeden přepínač a nikdo vám nepřečte výdaje přes rameno. Odemykání PINem, otiskem prstu nebo obličejem.</li>
+    <li><b>Přechod z jiné aplikace.</b> Najděte ve staré aplikaci „Export“, uložte soubor a otevřete ho v Happy Pouch („Přenos dat / import výpisu“). Fungují soubory CSV, Excel (XLS a XLSX), QIF, OFX, QFX, QBO a SQLite. Před importem vidíte, který sloupec kam patří, takže to můžete zkontrolovat.</li>
+  </ul>
+
+  <h2>Kde jsou vaše data</h2>
+  <p>Záznamy a částky zůstávají ve vašem telefonu a nikam nejdou, dokud sami nezapnete zálohy. Zálohy se ukládají do složky Documents/HappyPouch v telefonu a zůstávají i po odinstalování aplikace. Volitelně můžete zapnout automatické zálohování na váš vlastní Disk Google: aplikace vidí jen soubory, které sama vytvořila. Pokud se přihlásíte přes Google, zálohy se šifrují klíčem vašeho účtu a bez něj se neotevřou. Tak se data přenesou i do nového telefonu: soubor zálohy se otevře ze správce souborů nebo z Disku Google.</p>
+
+  <h2>Co v ní není</h2>
+  <ul class="feat">
+    <li>Nepřipojuje se k bankám. Transakce zadáváte sami nebo je načtete ze souboru výpisu.</li>
+    <li>Zobrazuje se jeden malý reklamní banner (Google AdMob). Žádné předplatné, placené funkce ani nákupy v aplikaci neexistují.</li>
+    <li>Rozhraní je v angličtině a ruštině.</li>
+    <li>Potřebuje Android 8.0 nebo novější.</li>
+  </ul>
+  <p>Pokud je něco nejasné, podívejte se do <a href="/happypouch/help/en/">nápovědy</a>.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Stáhnout z Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/cs/">Všechny aplikace</a></li>
+    <li><a href="/cs/apps/slowread/">Slowread</a></li>
+    <li><a href="/cs/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/cs/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/cs/apps/easycounting/">Matematika pro děti: 2+2</a></li>
+    <li><a href="/apps/happypouch/languages/">Happy Pouch ve 26 jazycích</a></li>
+    <li><a href="/cs/happypouch/privacy-policy.html">Soukromí</a></li>
+    <li><a href="/cs/happypouch/terms-of-use.html">Podmínky</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="cs" data-map='{"en":["/apps/happypouch/","English","View this page in English"],"cs":["/cs/apps/happypouch/","Čeština","Zobrazit tuto stránku v češtině"]}'></script><!--/i18n:script-->
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Čtečka e-knih pro Android: gesta místo nastavení — Slowread</title>
+<meta name="description" content="Slowread: čtečka pro Android, kterou nastavíte přímo na stránce knihy, bez nabídek. EPUB, FB2, MOBI, PDF, DjVu. Klasika zdarma na poličkách a galerie mistrovských děl malířství s příběhy.">
+<link rel="canonical" href="https://mirlanmmr.github.io/cs/apps/slowread/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/slowread/">
+<link rel="alternate" hreflang="cs" href="https://mirlanmmr.github.io/cs/apps/slowread/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/slowread/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Slowread",
+  "applicationCategory": "ReferenceApplication",
+  "operatingSystem": "Android 7.0+",
+  "description": "Čtečka e-knih pro Android, kde se písmo, velikost a barva mění gesty přímo na stránce. Otevře EPUB, FB2, MOBI, DOCX, PDF, DjVu, TXT. Bezplatné knihy z public domain a galerie mistrovských děl malířství s příběhy.",
+  "url": "https://mirlanmmr.github.io/cs/apps/slowread/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread",
+  "image": "https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/cs/"
+  },
+  "alternateName": [
+    "Slowread: Ebook Reader"
+  ],
+  "inLanguage": "cs"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/cs/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="cs">Čeština</summary><ul><li><a href="/apps/slowread/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/cs/apps/slowread/" hreflang="cs" lang="cs" data-lang="cs" aria-current="true">Čeština</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480" width="64" height="64" alt="Ikona aplikace Slowread">
+    <span>Slowread · čtečka e-knih · Android · zdarma</span>
+  </div>
+
+  <h1>Čtečka, kterou nastavíte přímo na stránce knihy</h1>
+
+  <h2>Jak to všechno začalo</h2>
+  <p>Rád čtu, i když na to nemám vždycky čas. A nikdy jsem nebyl proti čtecím gadgetům. Dřív jsem si e-knihy sestavoval na počítači, nahrával je do čtečky a pouštěl na tlačítkovém Nokiu. Když přišly moderní smartphony, stáhl jsem si a předplatil rovnou několik čtecích aplikací.</p>
+  <p>Co se mi na nich nelíbilo? Měly spoustu nastavení a mnohému jsem nerozuměl. Lezl jsem do nastavení, něco změnil, odešel se podívat, co z toho vzniklo, a zase se vrátil. Teď, když umím vytvořit libovolnou aplikaci, jaká se mi líbí, jsem se k tomu konečně dostal.</p>
+  <p>První, na co jsem se zaměřil, bylo udělat čtečku co nejjednodušší na nastavení. Abyste něco změnili, nemusíte do nastavení. Změníte to přímo na obrazovce otevřené knihy a hned vidíte výsledek. Potřebujete jiné písmo? Přejeďte po obrazovce do strany a písmo se změní před očima. Potřebujete větší text? Roztáhněte dva prsty a zvětšíte ho, stažení prstů na opačnou stranu ho zmenší. Klepnutí na horní zónu přepíná vaše oblíbené motivy, tedy barvu pozadí a barvu textu.</p>
+  <p>Ale to byl jen začátek. Zapálil jsem se a postaral se o to, aby při prvním otevření čtečky už na poličce stály knihy, a to zdarma, a ne prázdná čtečka nebo čtečka s knihkupectvím. Vítá vás uvítací obrazovka s citáty velkých spisovatelů a mistrovskými díly světové literatury, prózou a poezií z public domain.</p>
+  <p>Říkal jsem, že čtu z tlačítkového telefonu i z počítače. Knihu, kterou jsem chtěl, jsem na internetu nenašel vždycky. Některé vzácné knihy existují jen jako PDF a často jde o skeny. Vždycky jsem chtěl číst PDF jako obyčejnou e-knihu, a ne zápasit s listem A4 na malé obrazovce. Podařilo se, stejně jako spousta dalšího. O všem psát nebudu.</p>
+  <p>Přidám už jen jedno. Jako děti jsme sbírali poštovní známky a sovětské pohlednice a rádi jsme si je prohlíželi. Já například studoval každou známku, pohlednici nebo fotografii do detailu. Dokonce i vzory koberce na zdi. Je to v nás zabudované a proto se nikdy nepustíme smartphonů. Mladé generaci to nevyčítám: je to zázrak techniky. Každopádně mě napadlo zopakovat něco jako album známek, kde byly často miniatury slavných obrazů. Proto má Slowread knihovnu a galerii s mistrovskými díly z public domain, shromážděnými podle uměleckých škol.</p>
+  <p><b>Proč Slowread a proč „Čtěte nespěchejte“?</b> Protože beletrii je třeba si vychutnat, ne ji hltat za běhu. Nejsme z těch, kdo uživatele pořád popohánějí: aplikace nemá počítadla rychlosti čtení a žádný tlak. Čtěte vlastním tempem.</p>
+
+  <div class="short">
+    <p><b>Stručně.</b> Slowread je čtečka e-knih pro Android. Písmo, velikost a barva se mění gesty přímo na stránce knihy, bez vstupu do nastavení. Otevře EPUB, FB2, MOBI, DOCX, PDF, DjVu a TXT. Na poličkách už jsou zdarma knihy z public domain, k dispozici je vyhledávání v Project Gutenberg, citát dne a galerie mistrovských děl malířství s příběhy o obrazech. Aplikace je zdarma, s reklamami dole. Registrace není potřeba.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Stáhnout z Google Play</a></p>
+  </div>
+
+  <h2>Co v ní je</h2>
+  <p><b>Pohodlné čtení.</b></p>
+  <ul class="feat">
+    <li>Přejetím do strany změníte písmo. Stažením nebo roztažením prstů změníte velikost textu. Klepnutí na horní zónu přepíná vaše oblíbené motivy, tedy barvu pozadí a textu. Dotkněte se středu a táhněte, abyste získali vlastní barvu, a nejen hotové předvolby.</li>
+    <li>Zámek nahoře uzamkne vzhled, aby nechtěný dotek nic nezměnil.</li>
+    <li>Klepnutím na okraj odstavce přidáte záložku. Záložky a poznámky k odstavci jsou shromážděny na jednom panelu.</li>
+    <li>Můžete použít vlastní písmo: vyberte si ho na Google Fonts, stáhněte ho, otevřete soubor ve Slowread a vaše kniha bude sázena tímto písmem.</li>
+    <li>Překlep v knize? Dlouze stiskněte u odstavce a opravte text. Vaše úprava zůstane nad knihou a původní soubor nezměníte. Opravenou kopii můžete uložit jako EPUB nebo FB2.</li>
+  </ul>
+  <p><b>Knihy.</b></p>
+  <ul class="feat">
+    <li>Na poličkách už stojí uznávaná mistrovská díla světové literatury z public domain, próza a poezie. Na anglické poličce najdete The Odyssey, Treasure Island, The Time Machine, The War of the Worlds, Shakespeare's Sonnets a Leaves of Grass. Klepněte na knihu a je ve vaší knihovně.</li>
+    <li>Pod poličkami můžete vyhledávat v celém Project Gutenberg v angličtině, přes 33 000 děl. Karta vám o knize poví ještě před stažením.</li>
+    <li>Vlastní knihy přidáváte sami: aplikace otevře EPUB, FB2, MOBI, DOCX, PDF, DjVu (skeny s textovou vrstvou), TXT, MD a jejich archivy ZIP. Kniha ze stažených souborů, z messengeru nebo z prohlížeče skončí rovnou ve vaší knihovně.</li>
+    <li>Knihovna ukazuje skutečné názvy, autory a obálky převzaté ze souboru, ne seznam názvů souborů. Obsah se bere ze struktury samotné knihy.</li>
+    <li>Jaký formát stáhnout: EPUB (doporučeno) nebo FB2. Obsahují živý text, který se přizpůsobí vašemu písmu, velikosti a barvě, a obsah, obálka, obrázky a poznámky pod čarou fungují tak, jak mají.</li>
+    <li>Citát dne: každý den nová myšlenka velkého spisovatele, doslova z vydání, s uvedením autora a překladatele.</li>
+  </ul>
+  <p><b>Galerie mistrovských děl.</b> Od starověkého egyptského malířství a krajin dynastie Sung přes renesanci a nizozemský zlatý věk až po Rembrandta, Hokusaie, Van Gogha a Roericha. Díla jsou shromážděna podle epoch a uměleckých škol. U každého je příběh: kam se dívat, ze kterého světa pochází a proč je důležité. Obraz můžete otevřít na celou obrazovku a přiblížit tah štětce, gesto nebo sotva viditelný znak. Obrázky galerie se načítají z internetu.</p>
+
+  <h2>Co v ní není</h2>
+  <ul class="feat">
+    <li>Je to čtečka, ne obchod. Novinky a bestsellery si přidáváte sami a aplikace žádné knihy neprodává. Bezplatné poličky tvoří knihy z public domain.</li>
+    <li>Není to sledovač přečtených knih ani počítadlo rychlosti čtení. Jiná aplikace má stejný název, proto v Google Play hledejte „Slowread“ a zkontrolujte ikonu a popis.</li>
+    <li>PDF a skeny se nečtou tak plynule jako EPUB a FB2. U skenovaných knih hodně záleží na kvalitě rozpoznání textu a ta může obsahovat chyby.</li>
+    <li>Jsou tu reklamy od Google AdMob. Žádné placené funkce ani nákupy v aplikaci neexistují.</li>
+    <li>Potřebuje Android 7.0 nebo novější.</li>
+  </ul>
+
+  <h2>A co vaše data</h2>
+  <p>Vaše knihy zůstávají v telefonu a nikam se neodesílají. Pozici čtení a záložky lze ukládat do skryté složky aplikace na vašem vlastním Disku Google, ale jen pokud to sami zapnete. Podrobnosti jsou v <a href="/slowread-legal/">zásadách ochrany soukromí</a>. Po přidání knih funguje čtení offline.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Stáhnout z Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/cs/">Všechny aplikace</a></li>
+    <li><a href="/cs/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/cs/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/cs/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/cs/apps/easycounting/">Matematika pro děti: 2+2</a></li>
+    <li><a href="/slowread-legal/">Soukromí</a></li>
+    <li><a href="/cs/slowread/terms-of-use.html">Podmínky</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="cs" data-map='{"en":["/apps/slowread/","English","View this page in English"],"cs":["/cs/apps/slowread/","Čeština","Zobrazit tuto stránku v češtině"]}'></script><!--/i18n:script-->
+</body>
+</html>

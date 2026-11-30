@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aktuální zprávy v oznamovací liště a widgetu pro Android — Ticker 24/7</title>
+<meta name="description" content="Ticker 24/7: agregátor zpráv pro Android. Naléhavé a důležité zprávy chodí do oznamovací lišty a do jednořádkového widgetu. Místní zprávy, zprávy ve vašem jazyce a světové, živé vysílání, rádio, přehled tisku. Bez registrace.">
+<link rel="canonical" href="https://mirlanmmr.github.io/cs/apps/ticker247/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/ticker247/">
+<link rel="alternate" hreflang="cs" href="https://mirlanmmr.github.io/cs/apps/ticker247/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/ticker247/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Ticker 24/7",
+  "applicationCategory": "NewsApplication",
+  "operatingSystem": "Android 7.0+",
+  "description": "Agregátor zpráv pro Android: naléhavé a důležité zprávy v oznamovací liště a v jednořádkovém widgetu, místní zprávy, zprávy ve vašem jazyce a světové, živé vysílání, rádio, přehled tisku.",
+  "url": "https://mirlanmmr.github.io/cs/apps/ticker247/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247",
+  "image": "https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/cs/"
+  },
+  "inLanguage": "cs"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/cs/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="cs">Čeština</summary><ul><li><a href="/apps/ticker247/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/cs/apps/ticker247/" hreflang="cs" lang="cs" data-lang="cs" aria-current="true">Čeština</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480" width="64" height="64" alt="Ikona aplikace Ticker 24/7">
+    <span>Ticker 24/7 · Android · zdarma</span>
+  </div>
+
+  <h1>Aktuální zprávy za pochodu: v liště, ve widgetu a ve zpravodajském kanálu</h1>
+
+  <p class="lead">Jeden pohled na vyskakovací oznámení za volantem a jste v obraze.</p>
+
+  <h2>Jak to všechno začalo</h2>
+  <p>Dřív jsem pracoval v televizi, v redakci zpravodajství. Ale o to nejde. Chtěl jsem aplikaci, která vám dá naléhavé a důležité zprávy za pochodu. Představoval jsem si běžící zpravodajský pruh přímo přes obrazovku smartphonu.</p>
+  <p>Ukázalo se, že to nejde. Pravidla Androidu a Google Play jen velmi neradi dovolují aplikaci kreslit přes jiné aplikace a mají k tomu důvody: takový pruh by rušil, překážel by všemu ostatnímu a vybíjel baterii.</p>
+  <p>Ale jakmile jsem se pustil do oznámení v liště, nemohl jsem přestat. Na aplikaci jsem pracoval téměř půl roku. Je to moje druhá aplikace po počítací aplikaci pro děti a vyrostla v plnohodnotný agregátor zpráv ve stejném formátu jako Bloomberg nebo Google News.</p>
+  <p>Má oznámení v liště, widget „Zprávy v jednom řádku“ a samotnou aplikaci: naléhavé a důležité zprávy v karuselu, dále živé vysílání a rozhlasové stanice, přehledy tisku k aktuálním tématům, zprávy důležité pro každodenní život (výpadek proudu, nehoda a podobně), zajímavé příběhy a počasí. A hlavně: pokrýváme celý svět.</p>
+
+  <div class="short">
+    <p><b>Stručně.</b> Ticker 24/7 je agregátor zpráv pro Android. Naléhavé a důležité zprávy chodí do oznamovací lišty a do widgetu &bdquo;Zprávy v jednom řádku&ldquo;. Uvnitř aplikace jsou zprávy rozdělené do tří úrovní: místní, ve vašem jazyce a světové. K dispozici jsou také živé zpravodajské televizní kanály, rádio, přehled tisku, počasí a směnné kurzy. Registrace není potřeba. Aplikace je zdarma, s reklamami. Jazyky: ruština, angličtina, španělština, portugalština a francouzština.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Stáhnout z Google Play</a></p>
+  </div>
+
+  <h2>Co v ní je</h2>
+  <ul class="feat">
+    <li><b>Zpravodajský pruh v liště.</b> Naléhavé a důležité zprávy chodí jako oznámení a aplikaci nemusíte otevírat.</li>
+    <li><b>Widget &bdquo;Zprávy v jednom řádku&ldquo;.</b> Jedna zpráva, jedna věta na domovské obrazovce, příběhy se střídají. Klepněte a otevře se celá karta.</li>
+    <li><b>Tři úrovně zpráv.</b> Místní: co se děje ve vaší zemi. Váš jazyk: zprávy ze zemí, kde se jím také mluví. Svět: co je důležité všude. Sekce zůstávají oddělené, takže si sami vybíráte, co chcete právě číst.</li>
+    <li><b>Naléhavé a důležité v karuselu.</b> Největší příběhy jsou nahoře, ostatní pod nimi. Kanál se aktualizuje každou hodinu, nonstop.</li>
+    <li><b>Zprávy důležité pro život.</b> Výpadky proudu, nehody a všechno, co se dotýká vašeho každodenního života.</li>
+    <li><b>Živé vysílání a rádio.</b> Zpravodajské kanály hrají přímo v aplikaci, bez cesty na YouTube: spusťte jeden a dál procházejte zprávy, aniž byste ho zavírali. Každý jazyk má své kanály. K dispozici jsou také zpravodajské rozhlasové stanice z vaší země a ve vašem jazyce.</li>
+    <li><b>Přehled tisku.</b> Jedna událost očima několika redakcí: kdo ji nahlásil první, kdo přidal detail, kde se zprávy liší. Každý odstavec nese název média a od sebe nepřidáváme ani slovo.</li>
+    <li><b>Zajímavé příběhy a počasí.</b> Zajímavé příběhy jsou odděleny od naléhavých a k dispozici je počasí pro město, které si vyberete.</li>
+    <li><b>Celý příběh v aplikaci.</b> Přečtěte si celý článek, aniž byste museli přeskakovat na web vydavatele.</li>
+    <li><b>Záložky, kurzy měn a kryptoměn, tmavý motiv.</b> Uložte si příběh a vraťte se k němu později.</li>
+  </ul>
+
+  <h2>Bez šumu</h2>
+  <p>Zprávy se vybírají podle jednoho pravidla: stojí za nimi skutečná událost? Převyprávění cizích názorů, reklamy převlečené za články a horoskopy do kanálu nepatří. Čteme každou zprávu. Všimli jste si něčeho špatně? Napište nám a opravíme to.</p>
+
+  <h2>Co v ní není</h2>
+  <ul class="feat">
+    <li>Aplikace potřebuje připojení k internetu: bez něj se zprávy neaktualizují.</li>
+    <li>Jsou tu reklamy od Google AdMob. Žádné placené funkce ani předplatné neexistují.</li>
+    <li>Ukazujeme zprávy, ne oficiální hlášení záchranných služeb. Pokud jste v ohrožení, řiďte se jimi, ne naším oznámením.</li>
+    <li>Rozhraní je v pěti jazycích: ruština, angličtina, španělština, portugalština a francouzština.</li>
+    <li>Potřebuje Android 7.0 nebo novější.</li>
+  </ul>
+  <p>Co aplikace ukládá a kam odesílá data, je popsáno v <a href="/cs/ticker247/privacy-policy.html">zásadách ochrany soukromí</a>.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Stáhnout z Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/cs/">Všechny aplikace</a></li>
+    <li><a href="/cs/apps/slowread/">Slowread</a></li>
+    <li><a href="/cs/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/cs/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/cs/apps/easycounting/">Matematika pro děti: 2+2</a></li>
+    <li><a href="/cs/ticker247/privacy-policy.html">Soukromí</a></li>
+    <li><a href="/cs/ticker247/terms-of-use.html">Podmínky</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="cs" data-map='{"en":["/apps/ticker247/","English","View this page in English"],"cs":["/cs/apps/ticker247/","Čeština","Zobrazit tuto stránku v češtině"]}'></script><!--/i18n:script-->
+</body>
+</html>
