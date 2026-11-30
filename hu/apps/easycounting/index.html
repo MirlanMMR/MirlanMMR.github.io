@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matek 4–7 éves gyerekeknek: számolás vonatocskával — Matek gyerekeknek: 2+2</title>
+<meta name="description" content="Android-alkalmazás, amely 4–7 éves gyerekeket tanít összeadni és kivonni a számegyenesen: egy kis vonat lépeget a számokon, a helyes válaszok új járműveket és konfettit nyitnak meg. Regisztráció nélkül.">
+<link rel="canonical" href="https://mirlanmmr.github.io/hu/apps/easycounting/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/easycounting/">
+<link rel="alternate" hreflang="hu" href="https://mirlanmmr.github.io/hu/apps/easycounting/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/easycounting/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Math for Kids: 2+2",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "Android-alkalmazás, amely 4–7 éves gyerekeket tanít összeadni és kivonni a számegyenesen: egy kis vonat lépeget a számokon, a helyes válaszok új járműveket nyitnak meg.",
+  "url": "https://mirlanmmr.github.io/hu/apps/easycounting/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mmr.easycounting",
+  "image": "https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/hu/"
+  },
+  "audience": {
+    "@type": "PeopleAudience",
+    "suggestedMinAge": 4,
+    "suggestedMaxAge": 7
+  },
+  "inLanguage": "hu"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/hu/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="hu">Magyar</summary><ul><li><a href="/apps/easycounting/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/hu/apps/easycounting/" hreflang="hu" lang="hu" data-lang="hu" aria-current="true">Magyar</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/HDvUi-BO7wGXb1dRadhL9Gh2dWXrCzG3LpbcoKoHYELccJp7s-rs52dwgsFl3TqJkt9EJ9szUyj9e4Hkb_fL4g=w240-h480" width="64" height="64" alt="Matek gyerekeknek: 2+2 alkalmazásikon">
+    <span>Matek gyerekeknek: 2+2 · Android · 4–7 éveseknek · ingyenes</span>
+  </div>
+
+  <h1>Matek gyerekeknek: számolás vonatocskával</h1>
+
+  <h2>Hogyan kezdődött az egész</h2>
+  <p>Egy egyszerű megfigyeléssel kezdődött. A gyerekek a nulláról tanulnak, és eleinte mind az ujjain számol. Olyat akartam nekik adni, amit látnak. Például egy számegyenest: a számok sorban állnak, és minden művelet lépés rajta.</p>
+  <p>Hogyan működik? Van egy vonalzó 0-tól 10-ig. A csúszkát a 2-re tesszük. Hogy még 2-t hozzáadjunk, a gyerekkel együtt megteszünk két lépést, és a csúszka a 4-re érkezik. Szinte nincs mit magyarázni, mert minden látható.</p>
+  <p>Szerintem ez ugrás a gyereknek: az ujjaktól egyenesen a számolás logikájáig. Meg vagyok győződve róla, bár ez az én véleményem, nem tudományos kutatás.</p>
+  <p>Kitalálni egy ilyen gyakorlót könnyű, de megépíteni sokkal nehezebb. Ez volt az első alkalmazásom, és vele kezdődtek az első lépéseim a vibe codingban: MI-vel együtt készítettem.</p>
+  <p>Idővel sok mindent hozzáadtunk. A 10-ig terjedő számokon kívül most már vannak tízesek és százasok (1000-ig), negatív számok és tizedes törtek. A vonalzót pedig vasúttá alakítottuk. Ezért van a borítón egy kis vonat, és most már a vonat lépeget a számokon, nem a csúszka. Különböző hátteret és zenét adtunk hozzá, hogy a gyerekek érdeklődése megmaradjon. A helyesen megoldott példákért jutalom jár: új jármű nyílik meg, és konfettieső hull.</p>
+  <p>Azt is akartam, hogy az alkalmazás naplóhoz hasonlítson, ne tankönyvhöz. Ezért van üdvözlőképernyője, ahol a gyerek becenevet és jövőbeli foglalkozást választ. Attól kezdve ez az ő személyes alkalmazása, az ő saját nevén.</p>
+  <p>Örülni fogunk, ha akár egyetlen gyerek is megtanul számolni az alkalmazásunk segítségével!</p>
+
+  <div class="short">
+    <p><b>Röviden.</b> Android-alkalmazás, amely 4–7 éves gyerekeket tanít összeadni és kivonni. Egy kis vonat lépeget a számegyenesen, miközben a gyerek számolja a lépéseket. Kezdhetsz a 10-ig terjedő számokkal, majd továbbléphetsz tízesekre és százasokra (1000-ig), aztán kipróbálhatod a negatív számokat és a tizedes törteket. A megoldott példák új járműveket nyitnak meg. Nincs regisztráció és nincsenek alkalmazáson belüli vásárlások. Az alkalmazás ingyenes, de hirdetéseket tartalmaz, amelyeket gyerekeknek szóló tartalomként kérnek le. A felület 42 nyelven érhető el, és a telefon nyelvét követi.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Letöltés a Google Playről</a></p>
+  </div>
+
+  <h2>Mit tud</h2>
+  <ul class="feat">
+    <li><b>Személyes alkalmazás.</b> Az üdvözlőképernyőn a gyerek becenevet és jövőbeli foglalkozást választ. Mindez csak az eszközön tárolódik.</li>
+    <li><b>Tanulás, amit látsz.</b> Mozgasd a vonatot, és számold a lépéseket. Amikor látod, hogyan történik, a számtan logikája sokkal gyorsabban a helyére kerül.</li>
+    <li><b>Az egyszerűtől a nehezebb felé.</b> Számok 10-ig, aztán tízesek (100-ig) és százasok (1000-ig). Azoknak, akik tovább mennek: negatív számok és tizedes törtek, egyszerű játékon keresztül bevezetve.</li>
+    <li><b>Jutalmak.</b> Oldj meg néhány példát, és új jármű nyílik meg: autó, traktor, hajó, repülő, repülő csészealj, sárga tengeralattjáró, hőlégballon. Mindegyiknek megvan a saját hangja, és füstöt vagy buborékokat hagy maga után. A helyes válasz konfettit szór.</li>
+    <li><b>A járművek egyenként nyílnak meg.</b> Először 5 megoldott példa után, aztán 3, aztán 1 után. Ezután minden jármű 18 órára nyitva áll.</li>
+    <li><b>Hátterek.</b> Gyerekrajzként, ceruzával rajzolva: ég, ház, füzet, világűr, tenger, tél és virágos rét. Húzással válthatod őket.</li>
+    <li><b>Hang.</b> Halk háttérzene, amelyet egy koppintás kikapcsol, és öt lépéshang közül választhatsz.</li>
+    <li><b>Kényelmes.</b> Sötét téma a napszaktól független tanuláshoz. Telefonon és táblagépen működik, álló és fekvő tájolásban is.</li>
+  </ul>
+
+  <h2>Amit nem tud</h2>
+  <ul class="feat">
+    <li>Az alkalmazás összeadást és kivonást tanít. Szorzás és osztás nincs benne.</li>
+    <li>Vannak hirdetések a Google AdMobtól. Gyerekeknek szóló tartalomként kérik le őket, „G” besorolással, és személyre szabott hirdetéseket nem használnak. Nincsenek fizetős funkciók vagy alkalmazáson belüli vásárlások.</li>
+    <li>Az alkalmazás névtelen technikai statisztikákat gyűjt (Firebase Analytics): alkalmazásmegnyitások, alkalmazásverzió, eszköztípus. Nem gyűjt neveket, e-mail-címeket vagy más személyes adatokat. A részletek az <a href="/hu/easycounting/privacy-policy.html">adatvédelmi tájékoztatóban</a> találhatók.</li>
+    <li>Android 8.0 vagy újabb szükséges hozzá.</li>
+  </ul>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mmr.easycounting">Letöltés a Google Playről</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/hu/">Minden alkalmazás</a></li>
+    <li><a href="/hu/apps/slowread/">Slowread</a></li>
+    <li><a href="/hu/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/hu/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/hu/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/hu/easycounting/privacy-policy.html">Adatvédelem</a></li>
+    <li><a href="/hu/easycounting/terms-of-use.html">Feltételek</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="hu" data-map='{"en":["/apps/easycounting/","English","View this page in English"],"hu":["/hu/apps/easycounting/","Magyar","A lap megtekintése magyarul"]}'></script><!--/i18n:script-->
+</body>
+</html>

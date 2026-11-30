@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiadáskövető Androidra előfizetés nélkül — Happy Pouch</title>
+<meta name="description" content="Happy Pouch: személyes pénzügyi alkalmazás Androidra. Statisztikák, kategóriánkénti költségvetések, valutaváltó, adataid átvitele másik alkalmazásból. Minden funkció ingyenes, előfizetés nélkül, offline működik.">
+<link rel="canonical" href="https://mirlanmmr.github.io/hu/apps/happypouch/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/happypouch/">
+<link rel="alternate" hreflang="hu" href="https://mirlanmmr.github.io/hu/apps/happypouch/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/happypouch/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Expense Tracker: Happy Pouch",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "Személyes pénzügyi alkalmazás Androidra: bevételek és kiadások, kategóriánkénti költségvetések, statisztikák, valutaváltó, adatok átvitele másik alkalmazásból. Minden funkció ingyenes.",
+  "url": "https://mirlanmmr.github.io/hu/apps/happypouch/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch",
+  "image": "https://mirlanmmr.github.io/img/happypouch.png",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/hu/"
+  },
+  "alternateName": [
+    "Happy Pouch"
+  ],
+  "inLanguage": "hu"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/hu/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="hu">Magyar</summary><ul><li><a href="/apps/happypouch/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/hu/apps/happypouch/" hreflang="hu" lang="hu" data-lang="hu" aria-current="true">Magyar</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="/img/happypouch.png" width="64" height="64" alt="Happy Pouch alkalmazásikon">
+    <span>Happy Pouch · Android · ingyenes</span>
+  </div>
+
+  <h1>Pénzkövetés, amiért nem kell felárat fizetned</h1>
+
+  <h2>Hogyan kezdődött az egész</h2>
+  <p>Évekig magam is használtam egy kiadáskövető alkalmazást. Nem mondom meg, melyiket, és rosszat sem mondok róla. De volt egy mínusza, és nem az egyetlen, hanem a legszembetűnőbb: drága volt. Nem tudom, mire gondolnak az ilyen alkalmazások készítői, de az volt az érzésem, hogy olyan embereknek készült, akiknek van pénzük. Vagyis akiknek sok van belőle.</p>
+  <p>Mivel meg tudom csinálni magam, úgy döntöttem, hogy először magamnak készítek egy alkalmazást. És hamis szerénység nélkül: nem lennék önmagam, ha nem találtam volna ki néhány módot arra, hogy még jobbá tegyem. Nemcsak azért jobb, mert ingyenes.</p>
+  <p>A kellemes felület mellett sok hasznos dolog van benne: beépített valutaváltó, statisztikák és összehasonlító elemzés, fizetési emlékeztetők és még sok más. Sok hasonló alkalmazásban az ilyen funkciók csak előfizetéssel vagy egyszeri vásárlással érhetők el. Itt mindenkinek elérhetők.</p>
+
+  <div class="short">
+    <p><b>Röviden.</b> Android-alkalmazás, amelyben a bevételeidet és kiadásaidat rögzíted. Vannak kategóriák és költségvetések, több pénznem és pénztárca, valutaváltó, statisztikák és fizetési emlékeztetők. Internet és regisztráció nélkül működik. Az adataid a telefonodon tárolódnak. A saját Google Drive-ra készített biztonsági másolatok opcionálisak és titkosítottak. Az adataidat egy fájllal átviheted másik alkalmazásból. Minden funkció ingyenes, előfizetések és vásárlások nélkül. Alul egyetlen kis reklámbanner jelenik meg.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Letöltés a Google Playről</a></p>
+  </div>
+
+  <h2>Mit tud</h2>
+  <ul class="feat">
+    <li><b>Egy bejegyzés pár másodperc alatt.</b> Válassz kategóriát egyetlen koppintással. A rendszeres kiadásoknál az alkalmazás megjegyzi a szokásos összeget. Az összegmezőben beépített számológép van: beírhatod, hogy 120+45 vagy 15%, anélkül, hogy elhagynád a kártyát.</li>
+    <li><b>Kategóriakerék.</b> Megmutatja minden kategória arányát egy napra, hétre, hónapra, negyedévre vagy évre. Húzással lépkedhetsz az időszakok között; egy kategória ikonjára koppintva láthatod az összegét és arányát.</li>
+    <li><b>Pénznemek és pénztárcák.</b> Több pénznem és pénztárca, köztük átutalásokkal. A váltó bármely pénznemben kiszámítja az összeget: a vételi és eladási árfolyamot te adod meg.</li>
+    <li><b>Statisztikák rólad.</b> Hová megy a pénz: szükségletek, hobbik és sport, kis örömök, váratlan kiadások. Költési tempó: ez a hónap a múlthoz képest. Mi vár még erre a hónapra, előrejelzéssel. Egyenleg-alsó határ, amelynek közeledtéről az alkalmazás figyelmeztet.</li>
+    <li><b>Összehasonlítás és költségvetések.</b> Minden kategóriánál látod, mi nőtt és mi csökkent az előző időszakhoz képest. Kategóriánként havi költségvetést állíthatsz be, és az alkalmazás a limit 80%-ánál és 100%-ánál figyelmeztet.</li>
+    <li><b>Fizetések.</b> Hitelek, részletfizetések, lakbér, rezsi: mi van kifizetve, mi van hátra és mikor esedékes a következő fizetés. A rendszeres bevételeket, például a fizetést vagy az előleget is követi.</li>
+    <li><b>Saját kategóriák.</b> Tetszőleges színek, tetszőleges emoji ikonként, alkategóriák és emlékeztetők. A törölt bejegyzés vagy alkategória 90 napig a kukában vár, és visszaállítható.</li>
+    <li><b>Adatvédelem.</b> A „Csak ikonok” mód egyetlen kapcsoló, és senki nem olvashatja a költéseidet a válladon át. Feloldás PIN-kóddal, ujjlenyomattal vagy arcfelismeréssel.</li>
+    <li><b>Átállás másik alkalmazásból.</b> Keresd meg a régi alkalmazásban az „Exportálás” menüpontot, mentsd el a fájlt, és nyisd meg a Happy Pouchban („Adatok átvitele / kivonat importálása”). CSV, Excel (XLS és XLSX), QIF, OFX, QFX, QBO és SQLite fájlok működnek. Importálás előtt látod, melyik oszlop hova kerül, így ellenőrizheted.</li>
+  </ul>
+
+  <h2>Hol vannak az adataid</h2>
+  <p>A bejegyzések és összegek a telefonodon vannak, és sehová nem kerülnek, hacsak te magad be nem kapcsolod a biztonsági mentést. A biztonsági másolatok a telefon Documents/HappyPouch mappájába kerülnek, és akkor is megmaradnak, ha eltávolítod az alkalmazást. Opcionálisan bekapcsolhatod az automatikus mentést a saját Google Drive-odra: az alkalmazás csak az általa létrehozott fájlokat látja. Ha Google-fiókkal jelentkezel be, a másolatok a fiókod kulcsával titkosítottak, és nélküle nem nyithatók meg. Így költöznek az adataid új telefonra is: a másolatfájl megnyitható fájlkezelőből vagy a Google Drive-ról.</p>
+
+  <h2>Amit nem tud</h2>
+  <ul class="feat">
+    <li>Nem csatlakozik bankokhoz. A tranzakciókat te adod meg, vagy számlakivonat-fájlból töltöd be.</li>
+    <li>Egyetlen kis reklámbanner van (Google AdMob). Nincsenek előfizetések, fizetős funkciók vagy alkalmazáson belüli vásárlások.</li>
+    <li>A felület angolul és oroszul érhető el.</li>
+    <li>Android 8.0 vagy újabb szükséges hozzá.</li>
+  </ul>
+  <p>Ha valami nem világos, nézd meg a <a href="/happypouch/help/en/">súgót</a>.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.happypouch">Letöltés a Google Playről</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/hu/">Minden alkalmazás</a></li>
+    <li><a href="/hu/apps/slowread/">Slowread</a></li>
+    <li><a href="/hu/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/hu/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/hu/apps/easycounting/">Matek gyerekeknek: 2+2</a></li>
+    <li><a href="/apps/happypouch/languages/">Happy Pouch 26 nyelven</a></li>
+    <li><a href="/hu/happypouch/privacy-policy.html">Adatvédelem</a></li>
+    <li><a href="/hu/happypouch/terms-of-use.html">Feltételek</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="hu" data-map='{"en":["/apps/happypouch/","English","View this page in English"],"hu":["/hu/apps/happypouch/","Magyar","A lap megtekintése magyarul"]}'></script><!--/i18n:script-->
+</body>
+</html>

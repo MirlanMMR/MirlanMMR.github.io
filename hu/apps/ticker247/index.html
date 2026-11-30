@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friss hírek az értesítési sávban és widgetben Androidra — Ticker 24/7</title>
+<meta name="description" content="Ticker 24/7: hírösszesítő Androidra. A sürgős és fontos hírek az értesítési sávodba és egy egysoros widgetbe érkeznek. Helyi, saját nyelvű és világhírek, élő tévé, rádió, sajtószemle. Regisztráció nélkül.">
+<link rel="canonical" href="https://mirlanmmr.github.io/hu/apps/ticker247/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/ticker247/">
+<link rel="alternate" hreflang="hu" href="https://mirlanmmr.github.io/hu/apps/ticker247/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/ticker247/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Ticker 24/7",
+  "applicationCategory": "NewsApplication",
+  "operatingSystem": "Android 7.0+",
+  "description": "Hírösszesítő Androidra: sürgős és fontos hírek az értesítési sávban és egy egysoros widgetben, helyi, saját nyelvű és világhírek, élő tévé, rádió, sajtószemle.",
+  "url": "https://mirlanmmr.github.io/hu/apps/ticker247/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247",
+  "image": "https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/hu/"
+  },
+  "inLanguage": "hu"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/hu/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="hu">Magyar</summary><ul><li><a href="/apps/ticker247/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/hu/apps/ticker247/" hreflang="hu" lang="hu" data-lang="hu" aria-current="true">Magyar</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/32gSEhWs8u2iEO8PIDt_ZHXdVLfuTE2Pfgx7yqo2H8rFSDAAzRy6R7lQo-FFXIgo6DVZJ8fKpAP1XyjTO8vxA08=w240-h480" width="64" height="64" alt="Ticker 24/7 alkalmazásikon">
+    <span>Ticker 24/7 · Android · ingyenes</span>
+  </div>
+
+  <h1>Friss hírek útközben: az értesítési sávban, widgetben és a hírfolyamban</h1>
+
+  <p class="lead">Egy pillantás a felugró értesítésre vezetés közben, és máris képben vagy.</p>
+
+  <h2>Hogyan kezdődött az egész</h2>
+  <p>Régebben a televíziónál dolgoztam, hírszerkesztőségben. De nem csak erről van szó. Olyan alkalmazást akartam, amely útközben adja a sürgős és fontos híreket. Elképzeltem egy futószöveget, amely közvetlenül egy okostelefon képernyőjén fut végig.</p>
+  <p>Kiderült, hogy ez nem megy. Az Android és a Google Play szabályai nagyon kelletlenül engedik, hogy egy alkalmazás más alkalmazások fölé rajzoljon, és ennek megvannak az okai: egy ilyen futószöveg zavarna, útban lenne minden másnak, és merítené az akkumulátort.</p>
+  <p>De amint nekiláttam az értesítési sávban megjelenő értesítéseknek, nem tudtam abbahagyni. Majdnem fél évig dolgoztam az alkalmazáson. Ez a második alkalmazásom a gyerekeknek szóló számolós alkalmazás után, és teljes értékű hírösszesítővé nőtte ki magát, ugyanabban a formátumban, mint a Bloomberg vagy a Google News.</p>
+  <p>Vannak benne értesítések az értesítési sávban, egy „Hírek egy sorban” widget és maga az alkalmazás: sürgős és fontos hírek körhintában, majd élő adások és rádióállomások, sajtószemlék aktuális témákról, életbevágóan fontos hírek (áramszünet, baleset és hasonlók), érdekes történetek és időjárás. És ami a legfontosabb: az egész világot lefedjük.</p>
+
+  <div class="short">
+    <p><b>Röviden.</b> A Ticker 24/7 egy hírösszesítő Androidra. A sürgős és fontos hírek az értesítési sávodba és a „Hírek egy sorban” widgetbe érkeznek. Az alkalmazáson belül a hírek három szintre vannak osztva: helyi, saját nyelvű és világhírek. Vannak benne élő hírtévé-csatornák, rádió, sajtószemle, időjárás és árfolyamok is. Regisztrációra nincs szükség. Az alkalmazás ingyenes, hirdetésekkel. Nyelvek: orosz, angol, spanyol, portugál és francia.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Letöltés a Google Playről</a></p>
+  </div>
+
+  <h2>Mit tud</h2>
+  <ul class="feat">
+    <li><b>Futószöveg az értesítési sávban.</b> A sürgős és fontos hírek értesítésként érkeznek, és nem kell megnyitnod az alkalmazást.</li>
+    <li><b>A „Hírek egy sorban” widget.</b> Egy hír, egy mondat a kezdőképernyőn, a történetek váltják egymást. Koppints rá, és megnyílik a teljes kártya.</li>
+    <li><b>A hírek három szintje.</b> Helyi: mi történik az országodban. A te nyelved: hírek azokból az országokból, ahol ezt is beszélik. Világ: ami mindenhol fontos. A szakaszok külön maradnak, így te választod meg, mit olvasol éppen.</li>
+    <li><b>Sürgős és fontos körhintában.</b> A legnagyobb történetek felül gyűlnek, a többi alatta. A hírfolyam óránként frissül, éjjel-nappal.</li>
+    <li><b>Életbevágó hírek.</b> Áramszünetek, balesetek és minden, ami a mindennapi életedet érinti.</li>
+    <li><b>Élő tévé és rádió.</b> A hírcsatornák közvetlenül az alkalmazásban játszódnak le, a YouTube-ra való kitérő nélkül: indíts el egyet, és görgesd tovább a híreket anélkül, hogy bezárnád. Minden nyelvnek megvannak a saját csatornái. Vannak hírrádió-állomások is az országodból és a te nyelveden.</li>
+    <li><b>Sajtószemle.</b> Egy esemény több szerkesztőségen keresztül: ki jelentette először, ki tett hozzá részletet, hol térnek el a beszámolók. Minden bekezdés a forrás nevét viseli, és mi egyetlen szót sem teszünk hozzá magunktól.</li>
+    <li><b>Érdekes történetek és időjárás.</b> Az érdekes történetek külön vannak tartva a sürgősektől, és van időjárás az általad választott városra.</li>
+    <li><b>A teljes történet az alkalmazásban.</b> Olvasd el a teljes cikket anélkül, hogy a kiadó weboldalára kellene ugranod.</li>
+    <li><b>Könyvjelzők, deviza- és kriptoárfolyamok, sötét téma.</b> Mentsd el a történetet, és térj vissza hozzá később.</li>
+  </ul>
+
+  <h2>Zaj nélkül</h2>
+  <p>A híreket egyetlen szabály szerint választjuk ki: van-e mögötte valódi esemény? Mások véleményének újramondása, cikknek álcázott hirdetések és horoszkópok kimaradnak a hírfolyamból. Minden jelentést elolvasunk. Hibát találtál? Szólj nekünk, és kijavítjuk.</p>
+
+  <h2>Amit nem tud</h2>
+  <ul class="feat">
+    <li>Az alkalmazásnak internetkapcsolatra van szüksége: anélkül a hírek nem frissülnek.</li>
+    <li>Vannak hirdetések a Google AdMobtól. Nincsenek fizetős funkciók vagy előfizetések.</li>
+    <li>Híreket mutatunk, nem a katasztrófavédelmi szolgálatok hivatalos üzeneteit. Ha veszélyben vagy, őket kövesd, ne a mi értesítésünket.</li>
+    <li>A felület öt nyelven érhető el: orosz, angol, spanyol, portugál és francia.</li>
+    <li>Android 7.0 vagy újabb szükséges hozzá.</li>
+  </ul>
+  <p>Azt, hogy az alkalmazás mit tárol és hová küld adatokat, az <a href="/hu/ticker247/privacy-policy.html">adatvédelmi tájékoztató</a> írja le.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.ticker247">Letöltés a Google Playről</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/hu/">Minden alkalmazás</a></li>
+    <li><a href="/hu/apps/slowread/">Slowread</a></li>
+    <li><a href="/hu/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/hu/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/hu/apps/easycounting/">Matek gyerekeknek: 2+2</a></li>
+    <li><a href="/hu/ticker247/privacy-policy.html">Adatvédelem</a></li>
+    <li><a href="/hu/ticker247/terms-of-use.html">Feltételek</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="hu" data-map='{"en":["/apps/ticker247/","English","View this page in English"],"hu":["/hu/apps/ticker247/","Magyar","A lap megtekintése magyarul"]}'></script><!--/i18n:script-->
+</body>
+</html>

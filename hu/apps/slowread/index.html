@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-könyvolvasó Androidra: kézmozdulatok beállítások helyett — Slowread</title>
+<meta name="description" content="Slowread: Android-olvasó, amelyet közvetlenül a könyv oldalán állítasz be, menük nélkül. EPUB, FB2, MOBI, PDF, DjVu. Ingyenes klasszikusok a polcokon és a festészet remekműveiből összeállított galéria történetekkel.">
+<link rel="canonical" href="https://mirlanmmr.github.io/hu/apps/slowread/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/slowread/">
+<link rel="alternate" hreflang="hu" href="https://mirlanmmr.github.io/hu/apps/slowread/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/slowread/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Slowread",
+  "applicationCategory": "ReferenceApplication",
+  "operatingSystem": "Android 7.0+",
+  "description": "Android e-könyvolvasó, ahol a betűtípus, a méret és a szín kézmozdulatokkal változik közvetlenül az oldalon. EPUB, FB2, MOBI, DOCX, PDF, DjVu, TXT megnyitása. Ingyenes közkincs könyvek és a festészet remekműveiből összeállított galéria történetekkel.",
+  "url": "https://mirlanmmr.github.io/hu/apps/slowread/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread",
+  "image": "https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/hu/"
+  },
+  "alternateName": [
+    "Slowread: Ebook Reader"
+  ],
+  "inLanguage": "hu"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/hu/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="hu">Magyar</summary><ul><li><a href="/apps/slowread/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/hu/apps/slowread/" hreflang="hu" lang="hu" data-lang="hu" aria-current="true">Magyar</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="https://play-lh.googleusercontent.com/eyPDwKjBsGSadjM6Cpbt5Qj_rztY-irhr-yseGFvfg11vLCEUdLU8HRd5YBQ6YAWjS59lfGHRra3CHqbzBek1JQ=w240-h480" width="64" height="64" alt="Slowread alkalmazásikon">
+    <span>Slowread · e-könyvolvasó · Android · ingyenes</span>
+  </div>
+
+  <h1>Olvasó, amelyet közvetlenül a könyv oldalán állítasz be</h1>
+
+  <h2>Hogyan kezdődött az egész</h2>
+  <p>Szeretek olvasni, bár nem mindig jut rá időm. És soha nem voltam az olvasógadgetek ellen. Régen e-könyveket szerkesztettem a számítógépen, betöltöttem őket egy olvasóba, és egy gombos Nokián futtattam. Amikor megjelentek a modern okostelefonok, rögtön letöltöttem és előfizettem néhány olvasóalkalmazásra.</p>
+  <p>Mi nem tetszett bennük? Rengeteg beállításuk volt, és sokat nem értettem. Beleástam magam a beállításokba, változtattam valamit, kiléptem megnézni, mi lett belőle, aztán visszamentem. Most, hogy bármilyen alkalmazást el tudok készíteni, amit szeretnék, végre ezzel is foglalkoztam.</p>
+  <p>Az első, amire összpontosítottam, az volt, hogy az olvasót a lehető legegyszerűbben lehessen beállítani. Ahhoz, hogy valamit megváltoztass, nem kell a beállításokba lépni. A nyitott könyv képernyőjén változtatod meg, és azonnal látod az eredményt. Másik betűtípus kell? Húzd oldalra az ujjad a képernyőn, és a betűtípus a szemed láttára változik. Nagyobb szöveg kell? Húzd szét két ujjadat a nagyításhoz, az ellenkező irányú összecsípés kicsinyít. A felső zónára koppintva váltogathatod a kedvenc témáidat, vagyis a háttér és a szöveg színét.</p>
+  <p>De ez még csak a kezdet volt. Belemelegedtem, és gondoskodtam róla, hogy az olvasó első megnyitásakor már könyvek álljanak a polcodon, ráadásul ingyenesek, nem pedig üres olvasó vagy könyvesbolttal ellátott olvasó fogadjon. Üdvözlőképernyő köszönt nagy írók idézeteivel és a világirodalom remekműveivel, közkincs prózával és költészettel.</p>
+  <p>Mondtam, hogy gombos telefonról és számítógépről olvastam. A kívánt könyvet nem mindig találtam meg az interneten. Egyes ritka könyvek csak PDF-ben léteznek, és gyakran szkennelések. Mindig azt akartam, hogy a PDF-et úgy olvashassam, mint egy hétköznapi e-könyvet, ne küszködjek egy A4-es lappal egy kis képernyőn. Sikerült, mint sok minden más is. Mindenről nem fogok írni.</p>
+  <p>Még egyet hozzáteszek. Gyerekként bélyegeket és szovjet képeslapokat gyűjtöttünk, és szerettünk nézegetni őket. Én például minden bélyeget, képeslapot vagy fényképet részletesen tanulmányoztam. Még a falon lévő szőnyeg mintáit is. Ez bele van építve az emberbe, és ezért soha nem engedjük el az okostelefonjainkat. Ezért nem hibáztatom a fiatalabb generációt: ez a technika csodája. Mindenesetre eszembe jutott, hogy valami bélyegalbumhoz hasonlót készítsek, amelyben gyakran szerepeltek híres festmények miniatúrái. Ezért van a Slowreadnek könyvtára és galériája, művészeti iskolák szerint gyűjtött közkincs remekművekkel.</p>
+  <p><b>Miért Slowread, és miért „Olvass sietség nélkül”?</b> Mert a szépirodalmat élvezni kell, nem lenyelni futtában. Nem vagyunk azok, akik folyton sürgetik a felhasználót: az alkalmazásban nincs olvasási sebesség számláló, és nincs nyomás. Olvass a saját tempódban.</p>
+
+  <div class="short">
+    <p><b>Röviden.</b> A Slowread egy e-könyvolvasó Androidra. A betűtípus, a méret és a szín kézmozdulatokkal változik közvetlenül a könyv oldalán, a beállításokba lépés nélkül. EPUB, FB2, MOBI, DOCX, PDF, DjVu és TXT fájlokat nyit meg. A polcokon már ingyenes közkincs könyvek vannak, a Project Gutenbergben pedig keresni lehet; van napi idézet és a festészet remekműveiből összeállított galéria a festményekről szóló történetekkel. Az alkalmazás ingyenes, alul hirdetésekkel. Regisztrációra nincs szükség.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Letöltés a Google Playről</a></p>
+  </div>
+
+  <h2>Mit tud</h2>
+  <p><b>Kényelmes olvasás.</b></p>
+  <ul class="feat">
+    <li>Húzd oldalra az ujjad a betűtípus váltásához. Csípd össze vagy húzd szét az ujjaidat a szövegméret módosításához. A felső zónára koppintva váltogathatod a kedvenc témáidat, vagyis a háttér és a szöveg színét. Érintsd meg a közepét és húzd, hogy saját színt kapj, ne csak kész előbeállításokat.</li>
+    <li>A felső lakat rögzíti a kinézetet, hogy egy véletlen érintés ne változtathasson meg semmit.</li>
+    <li>Koppints egy bekezdés szélére könyvjelző hozzáadásához. A bekezdésekhez fűzött könyvjelzők és jegyzetek egy panelen gyűlnek.</li>
+    <li>Használhatod a saját betűtípusodat: válassz egyet a Google Fontsról, töltsd le, nyisd meg a fájlt a Slowreadben, és a könyved azzal lesz szedve.</li>
+    <li>Elírás a könyvben? Nyomd hosszan egy bekezdés mellett, és javítsd ki a szöveget. A javításod a könyv fölött marad, az eredeti fájl érintetlen. A javított másolatot EPUB vagy FB2 formátumban mentheted.</li>
+  </ul>
+  <p><b>Könyvek.</b></p>
+  <ul class="feat">
+    <li>A polcokon már elismert világirodalmi remekművek állnak a közkincsből, próza és költészet. Az angol polcon megtalálod az Odyssey-t, a Treasure Islandet, a The Time Machine-t, a The War of the Worlds-öt, Shakespeare Sonnetjeit és a Leaves of Grasst. Koppints egy könyvre, és már a könyvtáradban van.</li>
+    <li>A polcok alatt az egész Project Gutenbergben kereshetsz angolul, több mint 33 000 műben. Egy kártya mesél a könyvről, mielőtt letöltenéd.</li>
+    <li>A saját könyveidet te adod hozzá: az alkalmazás megnyitja az EPUB, FB2, MOBI, DOCX, PDF, DjVu (szövegréteges szkennelések), TXT, MD fájlokat és ezek ZIP-archívumait. A letöltésekből, üzenetküldőből vagy böngészőből érkező könyv egyenesen a könyvtáradba kerül.</li>
+    <li>A könyvtár valódi címeket, szerzőket és borítókat mutat a fájlból, nem fájlnevek listáját. A tartalomjegyzék a könyv saját szerkezetéből származik.</li>
+    <li>Melyik formátumot töltsd le: EPUB (ajánlott) vagy FB2. Élő szöveget tartalmaznak, amely alkalmazkodik a betűtípusodhoz, méretedhez és színedhez, a tartalomjegyzék, a borító, a képek és a lábjegyzetek pedig rendeltetésszerűen működnek.</li>
+    <li>Napi idézet: minden nap új gondolat egy nagy írótól, szó szerint a kiadásból, a szerző és a fordító megnevezésével.</li>
+  </ul>
+  <p><b>Remekművek galériája.</b> Az ókori egyiptomi festészettől és a Song-kori tájképektől a reneszánszon és a holland aranykoron át Rembrandtig, Hokusaiig, Van Goghig és Roerichig. A művek korszakok és művészeti iskolák szerint vannak összegyűjtve. Mindegyikhez tartozik egy történet: hová nézz, melyik világból származik és miért fontos. Egy festményt megnyithatsz teljes képernyőn, és ráközelíthetsz egy ecsetvonásra, egy gesztusra vagy egy alig látható jelre. A galéria képei az internetről töltődnek be.</p>
+
+  <h2>Amit nem tud</h2>
+  <ul class="feat">
+    <li>Ez egy olvasó, nem bolt. Az új megjelenéseket és a bestsellereket te adod hozzá, az alkalmazás nem árul könyveket. Az ingyenes polcok közkincs könyvekből állnak.</li>
+    <li>Nem az elolvasott könyvek nyilvántartója, és nem olvasási sebesség számláló. Egy másik alkalmazásnak ugyanez a neve, ezért a Google Playen keress rá a „Slowread” szóra, és ellenőrizd az ikont és a leírást.</li>
+    <li>A PDF-ek és szkennelések nem olvashatók olyan gördülékenyen, mint az EPUB és az FB2. A beszkennelt könyveknél sok múlik a szövegfelismerés minőségén, amely hibákat tartalmazhat.</li>
+    <li>Vannak hirdetések a Google AdMobtól. Nincsenek fizetős funkciók vagy alkalmazáson belüli vásárlások.</li>
+    <li>Android 7.0 vagy újabb szükséges hozzá.</li>
+  </ul>
+
+  <h2>Mi a helyzet az adataiddal</h2>
+  <p>A könyveid a telefonodon maradnak, és sehová nem kerülnek elküldésre. Az olvasási pozíciód és a könyvjelzőid elmenthetők a saját Google Drive-od egy rejtett alkalmazásmappájába, de csak akkor, ha te magad bekapcsolod. A részletek az <a href="/slowread-legal/">adatvédelmi tájékoztatóban</a> találhatók. A könyveid hozzáadása után az olvasás offline működik.</p>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.slowread">Letöltés a Google Playről</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/hu/">Minden alkalmazás</a></li>
+    <li><a href="/hu/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/hu/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/hu/apps/calculator/">Calculator: Themes &amp; Widget</a></li>
+    <li><a href="/hu/apps/easycounting/">Matek gyerekeknek: 2+2</a></li>
+    <li><a href="/slowread-legal/">Adatvédelem</a></li>
+    <li><a href="/hu/slowread/terms-of-use.html">Feltételek</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="hu" data-map='{"en":["/apps/slowread/","English","View this page in English"],"hu":["/hu/apps/slowread/","Magyar","A lap megtekintése magyarul"]}'></script><!--/i18n:script-->
+</body>
+</html>
