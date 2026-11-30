@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalkulator for Android med fem skjermer og eget oppsett — Calculator: Themes &amp; Widget</title>
+<meta name="description" content="En kalkulator for Android som du bygger selv: 5 skjermer, 22 temaer, egne taster, en widget og en lånekalkulator med reell rente. Gratis, fungerer offline.">
+<link rel="canonical" href="https://mirlanmmr.github.io/no/apps/calculator/">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/apps/calculator/">
+<link rel="alternate" hreflang="no" href="https://mirlanmmr.github.io/no/apps/calculator/">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/apps/calculator/"><!--/i18n:alternates--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1d1a; --muted:#6b655b; --line:#e4ddcf;
+    --accent:#1f6f54; --accent-ink:#ffffff; --soft:#ebe4d6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#16150f; --card:#201f19; --ink:#ede7da; --muted:#a39b8c; --line:#34322a;
+      --accent:#5cbf96; --accent-ink:#0f1a14; --soft:#2a2821; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+  .langsw{font-size:14px;color:var(--muted)}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.12;letter-spacing:-.02em;margin:24px 0 18px}
+  h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:27px;letter-spacing:-.01em;margin:46px 0 14px}
+  p{margin:0 0 16px}
+  .lead{font-family:Fraunces,Georgia,serif;font-size:22px;line-height:1.4;margin:0 0 8px}
+  .head{display:flex;gap:16px;align-items:center;margin-top:8px}
+  .head img{width:64px;height:64px;border-radius:16px;background:var(--soft)}
+  .head span{color:var(--muted);font-size:15px}
+  .short{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:22px 0}
+  .short p:last-child{margin:0}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 18px;border-radius:12px}
+  ul.feat{padding-left:20px;margin:0 0 16px}
+  ul.feat li{margin:6px 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  footer ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Calculator: Themes & Widget",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android 8.0+",
+  "description": "En kalkulator for Android som du bygger selv: 5 skjermer, 22 temaer, egne taster, en widget og en lånekalkulator med reell rente.",
+  "url": "https://mirlanmmr.github.io/no/apps/calculator/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.calculator",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.mirlanmamytov.calculator",
+  "image": "https://mirlanmmr.github.io/img/calculator.png",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "MMR Lab",
+    "url": "https://mirlanmmr.github.io/no/"
+  },
+  "inLanguage": "no"
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header><a class="brand" href="/no/">MMR Lab</a><!--i18n:switcher--><details class="langs"><summary lang="no">Norsk</summary><ul><li><a href="/apps/calculator/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/no/apps/calculator/" hreflang="no" lang="no" data-lang="no" aria-current="true">Norsk</a></li></ul></details><!--/i18n:switcher--></header>
+
+<main>
+  <div class="head">
+    <img src="/img/calculator.png" width="64" height="64" alt="Calculator: Themes &amp; Widget-appikon">
+    <span>Calculator: Themes &amp; Widget · Android · gratis</span>
+  </div>
+
+  <h1>En kalkulator med fem skjermer som du bygger selv</h1>
+
+  <h2>Slik begynte det hele</h2>
+  <p>Jeg ville laste ned en kalkulator med et behagelig oppsett. Det var alt. Jeg lette lenge, lastet ned et par dusin, og ingen passet for meg. Først kom forbauselse, så tretthet, så ekte skuffelse. På et tidspunkt ga jeg opp og brukte den som fulgte med forhåndsinstallert.</p>
+  <p>Men ingenting varer evig under månen. KI-tiden kom. Jeg hoppet ikke på med en gang: som mange av dere brukte jeg et par år på å se reels om nevrale nettverk og genererte videoer. Så en dag prøvde jeg å lage en app med KI.</p>
+  <p>Det første jeg lagde var ikke en kalkulator, men <a href="/no/apps/easycounting/">en regneapp for barn</a>: en linjal med en glidebryter. Du setter glidebryteren på 2, og for å legge til 2 til tar du to steg sammen med barnet, og den lander på 4. Jeg tror det er et ekte sprang for et barn: det slutter å telle på fingrene og ser med en gang hvordan resultatet blir til. Det er jeg overbevist om, selv om det er min mening og ikke en vitenskapelig studie. Den historien forteller jeg separat. Det var der mine første steg i vibe coding begynte.</p>
+  <p>Så, tilbake til kalkulatoren. Jeg ville ikke lage enda en akkurat som de andre. Jeg trengte en kalkulator som kan tilpasses så langt som mulig. Men det er ikke hovedsaken. Hovedsaken er at den ikke har én eller to skjermer, men fem. Hvorfor ikke? En PC kan ha tre skjermer. Jeg kunne gått høyere, men bestemte meg for at fem var nok.</p>
+  <p>Hvorfor så mange skjermer? Slik at du ikke trenger å holde resultatet i hodet. Sveip skjermen til siden, regn på en ny, og hvis du må slå opp noe, sveip tilbake til den første. Med andre ord er det en nytolkning av historikk og minne i et praktisk format.</p>
+
+  <div class="short">
+    <p><b>Kort sagt.</b> En kalkulator for Android. Du kan flytte, fjerne og legge til taster og velge tema, farge, skrifttype og lyder. Hovedforskjellen er at den har fem skjermer: regn på én, sveip til siden og fortsett på en annen. Det er en lånekalkulator, prosent, geometri, en omregner og en widget for startskjermen. Den fungerer offline. Den er gratis, med en bannerreklame nederst. Grensesnittet er på russisk og engelsk.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.calculator">Last ned på Google Play</a></p>
+  </div>
+
+  <h2>Hva den inneholder</h2>
+  <p><b>Bygg den slik du vil ha den.</b></p>
+  <ul class="feat">
+    <li>22 temaer: lyse, mørke og «elektroniske» med lysende sjusegmentssifre som på gamle kalkulatorer (rød og grønn LED, rød og grønn LCD).</li>
+    <li>Din egen aksentfarge, 5 tastformer, 7 skrifttyper.</li>
+    <li>Ditt eget oppsett: flytt, fjern og legg til taster. Plasser + − × ÷ til høyre eller venstre, praktisk for venstrehendte.</li>
+    <li>Berøringseffekter (krusning, ringer, glans, gnister), tastelyder og vibrasjon. Alt er valgfritt.</li>
+  </ul>
+  <p><b>Regn.</b></p>
+  <ul class="feat">
+    <li>5 skjermer: regn på én, sveip til siden og fortsett på en annen. Opptil 10 favorittkalkulatorer som du bytter mellom i farta.</li>
+    <li>En teknisk meny på fx-knappen: røtter, potenser, trigonometri, logaritmer, π og e.</li>
+    <li>Beregningshistorikk, redigering med markøren, kopier og lim inn.</li>
+  </ul>
+  <p><b>Formler for hånden.</b></p>
+  <ul class="feat">
+    <li>Prosent: hvor mange prosent et tall er, legg til eller trekk fra en prosent, prosentvis endring, skatt, rentes rente.</li>
+    <li>Geometri: sirkel, rektangel, trekant, rett prisme, sylinder, kule, kjegle. Legg inn verdiene og få svaret.</li>
+    <li>Omregner: lengde, masse, temperatur, areal, volum, hastighet, data.</li>
+  </ul>
+  <p><b>Lån.</b> Annuitets- og serielån, en betalingsplan, gebyrer og den reelle årlige renten. Du kan sjekke et tilbud med fast rente og se hva det egentlig koster.</p>
+  <p><b>Widget.</b> En minikalkulator på startskjermen som kan strekkes til fullskjerm. Gjennomsiktighet og tema kan justeres. Eksempler som løses i widgeten havner i historikken.</p>
+
+  <h2>Hva den ikke har</h2>
+  <ul class="feat">
+    <li>Foreløpig finnes grensesnittet bare på russisk og engelsk. Det følger språket på telefonen din, og på Android 13 og nyere kan du stille inn språket for appen separat.</li>
+    <li>En bannerreklame fra Google AdMob vises nederst. Det finnes ingen betalte funksjoner eller abonnement.</li>
+    <li>Verktøyene for lån og prosent gir anslag, ikke økonomisk rådgivning. Sjekk avtalen din for de nøyaktige vilkårene.</li>
+    <li>Den krever Android 8.0 eller nyere.</li>
+  </ul>
+
+  <p style="margin-top:28px"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mirlanmamytov.calculator">Last ned på Google Play</a></p>
+</main>
+
+<footer>
+  <div>MMR Lab · <a href="mailto:mmr.lab.help@gmail.com">mmr.lab.help@gmail.com</a></div>
+  <ul>
+    <li><a href="/no/">Alle apper</a></li>
+    <li><a href="/no/apps/slowread/">Slowread</a></li>
+    <li><a href="/no/apps/ticker247/">Ticker 24/7</a></li>
+    <li><a href="/no/apps/happypouch/">Happy Pouch</a></li>
+    <li><a href="/no/apps/easycounting/">Matte for barn: 2+2</a></li>
+    <li><a href="/no/calculator/privacy-policy.html">Personvern</a></li>
+    <li><a href="/no/calculator/terms.html">Vilkår</a></li>
+  </ul>
+</footer>
+
+</div>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="no" data-map='{"en":["/apps/calculator/","English","View this page in English"],"no":["/no/apps/calculator/","Norsk","Se denne siden på norsk"]}'></script><!--/i18n:script-->
+</body>
+</html>
