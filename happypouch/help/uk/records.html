@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Записи в Happy Pouch: список, редагування, видалення, пошук</title>
+<meta name="description" content="Екран «Записи» в Happy Pouch: записи за період за категоріями, фільтр витрат і доходів, редагування й видалення запису, кошик, пошук.">
+<!--i18n:alternates--><link rel="stylesheet" href="/assets/i18n.css">
+<link rel="alternate" hreflang="en" href="https://mirlanmmr.github.io/happypouch/help/en/records.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://mirlanmmr.github.io/happypouch/help/zh/records.html">
+<link rel="alternate" hreflang="es" href="https://mirlanmmr.github.io/happypouch/help/es/records.html">
+<link rel="alternate" hreflang="es-419" href="https://mirlanmmr.github.io/happypouch/help/es-419/records.html">
+<link rel="alternate" hreflang="id" href="https://mirlanmmr.github.io/happypouch/help/id/records.html">
+<link rel="alternate" hreflang="pt" href="https://mirlanmmr.github.io/happypouch/help/pt/records.html">
+<link rel="alternate" hreflang="pt-PT" href="https://mirlanmmr.github.io/happypouch/help/pt-PT/records.html">
+<link rel="alternate" hreflang="ru" href="https://mirlanmmr.github.io/happypouch/help/ru/records.html">
+<link rel="alternate" hreflang="ja" href="https://mirlanmmr.github.io/happypouch/help/ja/records.html">
+<link rel="alternate" hreflang="de" href="https://mirlanmmr.github.io/happypouch/help/de/records.html">
+<link rel="alternate" hreflang="fr" href="https://mirlanmmr.github.io/happypouch/help/fr/records.html">
+<link rel="alternate" hreflang="tr" href="https://mirlanmmr.github.io/happypouch/help/tr/records.html">
+<link rel="alternate" hreflang="vi" href="https://mirlanmmr.github.io/happypouch/help/vi/records.html">
+<link rel="alternate" hreflang="ko" href="https://mirlanmmr.github.io/happypouch/help/ko/records.html">
+<link rel="alternate" hreflang="it" href="https://mirlanmmr.github.io/happypouch/help/it/records.html">
+<link rel="alternate" hreflang="th" href="https://mirlanmmr.github.io/happypouch/help/th/records.html">
+<link rel="alternate" hreflang="pl" href="https://mirlanmmr.github.io/happypouch/help/pl/records.html">
+<link rel="alternate" hreflang="uk" href="https://mirlanmmr.github.io/happypouch/help/uk/records.html">
+<link rel="alternate" hreflang="nl" href="https://mirlanmmr.github.io/happypouch/help/nl/records.html">
+<link rel="alternate" hreflang="ro" href="https://mirlanmmr.github.io/happypouch/help/ro/records.html">
+<link rel="alternate" hreflang="x-default" href="https://mirlanmmr.github.io/happypouch/help/en/records.html"><!--/i18n:alternates-->
+<link rel="stylesheet" href="/happypouch/help/help.css">
+</head>
+<body>
+<div class="lang"><!--i18n:switcher--><details class="langs"><summary lang="uk">Українська</summary><ul><li><a href="/happypouch/help/en/records.html" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/happypouch/help/zh/records.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/happypouch/help/es/records.html" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/happypouch/help/es-419/records.html" hreflang="es-419" lang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="/happypouch/help/id/records.html" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/happypouch/help/pt/records.html" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/happypouch/help/pt-PT/records.html" hreflang="pt-PT" lang="pt-PT" data-lang="pt-PT">Português (Portugal)</a></li><li><a href="/happypouch/help/ru/records.html" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/happypouch/help/ja/records.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/happypouch/help/de/records.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/happypouch/help/fr/records.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/happypouch/help/tr/records.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/happypouch/help/vi/records.html" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/happypouch/help/ko/records.html" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/happypouch/help/it/records.html" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/happypouch/help/th/records.html" hreflang="th" lang="th" data-lang="th">ไทย</a></li><li><a href="/happypouch/help/pl/records.html" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/happypouch/help/uk/records.html" hreflang="uk" lang="uk" data-lang="uk" aria-current="true">Українська</a></li><li><a href="/happypouch/help/nl/records.html" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/happypouch/help/ro/records.html" hreflang="ro" lang="ro" data-lang="ro">Română</a></li></ul></details><!--/i18n:switcher--></div>
+<div class="crumbs"><a href="/happypouch/help/uk/">Довідка Happy Pouch</a> · Записи</div>
+<h1>Записи</h1>
+<p class="lead">«Записи» — це список усього, що введено за період, згрупований за категоріями. Тут записи знаходять, виправляють і видаляють.</p>
+
+<h2>Що на екрані</h2>
+<ul>
+  <li><b>Період</b> угорі, той самий, що на «Головній» і в «Статистиці». Змінюйте його стрілками або проведенням пальця вліво й вправо.</li>
+  <li><b>«На руках»</b>: залишок на кінець періоду.</li>
+  <li><b>Гаманці</b>, якщо вони є: залишок кожного та кнопка переказу.</li>
+  <li><b>Перемикач «Усе / Витрати / Доходи»</b>: що показує список.</li>
+  <li><b>Категорії</b> із сумою за період, найбільші першими.</li>
+  <li><b>Перекази</b> між гаманцями, унизу списку, лише у вигляді «Усе».</li>
+</ul>
+
+<h2>Як дістатися запису</h2>
+<p>Торкніться категорії.</p>
+<ul>
+  <li>Якщо в ній один запис, він відкривається одразу.</li>
+  <li>Якщо період — день, відкривається список записів.</li>
+  <li>Якщо період довший, категорія відкривається частинами: рік на квартали, квартал на місяці, місяць на тижні, тиждень на дні. Торкайтеся далі, доки не дійдете до записів.</li>
+</ul>
+
+<h2>Як відредагувати запис</h2>
+<p>Торкніться його. У картці можна змінити суму, категорію, підкатегорію, дату, гаманець і примітку, потім «Зберегти».</p>
+<p class="note">Витрату не можна перетворити на дохід і навпаки. Якщо запис введено не того виду, видаліть його й введіть заново.</p>
+
+<h2>Як видалити запис</h2>
+<p>Відкрийте запис і торкніться «Видалити». Запис потрапить у кошик.</p>
+<ul>
+  <li>Одразу після видалення внизу екрана на кілька секунд з'являється «Скасувати видалення».</li>
+  <li>Запис лежить у кошику 90 днів: «Налаштування» → «Кошик». Там його можна відновити або видалити назавжди.</li>
+  <li>Питання «Видалити цей запис?» вимикається там само: «Питати перед видаленням».</li>
+</ul>
+
+<h2>Як додати запис звідси</h2>
+<p>Кругла кнопка «+» унизу праворуч. У картці оберіть «Витрата» або «Дохід». Кнопка ховається, коли ви прокручуєте список униз, і повертається, коли прокручуєте вгору.</p>
+
+<h2>Пошук</h2>
+<p>Лупа вгорі. Шукати можна за приміткою, категорією, гаманцем, сумою й датою. Результат звужується за видом (витрата чи дохід), категорією та часом: місяць, 3 місяці, рік, весь час. Під рядком пошуку — кількість знайдених записів та їхня сума.</p>
+
+<h2>Лише значки</h2>
+<p>«Налаштування» → «Лише значки» замінює назви категорій значками на «Головній» і в «Записах», щоб той, хто глянув на екран, не міг зрозуміти, на що йдуть гроші.</p>
+
+<footer><a href="/happypouch/help/uk/">← Усі теми</a></footer>
+<!--i18n:script--><script src="/assets/i18n.js" defer data-cur="uk" data-map='{"en":["/happypouch/help/en/records.html","English","View this page in English"],"zh":["/happypouch/help/zh/records.html","简体中文","查看简体中文版本"],"es":["/happypouch/help/es/records.html","Español","Ver esta página en español"],"es-419":["/happypouch/help/es-419/records.html","Español (Latinoamérica)","Ver esta página en español (Latinoamérica)"],"id":["/happypouch/help/id/records.html","Bahasa Indonesia","Lihat halaman ini dalam Bahasa Indonesia"],"pt":["/happypouch/help/pt/records.html","Português","Ver esta página em português"],"pt-PT":["/happypouch/help/pt-PT/records.html","Português (Portugal)","Ver esta página em português (Portugal)"],"ru":["/happypouch/help/ru/records.html","Русский","Открыть эту страницу на русском"],"ja":["/happypouch/help/ja/records.html","日本語","このページを日本語で見る"],"de":["/happypouch/help/de/records.html","Deutsch","Diese Seite auf Deutsch ansehen"],"fr":["/happypouch/help/fr/records.html","Français","Voir cette page en français"],"tr":["/happypouch/help/tr/records.html","Türkçe","Bu sayfayı Türkçe görüntüle"],"vi":["/happypouch/help/vi/records.html","Tiếng Việt","Xem trang này bằng tiếng Việt"],"ko":["/happypouch/help/ko/records.html","한국어","이 페이지를 한국어로 보기"],"it":["/happypouch/help/it/records.html","Italiano","Visualizza questa pagina in italiano"],"th":["/happypouch/help/th/records.html","ไทย","ดูหน้านี้เป็นภาษาไทย"],"pl":["/happypouch/help/pl/records.html","Polski","Zobacz tę stronę po polsku"],"uk":["/happypouch/help/uk/records.html","Українська","Переглянути цю сторінку українською"],"nl":["/happypouch/help/nl/records.html","Nederlands","Bekijk deze pagina in het Nederlands"],"ro":["/happypouch/help/ro/records.html","Română","Vezi această pagină în limba română"]}'></script><!--/i18n:script-->
+</body>
+</html>
