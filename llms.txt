@@ -1,0 +1,20 @@
+# MMR Lab
+
+> MMR Lab is an independent Android developer from Kyrgyzstan (Mirlan Mamytov). Small, free apps with no subscriptions and no paid features; most show AdMob ads. Each app page explains how the app started, what it does and what it doesn't have.
+
+## Apps
+
+- [Slowread](https://mirlanmmr.github.io/apps/slowread/): ebook reader for Android adjusted by gestures on the page, no menus. EPUB, FB2, MOBI, PDF, DjVu, DOCX, TXT; free classics, Project Gutenberg search, gallery of paintings.
+- [Happy Pouch](https://mirlanmmr.github.io/apps/happypouch/): offline expense and budget tracker with no subscription. Categories, budgets with alerts, multiple currencies, statistics, payment reminders, import from CSV, Excel, QIF, OFX.
+- [Calculator: Themes & Widget](https://mirlanmmr.github.io/apps/calculator/): calculator you build yourself. Five screens, 22 themes, custom buttons, loan calculator with the real annual rate, home-screen widget.
+- [Ticker 24/7](https://mirlanmmr.github.io/apps/ticker247/): news aggregator with breaking news in the notification shade and a one-line widget; local, same-language and world news, live TV and radio, press review.
+- [Math for Kids: 2+2](https://mirlanmmr.github.io/apps/easycounting/): addition and subtraction for kids aged 4 to 7 with a little train on a number line; 42 interface languages.
+
+## More
+
+- [All apps](https://mirlanmmr.github.io/apps/)
+- [MMR Lab on Google Play](https://play.google.com/store/apps/developer?id=MMR+Lab)
+
+## Contact
+
+- mmr.lab.help@gmail.com
